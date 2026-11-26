@@ -1,0 +1,76 @@
+{
+ "psych": [
+  {
+   "label": "ADHD (Children)",
+   "start": 6,
+   "end": 11.4,
+   "measure": "Ever diagnosed (parent report survey)",
+   "source": "CDC National Survey of Children\u2019s Health (2022); historic estimate from CDC archived surveys and meta-analysis"
+  },
+  {
+   "label": "Autism (Children)",
+   "start": 0.67,
+   "end": 3,
+   "measure": "CDC surveillance of 8-year-olds (diagnosed or educational classification)",
+   "source": "CDC ADDM Network 2000 and 2022 surveillance"
+  },
+  {
+   "label": "Tourette Syndrome (Children)",
+   "start": 0.3,
+   "end": 0.6,
+   "measure": "Ever diagnosed survey estimate",
+   "source": "CDC National Survey of Children\u2019s Health; NIMH overview (range rather than precise trend)"
+  },
+  {
+   "label": "Bipolar Disorder (Adults)",
+   "start": 1,
+   "end": 2.8,
+   "measure": "Structured diagnostic interview prevalence",
+   "source": "National Comorbidity Survey Replication (NCS-R 2001\u20132003) and later adult mental health estimates"
+  },
+  {
+   "label": "PTSD (Adults)",
+   "start": 2,
+   "end": 4,
+   "measure": "Structured diagnostic interview",
+   "source": "National Comorbidity Survey; VA & NIMH PTSD epidemiology reports"
+  }
+ ],
+ "medical": [
+  {
+   "label": "Diabetes",
+   "start": 5.9,
+   "end": 11.3,
+   "measure": "Diagnosed clinical prevalence (NHANES lab confirmation + self-report)",
+   "source": "CDC NHANES (1999\u20132000 and 2021\u20132022), CDC FastStats Diabetes Report"
+  },
+  {
+   "label": "Obesity",
+   "start": 30.5,
+   "end": 41.9,
+   "measure": "BMI-based measurement (objective anthropometric surveillance)",
+   "source": "CDC NHANES Adult Obesity Surveillance (1999\u20132000 vs 2021\u20132022)"
+  },
+  {
+   "label": "Hypertension",
+   "start": 28.2,
+   "end": 45.4,
+   "measure": "Blood pressure measurement + reported antihypertensive medication use",
+   "source": "CDC NHANES Hypertension Surveillance (1999\u20132000 vs 2021\u20132022)"
+  },
+  {
+   "label": "Chronic Kidney Disease",
+   "start": 10.5,
+   "end": 15,
+   "measure": "Clinical biomarkers (eGFR and albuminuria criteria)",
+   "source": "CDC CKD Surveillance System (baseline 1999\u20132000 vs 2021\u20132022 estimates)"
+  },
+  {
+   "label": "Multiple Chronic Conditions",
+   "start": 32,
+   "end": 51,
+   "measure": "Combined self-report diagnosis + clinical surveillance indicator",
+   "source": "CDC MCC Surveillance Reports (early 2000s baseline vs 2022\u20132023 national estimate)"
+  }
+ ]
+}

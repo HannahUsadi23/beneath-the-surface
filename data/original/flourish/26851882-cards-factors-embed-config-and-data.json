@@ -1,0 +1,144 @@
+{
+ "data": {
+  "cards": [
+   {
+    "category": "",
+    "filter": "",
+    "image": "https://public.flourish.studio/uploads/2787243/5633990f-312f-4fcb-b756-8e700dccb5bc.png",
+    "metadata": [],
+    "subtitle": "Lower thresholds and expanded criteria mean more people are classified as sick, even when underlying health hasn\u2019t changed.",
+    "text": [],
+    "title": "Broader Diagnostic Definitions"
+   },
+   {
+    "category": "",
+    "filter": "",
+    "image": "https://public.flourish.studio/uploads/2787243/69a070a5-cfb4-4b9d-9ba1-71164d3e89a5.png",
+    "metadata": [],
+    "subtitle": "Online health content and communities can encourage people to see diagnoses as explanations for identity and experience.",
+    "text": [],
+    "title": "Cultural and Internet Influences"
+   },
+   {
+    "category": "",
+    "filter": "",
+    "image": "https://public.flourish.studio/uploads/2787243/dae87a54-7642-4527-9772-1a2fa0e95ea7.png",
+    "metadata": [],
+    "subtitle": "Modern imaging and tests can detect very small or early changes, often before we know whether they actually matter.",
+    "text": [],
+    "title": "Advanced Medical Technology"
+   },
+   {
+    "category": "",
+    "filter": "",
+    "image": "https://public.flourish.studio/uploads/2787243/49322783-5aa2-422d-bced-a7c2a1d9db87.png",
+    "metadata": [],
+    "subtitle": "Testing more people, especially those at low risk, makes it more likely to find changes that would never cause symptoms or harm.",
+    "text": [],
+    "title": "Overtesting and Expanded Screening"
+   }
+  ]
+ },
+ "data_column_names": {
+  "cards": {
+   "category": "",
+   "filter": "",
+   "image": "Logo",
+   "metadata": [],
+   "subtitle": "Country",
+   "text": [],
+   "title": "Company name"
+  }
+ },
+ "data_metadata": {
+  "cards": {
+   "category": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "filter": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "image": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "metadata": [],
+   "subtitle": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "text": [],
+   "title": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   }
+  }
+ },
+ "settings": {
+  "card_background_color_category": "#fff9f0",
+  "card_background_mode_category": "fixed",
+  "card_border_color": "#ffffff",
+  "card_horizontal_margin": 0.5,
+  "card_padding_bottom": 2,
+  "card_padding_left": 0.5,
+  "card_padding_right": 0.5,
+  "card_padding_top": 0,
+  "card_shadow": true,
+  "card_shadow_blur": 8,
+  "card_shape": "square",
+  "card_space_between": 0.5,
+  "card_vertical_margin": 0.5,
+  "card_width_portrait": 12,
+  "color.categorical_palette": [
+   "#4328e7",
+   "#9654e5",
+   "#ff6283",
+   "#ff8800",
+   "#ffc502",
+   "#007d8e",
+   "#1aa7ee",
+   "#29dae4",
+   "#88e99a",
+   "#019c00",
+   "#c11f1f",
+   "#730000"
+  ],
+  "image_background_color_category": "#fff9f0",
+  "image_background_mode_category": "fixed",
+  "image_blend_mode": "darken",
+  "image_horizontal_margin": 5,
+  "image_styling": true,
+  "image_vertical_margin": 5,
+  "layout.background_color_enabled": false,
+  "layout.body_font": {
+   "name": "Roboto Condensed",
+   "url": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700"
+  },
+  "layout.header_align": "center",
+  "layout.header_text": "Medical, technological, and cultural forces work together to expand how illness is detected, defined, and labeled",
+  "layout.header_text_styling": true,
+  "layout.subtitle": "",
+  "layout.title": "Overdiagnosis is Shaped By Multiple Factors",
+  "legend_categorical.max_width": 100,
+  "legend_categorical.show_legend": false,
+  "subtitle_advanced": true,
+  "subtitle_align": "center",
+  "subtitle_fontsize": 0.9,
+  "text_advanced": true,
+  "text_align": "center",
+  "text_opacity": 0.4,
+  "title_advanced": true,
+  "title_fontsize": 1.5,
+  "layout.footer_logo_enabled": false,
+  "layout.header_logo_enabled": false
+ },
+ "template_id": 96337,
+ "visualisation_version_number": 91
+}

@@ -1,0 +1,127 @@
+[data-speed] { transform: translate3d(0, var(--py, 0px), 0); will-change: transform; }
+
+/* 1. Hero: the title sits inside the water, overlapping the diver's cloud */
+.hero { position: relative; height: 100svh; min-height: 620px; overflow: hidden; }
+.hero__text { position: absolute; z-index: 2; left: var(--gutter); top: 44%; translate: 0 -50%; max-width: 46vw; }
+.hero h1 { font-size: clamp(3.4rem, 2rem + 4.6vw, 5rem); line-height: 0.9; letter-spacing: -0.03em; text-shadow: var(--halo); }
+.hero__subtitle { margin-top: 1.4rem; font-style: italic; font-size: clamp(1.2rem, 1rem + 0.6vw, 1.5rem); color: var(--ink); text-shadow: var(--halo); }
+.hero__byline { margin-top: 0.8rem; font-family: var(--font-sans); font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+.hero__scroll { position: absolute; z-index: 2; bottom: 1.4rem; left: var(--gutter); display: flex; align-items: center; gap: 0.8rem; font-family: var(--font-sans); font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+.hero__scroll i { width: 44px; height: 1px; background: var(--ink-soft); transform-origin: left; animation: stretch 2.4s ease-in-out infinite; }
+@keyframes stretch { 50% { transform: scaleX(0.35); } }
+
+/* Hero: whole diver illustration is visible; the title overlaps the cloud and light beam */
+.hero__diver { position: absolute; left: 46vw; top: 0; height: 100svh; width: auto; max-width: none; }
+
+/* Thought bubbles: the bubble image keeps its tail; text is sized from the bubble width so it always fits */
+.bubble { position: absolute; container-type: inline-size; opacity: 0; transition: opacity 0.7s ease; z-index: 3; }
+.bubble.is-on { opacity: 1; }
+.bubble > img { width: 100%; height: auto; }
+.bubble--flip > img { transform: scaleX(-1); }
+.bubble p { position: absolute; inset: 12% 15% 42% 15%; display: grid; place-items: center; text-align: center; font-style: italic; font-size: 6.6cqw; line-height: 1.2; text-wrap: balance; }
+
+/* Phone scene: girl and her bubble share one box, so the bubble stays attached to her */
+.phone__scene { position: absolute; right: 3vw; bottom: 0; width: min(94vw, 76svh); aspect-ratio: 1700 / 1286; }
+.phone__girl { width: 100%; height: 100%; }
+.phone__bubble { width: 40%; left: 54%; top: -9%; }
+
+/* Fall scene: figure and bubble share one box that moves/rotates together */
+.fall__figure { position: absolute; left: 50%; top: 24svh; width: min(80vw, 56svh); aspect-ratio: 1; translate: -50% 0; transform: translateY(calc(var(--p, 0) * 10svh)) rotate(calc(var(--p, 0) * -10deg)); z-index: 2; }
+.fall__figure > img { width: 100%; height: 100%; }
+.fall__bubble { width: 46%; left: 37%; top: -34%; }
+
+.intro { padding: 22vh var(--gutter) 18vh; }
+.intro__text { display: grid; gap: clamp(2.2rem, 7vh, 4rem); max-width: 36rem; margin: 0 auto; }
+.intro__text .prose { font-size: clamp(1.15rem, 1.05rem + 0.3vw, 1.375rem); line-height: 1.55; max-width: none; }
+
+/* 2. Phone: sticky stage; scroll picks one of three beats */
+.phone { position: relative; height: 300vh; }
+.phone__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.phone__cards { position: absolute; inset: 3svh 0 auto; height: 33svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
+.phone__cards.is-on { opacity: 1; }
+.phone__track { display: flex; gap: 2.4vw; height: 100%; width: max-content; animation: marquee 70s linear infinite; }
+.phone__track img { height: 100%; width: auto; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.phone__lines { position: absolute; left: var(--gutter); bottom: 9svh; width: min(26rem, 40vw); display: grid; z-index: 4; }
+.phone__line { grid-area: 1 / 1; align-self: end; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.phone__line.is-on { opacity: 1; transform: none; }
+.phone__time { font-family: var(--font-sans); font-weight: 600; letter-spacing: 0.04em; }
+
+/* 2b. Fall: the water column drifts up and cards rise past the figure */
+.fall { position: relative; height: 340vh; }
+.fall__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.fall__art { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); }
+.fall__water { position: absolute; left: 50%; top: 0; height: 210svh; width: auto; max-width: none; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh)); opacity: 0.9; }
+.fall__card { position: absolute; left: var(--x); top: 0; height: calc(var(--h, 36) * 1svh); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; }
+.fall__lines { position: absolute; right: var(--gutter); top: 34svh; z-index: 3; width: min(24rem, 26vw); }
+.fall__line { opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.fall__line.is-on { opacity: 1; transform: none; }
+
+/* 3. Meaning: one text column with the vines illustration beside it */
+.meaning { position: relative; padding: 14vh var(--gutter); overflow: hidden; display: grid; grid-template-columns: minmax(0, 32rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; max-width: 1200px; margin: 0 auto; }
+.meaning__text { display: grid; gap: 2.4rem; }
+.meaning__text .prose { max-width: none; }
+.meaning__text .prose:last-child { font-style: italic; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 2rem); line-height: 1.3; }
+.meaning__vines { width: 100%; max-width: 380px; height: auto; justify-self: center; }
+
+/* Chart scenes */
+.chart-scene { padding: 9vh var(--gutter); max-width: 1360px; margin: 0 auto; }
+.chart-scene__sub { text-align: center; font-family: var(--font-sans); color: var(--ink-soft); margin: 0.5rem auto 1.6rem; max-width: 40rem; font-size: 1rem; line-height: 1.4; text-wrap: balance; }
+.chart-scene__grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.chart-scene__text { display: grid; gap: 1.5rem; position: sticky; top: 16vh; }
+.chart-scene__text .prose { font-size: clamp(1.1rem, 1.02rem + 0.25vw, 1.25rem); line-height: 1.5; }
+.chart-scene > h2 { max-width: 34ch; margin-inline: auto; font-size: clamp(1.6rem, 1.3rem + 0.9vw, 2rem); line-height: 1.15; font-weight: 420; }
+.chart { margin: 0; }
+
+/* 7. Patterns */
+.patterns { position: relative; padding: 10vh var(--gutter) 12vh; overflow: hidden; }
+.patterns__table { display: block; margin: 0 auto; height: min(62svh, 52vw); width: auto; max-width: none; }
+.patterns__text { position: relative; display: grid; gap: 2rem; justify-items: center; text-align: center; margin: 2rem auto 0; max-width: 34rem; }
+.patterns__text .prose:last-child { font-style: italic; }
+
+
+/* 9. Conclusion */
+/* Conclusion: text left, whole queue illustration right (stacked on small screens) */
+.conclusion { position: relative; padding: 14vh var(--gutter) 10vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 2rem; align-items: center; }
+.conclusion__text { position: relative; z-index: 2; display: grid; gap: 2.2rem; justify-items: start; max-width: 34rem; }
+.conclusion__q { font-size: clamp(1.5rem, 1.15rem + 1.1vw, 2.2rem) !important; line-height: 1.15 !important; font-style: italic; max-width: 30rem; }
+.conclusion__queue { width: 100%; margin: 0; }
+
+.sources { max-width: 46rem; margin: 0 auto; padding: 4vh var(--gutter) 10vh; font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-soft); line-height: 1.5; }
+.sources h2 { text-align: left; padding: 0; font-size: 1.4rem; margin-bottom: 1rem; color: var(--ink); }
+.sources li { margin-bottom: 0.6rem; }
+
+@media (max-width: 820px) {
+  .conclusion { grid-template-columns: 1fr; }
+  .hero__diver { left: 24vw; height: 86svh; top: 12svh; }
+  .phone__scene { right: 3vw; bottom: 16svh; }
+  .phone__bubble { width: 56%; left: 42%; top: -30%; }
+  .fall__figure { top: 28svh; }
+  .fall__bubble { width: 56%; left: 30%; top: -43%; }
+  .chart-scene__grid { grid-template-columns: 1fr; }
+  .chart-scene__text { position: static; }
+  .hero__text { top: 18%; max-width: 90vw; }
+  .phone { height: 280vh; }
+  .phone__cards { height: 30svh; }
+  .phone__lines { width: calc(100% - 2 * var(--gutter)); bottom: 3svh; }
+  .fall { height: 300vh; }
+  .fall__card { height: calc(var(--h, 36) * 0.78svh); }
+  .fall__lines { right: auto; left: var(--gutter); top: auto; bottom: 4svh; width: calc(100% - 2 * var(--gutter)); }
+  .meaning { grid-template-columns: 1fr; }
+  .meaning__vines { max-width: 240px; }
+  .patterns__table { height: auto; width: 96vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-speed] { transform: none; will-change: auto; }
+  .hero__scroll i { animation: none; }
+  .phone, .fall { height: auto; }
+  .phone__stage, .fall__stage { position: static; height: auto; overflow: visible; display: grid; gap: 1.5rem; padding: 4rem var(--gutter); justify-items: center; }
+  .phone__cards { position: static; height: 30svh; opacity: 1; transform: none; overflow-x: auto; width: 100%; }
+  .phone__track { animation: none; }
+  .fall__card { height: 30svh; }
+  .fall__water { display: none; }
+  .fall__art { display: contents; -webkit-mask-image: none; mask-image: none; }
+  .phone__lines { display: grid; gap: 1rem; }
+  .phone__line { grid-area: auto; }
+}

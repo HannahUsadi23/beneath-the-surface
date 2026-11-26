@@ -1,0 +1,185 @@
+{
+ "data": {
+  "data": [
+   {
+    "color_category": "Diabetes",
+    "id": "Diabetes",
+    "metadata": [
+     "Diagnosed clinical prevalence (NHANES lab confirmation + self-report)",
+     "Chronic Metabolic",
+     "CDC NHANES (1999\u20132000 and 2021\u20132022), CDC FastStats Diabetes Report"
+    ],
+    "values": [
+     5.9,
+     11.3
+    ]
+   },
+   {
+    "color_category": "Obesity",
+    "id": "Obesity",
+    "metadata": [
+     "BMI-based measurement (objective anthropometric surveillance)",
+     "Chronic Metabolic",
+     "CDC NHANES Adult Obesity Surveillance (1999\u20132000 vs 2021\u20132022)"
+    ],
+    "values": [
+     30.5,
+     41.9
+    ]
+   },
+   {
+    "color_category": "Hypertension",
+    "id": "Hypertension",
+    "metadata": [
+     "Blood pressure measurement + reported antihypertensive medication use",
+     "Cardiovascular",
+     "CDC NHANES Hypertension Surveillance (1999\u20132000 vs 2021\u20132022)"
+    ],
+    "values": [
+     28.2,
+     45.4
+    ]
+   },
+   {
+    "color_category": "Chronic Kidney Disease",
+    "id": "Chronic Kidney Disease",
+    "metadata": [
+     "Clinical biomarkers (eGFR and albuminuria criteria)",
+     "Organ-specific chronic illness",
+     "CDC CKD Surveillance System (baseline 1999\u20132000 vs 2021\u20132022 estimates)"
+    ],
+    "values": [
+     10.5,
+     15
+    ]
+   },
+   {
+    "color_category": "Multiple Chronic Conditions",
+    "id": "Multiple Chronic Conditions",
+    "metadata": [
+     "Combined self-report diagnosis + clinical surveillance indicator",
+     "Multi-condition morbidity indicator",
+     "CDC MCC Surveillance Reports (early 2000s baseline vs 2022\u20132023 national estimate)"
+    ],
+    "values": [
+     32,
+     51
+    ]
+   }
+  ]
+ },
+ "data_column_names": {
+  "data": {
+   "color_category": "Condition",
+   "id": "Condition",
+   "metadata": [
+    "MeasurementType",
+    "Category",
+    "Sources"
+   ],
+   "values": [
+    "1999\u20132000",
+    "2021\u20132022"
+   ]
+  }
+ },
+ "data_metadata": {
+  "data": {
+   "color_category": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "id": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "metadata": [
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    },
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    },
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    }
+   ],
+   "values": [
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    }
+   ]
+  }
+ },
+ "settings": {
+  "axis_font_size": 1.4,
+  "axis_labels_position": "top",
+  "circle_radius": 0.5,
+  "color.categorical_custom_palette": "",
+  "color.categorical_palette": [
+   "#135ae1",
+   "#f54e8b",
+   "#2197ff",
+   "#9852d9",
+   "#058896",
+   "#fa6502",
+   "#09aa64",
+   "#de2c35",
+   "#a7abaf",
+   "#808080"
+  ],
+  "curve": "linear",
+  "formatting.suffix": "%",
+  "labels_name_position": "side",
+  "labels_position": "start",
+  "layout.background_color_enabled": false,
+  "layout.background_image_enabled": true,
+  "layout.background_image_position": "bottom center",
+  "layout.background_image_size": "contain",
+  "layout.background_image_src": "https://public.flourish.studio/uploads/2787243/d888d3e1-d842-4648-a7e7-045be442cf4e.png",
+  "layout.body_font": {
+   "name": "Roboto Condensed",
+   "url": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700"
+  },
+  "layout.border.enabled": false,
+  "layout.header_align": "center",
+  "layout.header_text": "Based on percent of Americans affected with mental illness within the last two decades\n",
+  "layout.layout_order": "stack-default",
+  "layout.margin_right": 0.7,
+  "layout.margin_top": 1,
+  "layout.max_width_target": "none",
+  "layout.space_between_sections": "custom",
+  "layout.subtitle": "",
+  "layout.title": "Medical Illness Rates Are Also Increasing",
+  "legend_categorical.show_legend": false,
+  "line_labels.data_point_margin": 0.75,
+  "line_labels.max_width": 12,
+  "line_labels.overlap_mode": "spread",
+  "popup.mode": "popup",
+  "popup.popup_custom_header": "Statistic Detail",
+  "popup.popup_custom_main": "<b>Illness: </b> {{Condition}}\n<div></div>\n<b>Measurement Type: </b> {{MeasurementType}}\n<div></div><b>Source: </b> {{Sources}}",
+  "popup.popup_is_custom": true,
+  "selected_slopes": "\n",
+  "slope_width": 2,
+  "value_type": "scores",
+  "layout.footer_logo_enabled": false,
+  "layout.header_logo_enabled": false
+ },
+ "template_id": 91589,
+ "visualisation_version_number": 87
+}

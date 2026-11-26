@@ -1,0 +1,93 @@
+# PROGRESS.md
+
+## Cleanup pass 4 (2026-11-26)
+- **Bridge into ADHD:** the section after the fall now reads: "One of the most common diagnoses I saw, and the one I identified with most, was ADHD." → ADHD is legitimate / can change a life / online communities can help → "But it made me curious how we arrive at a diagnosis…" → the birthday line. [APPROVED fact from Hannah: she identified with ADHD content.]
+- **Layout of that section:** one left-aligned text column with the vines illustration beside it at a larger size; the floating light-beam art was removed.
+- **Slope charts removed** (per Hannah); the zoom-out section, its text and the slope chart code are gone (`src/charts/slope.js` deleted; the slope data files remain in `data/`).
+- **Fall scene:** reading text moved from the bottom right to the upper right beside the figure, visible from the start of the scene; thought bubble re-positioned so its tail ends just above her head (checked numerically: tail end within ~8px of the head point at desktop and ~4px at mobile; I could not re-view screenshots, so please confirm by eye).
+- **Subtitle (PROPOSED, needs your OK):** "What childhood ADHD diagnoses reveal about where, and when, a child is born".
+- **Text tightened** in the rates, map, age, patterns sections without changing facts.
+- No console errors, no horizontal overflow at 1440 or 390 wide.
+
+## Cleanup pass 3 (2026-11-26)
+**Narrative (approved text from Hannah):** phone scene now runs "Despite keeping myself busy with classes and internships, I felt increasingly disconnected from my own life." → "2:38 a.m." (+ thought bubble) → "And my feed seemed to have an explanation for everything." (card strip) → fall scene: "At first, it was comforting to recognize myself in these videos. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing." The old closing intro sentence ("…depends on the context in which we exist") and the "This explains so much" line were removed; the ADHD hand-off is the two lines "This got me interested in how we arrive at medical diagnoses…" and "Something as seemingly arbitrary as a child's birthday was associated with…" (no causal link to social media).
+**Fixed:** fall-scene thought bubble moved to the left of the figure, flipped so its tail runs toward her head (also on mobile); feed cards redistributed to the left half at varied sizes and speeds so they pass beside the figure and clear the text, which now sits at the right; card text no longer collides with art. Type scale reset (hero title ≤80px, chapter headings ~30-44px, chart titles 26-32px, narrative 18-22px, chart subtitles ~16px, axis labels 12-14px, source notes ~12px); chart title/subtitle spacing tightened; sources list smaller.
+**Checked:** full scroll at 1440×900 with no console errors and no near-empty screens; fall scene at 1440 and 390 wide. **Limitation:** my screenshot-viewing quota ran out partway through this pass, so the final full-page visual review of the chart sections and the mobile sweep were not re-inspected by eye after the type-scale change; please eyeball them.
+**Unresolved / needs your input:** the phone-scene thought bubble is the right way round for her pose but the girl is in a different composition than the original recording (needs your check); subtitle and portfolio link placeholders; rates chart still uses reference values; pacing is still an estimate; factor cards unplaced; reduced-motion fall scene is a plain stack.
+
+## Cleanup pass 2 (2026-11-26)
+Checked every scene at 1440×900 and 390×844 (screenshot every ~0.7 viewport, no console errors).
+**Fixed**
+- **Hero:** the diver illustration was clipped top and bottom; the whole drawing is now visible (100svh tall) with the title overlapping its cloud.
+- **Thought bubbles:** each bubble now shares a box with its speaker (girl on the bed, falling figure), so the tail stays attached at every screen size. The phone-scene bubble is mirrored so its tail points to her head. Text is sized from the bubble width (container units) and fits inside the cloud; the bubble no longer overlaps the card strip.
+- **Stray edge on a card:** the "Find out what's really going on" falling card carried a strip of unrelated blue wash at its right edge; cropped in `scripts/optimize-images.mjs` (original untouched).
+- **Images:** I looked at every image on the page: all come from `originals/` (or the downloaded Flourish card art, which is not on the page). I found no screenshot used as content. If you saw one, tell me where.
+- **Chart titles:** "Parent-reported ADHD diagnoses in U.S. children have risen since 1997"; "ADHD diagnosis rates vary widely from state to state"; "Teachers suspect ADHD more often in the youngest children in a class"; "Reported rates of several psychological conditions have risen" / "So have rates of several chronic medical conditions" (each with "Each line counts something different…"). Rates chart now labels both surveys by full name on the chart, DSM markers sit at the bottom so they don't collide, and the y-axis reads "Share of children ever diagnosed (%)". Pictogram annotations read "← Oldest in class" / "Youngest in class →". Map labels moved off neighbouring states.
+- **Layout:** chart text column smaller so charts lead; conclusion is now text left, whole queue illustration right (stacked on phones); mobile charts: only the rates, pictogram and slope charts scroll sideways, the map fits the screen.
+- **Typography:** variable Newsreader (optical sizing for display headings) plus variable Source Sans 3.
+**Unresolved / needs your input**
+- Subtitle and portfolio link are still placeholders.
+- Rates chart still uses the brief's reference points, not your Flourish series; lighter-segment meaning unknown.
+- The fall scene's cards overlap the figure briefly as they pass; say if you want them kept clear of her.
+- The sticky pacing (phone 300vh, fall 340vh) is still my estimate from the recording.
+- Reduced-motion fall scene is a plain stack.
+- Factor cards (Flourish art) are not placed anywhere; decide if they belong in the story.
+
+## Visual refinement pass 1 (2026-11-26)
+Reviewed the whole scroll at 1440×900 and 390×844 (headless Chrome, a screenshot every ~0.55 viewport) plus reduced-motion; no console errors. No artwork, claims or datasets were changed.
+- **Type:** Newsreader (headings, narrative) and Source Sans 3 (charts, annotations, notes, controls). Main title is sentence case ("Beneath the surface"). Righteous / Roboto Mono removed.
+- **Text:** all rectangular text backgrounds removed; narrative sits on the page with a soft paper halo, larger serif sizes, some lines italic for emphasis. Draft banner removed from the site (draft status lives in this file).
+- **Hero:** diver enlarged and moved left so the light beam and cloud run into the title; second shell and extra beam removed; scroll cue is a thin line.
+- **Phone scene:** girl scaled up and moved right; text bottom-left; card strip visible but dim from the start and brightens on the "feed" beat; thought bubble above her head; scene 420vh → 300vh.
+- **Fall scene:** cards moved to x 34-78% so they no longer cross the bottom-left text; scene 340vh; figure and water larger.
+- **Stray mark:** a small arc to the right of the girl-bed drawing (outside the drawing) is cropped by `scripts/optimize-images.mjs`; the original file is untouched.
+- **Layout:** removed over-tall empty sections (patterns, conclusion, zoom padding); conclusion now reads text first, then the queue illustration.
+- **Charts:** larger type, direct labels, DSM annotations, highest/lowest state callouts on the map, month-graded colour in the pictogram, palette taken from the artwork (ochre, rust, plum, rose, teal, blue). Methodology notes collapsed under "About this chart/study" and "What each line measures"; each chart keeps a data table. On phones, charts keep readable text and scroll sideways.
+- **Closing:** the pill button became an editorial italic text link with an arrow.
+- **Still open:** subtitle and portfolio link are placeholders; rates chart uses reference points (not the original Flourish series); mobile charts need sideways scrolling; reduced-motion fall scene is a plain stack and could be composed better; the hero/phone/fall pacing was matched to the recording only by eye.
+
+## Site v0.1 built (2026-11-26)
+Vite + vanilla JS + D3. Run `npm run dev` (port 5180). Scenes: hero (parallax diver), scroll-driven phone scene (4 beats), meaning, ADHD rates chart, state map (2 periods), relative-age pictogram, patterns, slope charts, conclusion, sources. Reduced-motion and mobile layouts checked in Chrome screenshots; charts have data tables. Lyme art excluded. Text in `content/story.js` (tone made more natural per Hannah).
+**Known draft limits:** (1) rates chart uses reference points from the brief (1997, 2007, 2012, 2018, 2022-2024), NOT the original Flourish dataset; lighter-segment meaning unresolved; (2) relative-age chart uses the corrected September row (28.6 / 22.2; original kept in data/original); (3) map shows "ever diagnosed" only (block labels unverified); (4) slope-chart data are original Flourish values with unmatched sources; (5) subtitle and button link are placeholders; (6) DSM wording and CDC numbers marked VERIFY in story.js; (7) hero/phone animation is a first interpretation of the recording, not yet tuned for pacing; (8) Flourish card art (factor-*.webp) is optimized but not placed on the page yet; (9) a draft banner is shown at the top.
+Divvy project: separate repo/folder; this project shares no files with it.
+
+## Done (Phase 1, discovery)
+- Extracted full original text from the Vev ZIP → ORIGINAL_NARRATIVE.md (DOM order).
+- Inventoried 38 PNGs + manifest; extracted a contact sheet of the 53 s recording (`docs/reference/recording-contact-sheet.png`).
+- Drafted AGENTS, NARRATIVE (structure + flagged passages), ASSET_INVENTORY, SOURCES (unverified), PROJECT_PLAN.
+- Originals untouched. Temp working files in `/tmp` only.
+
+## Not done yet
+- Visual contact sheet of all 38 PNGs to confirm scene mapping.
+- Parse the Vev JSON blob for layout/animation info.
+- Verify sources against primaries (nothing verified yet).
+- Original-site reading order confirmation. I worked from the export, not the live site (not browsed).
+
+## Decisions
+- [APPROVED 2026-11-26] Hannah supplied the intro text (4 paragraphs). It now opens the story before the phone scene. New autobiographical facts she gave in it: family was halfway across the world during the pandemic; online classes and internships; nearly every waking hour on a screen; noticed a shift in how people talked about mental health online; recognized things in herself from symptom videos; a name felt comforting; wondered whether what she felt was a product of the circumstances. The old "meaning.c" line ("What I kept coming back to…") was removed as a duplicate of intro paragraph 4.
+- Fall scene: the water column was hard-clipped by the sticky stage as it scrolled away; artwork now sits in a masked layer (`.fall__art`) so it fades at the top and bottom.
+- [PROPOSED 2026-11-26] NARRATIVE.md §6 "Working narrative v1" is the current full draft. Hannah: card captions are implied to be posts she saw; "pathological condition" line softened to "Maybe this is what's wrong with me." Hannah will tweak lines herself.
+- [APPROVED 2026-11-26] The whole phone scene may be attributed to Hannah's own experience. Only fact given: she felt really unfocused and checked out of everything during COVID. No other autobiographical details may be added.
+- The four Flourish card illustrations are not in the zip or `originals/`; Hannah cannot find the full-res originals for now, so use the downloaded copies.
+- [APPROVED 2026-11-26] Lyme charts/research are excluded entirely.
+- [APPROVED 2026-11-26] Keep the two slope charts, placed at the end, rewritten in a more inquisitive, less explanatory tone (proposed wording in NARRATIVE.md §4; data issues in VISUALIZATION_AUDIT.md).
+- Card illustrations from Flourish 26851882 downloaded for review (ASSET_INVENTORY.md).
+- [APPROVED] Project lives inside the assets folder, in `beneath-the-surface/`.
+- [APPROVED] Recording may be read (read-only).
+
+## Open questions for Hannah
+**Editorial**
+- Q-E1 Keep or cut the prediabetes/O'Sullivan section? Keep "illness identity"?
+- Q-E2 New subtitle/title framing: your own words or choose from my options?
+- Q-E3 Do the broad intro charts (psych conditions / medical illness rates) stay, become a question, or go?
+- Q-R1 Confirm reading order of Lyme/ADHD/prediabetes (live site vs export differ?).
+- Q-A1 Which images are the Lyme pier/fog scene? Which are the 8 marquee cards? What are `enWAnq1iHY`, `hl3Y7wsN1R`, the spiky figure?
+- Q-A2 Can you export Flourish data (map, scatter, area, slope) and the shell video? Do you have a mobile recording?
+
+**Personal experience (do not attribute anything until answered)**
+- Q-P1 Where/how old were you in 2020–21, and were you spending time on which platforms (TikTok, Instagram, YouTube, Reddit)?
+- Q-P2 What kind of content did you see? Which of the card captions ("5 signs u have autism", etc.) are real memories vs. illustrative?
+- Q-P3 Is the 2:38 am scene something that happened to you, or composite? What were you feeling?
+- Q-P4 Did you or friends seek a diagnosis? Share only what you're comfortable publishing.
+- Q-P5 What questions did it raise, and what moved you toward childhood ADHD?
+- Q-P6 What tone/words feel like you? Anything you want left out?

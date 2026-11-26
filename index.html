@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beneath the Surface</title>
+    <link rel="icon" href="data:," />
+    <meta name="description" content="An illustrated look at diagnosis, uncertainty and context, through childhood ADHD." />
+    <link rel="preload" as="image" href="/illustrations/diver.webp" />
+  </head>
+  <body>
+    <main id="story">
+      <!-- 1. Opening -->
+      <header class="hero scene" data-parallax-scene>
+        <img class="hero__diver" src="/illustrations/diver.webp" alt="A diver in blue water follows a beam of yellow light toward a shell on the sea floor." data-speed="-0.12" />
+        <div class="hero__text">
+          <h1 data-t="hero.title"></h1>
+          <p class="hero__subtitle" data-t="hero.subtitle"></p>
+          <p class="hero__byline" data-t="hero.byline"></p>
+        </div>
+        <p class="hero__scroll" aria-hidden="true"><span data-t="hero.scroll"></span><i></i></p>
+      </header>
+
+      <section class="intro">
+        <div class="intro__text">
+          <p class="prose reveal" data-t="intro.a"></p>
+          <p class="prose reveal" data-t="intro.b"></p>
+          <p class="prose reveal" data-t="intro.c"></p>
+        </div>
+      </section>
+
+      <!-- 2. The phone -->
+      <section class="phone" id="phone" data-beats="3" aria-label="A late night on my phone">
+        <div class="phone__stage">
+          <div class="phone__cards" data-step="3" aria-hidden="true">
+            <div class="phone__track">
+              <img src="/illustrations/card-going-on.webp" alt="" />
+              <img src="/illustrations/card-adhd-finger.webp" alt="" />
+              <img src="/illustrations/card-autism.webp" alt="" />
+              <img src="/illustrations/card-ptsd.webp" alt="" />
+              <img src="/illustrations/card-adhd.webp" alt="" />
+              <img src="/illustrations/card-bipolar.webp" alt="" />
+              <img src="/illustrations/card-going-on.webp" alt="" />
+              <img src="/illustrations/card-adhd-finger.webp" alt="" />
+              <img src="/illustrations/card-autism.webp" alt="" />
+              <img src="/illustrations/card-ptsd.webp" alt="" />
+              <img src="/illustrations/card-adhd.webp" alt="" />
+              <img src="/illustrations/card-bipolar.webp" alt="" />
+            </div>
+          </div>
+          <div class="phone__scene">
+            <img class="phone__girl" src="/illustrations/girl-bed.webp" alt="Illustration of a person lying on a bed, lit by the glow of a phone." />
+            <div class="bubble bubble--flip phone__bubble" data-step="2">
+              <img src="/illustrations/thought-bubble.webp" alt="" />
+              <p data-t="phone.wish"></p>
+            </div>
+          </div>
+          <div class="phone__lines">
+            <p class="prose phone__line" data-step="1" data-t="phone.setup"></p>
+            <p class="prose phone__line phone__time" data-step="2" data-t="phone.time"></p>
+            <p class="prose phone__line" data-step="3" data-t="phone.feed"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2b. Falling: cards drift past as I sink -->
+      <section class="fall" id="fall" data-beats="2" aria-label="Falling through the posts">
+        <div class="fall__stage">
+          <div class="fall__art">
+            <img class="fall__water" src="/illustrations/water-column.webp" alt="" />
+            <img class="fall__card" style="--x: 12%; --start: 110svh; --s: 1.1; --r: -8deg; --h: 30" src="/illustrations/fall-find-out.webp" alt="" />
+          <img class="fall__card" style="--x: 3%; --start: 165svh; --s: 1.35; --r: 7deg; --h: 40" src="/illustrations/fall-bipolar.webp" alt="" />
+          <img class="fall__card" style="--x: 22%; --start: 205svh; --s: 1.25; --r: -6deg; --h: 34" src="/illustrations/fall-autism.webp" alt="" />
+          <img class="fall__card" style="--x: 38%; --start: 130svh; --s: 1.0; --r: 9deg; --h: 30" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 8%; --start: 255svh; --s: 1.5; --r: 5deg; --h: 36" src="/illustrations/fall-ptsd.webp" alt="" />
+            <div class="fall__figure">
+            <img src="/illustrations/falling-phone.webp" alt="A person with long hair tumbles through blue water, holding a phone." />
+            <div class="bubble bubble--flip fall__bubble" data-step="2">
+              <img src="/illustrations/thought-bubble.webp" alt="" />
+              <p data-t="phone.maybe"></p>
+            </div>
+          </div>
+          <div class="fall__lines">
+            <p class="prose fall__line" data-step="1 2" data-t="phone.sick"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. What a diagnosis can do -->
+      <section class="meaning scene" data-parallax-scene>
+        <div class="meaning__text">
+          <p class="prose reveal" data-t="meaning.a"></p>
+          <p class="prose reveal" data-t="meaning.b"></p>
+          <p class="prose reveal" data-t="meaning.c"></p>
+          <p class="prose reveal" data-t="meaning.d"></p>
+        </div>
+        <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
+      </section>
+
+      <!-- 4. ADHD rates -->
+      <section class="chart-scene" id="rates">
+        <h2 data-t="rates.title"></h2>
+        <p class="chart-scene__sub" data-t="rates.subtitle"></p>
+        <div class="chart-scene__grid">
+          <figure class="chart" id="chart-rates"></figure>
+          <div class="chart-scene__text">
+            <p class="prose reveal" data-t="rates.a"></p>
+            <p class="prose reveal" data-t="rates.b"></p>
+            <p class="prose reveal" data-t="rates.c"></p>
+            <p class="prose reveal" data-t="rates.d"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. State map -->
+      <section class="chart-scene" id="map">
+        <h2 data-t="map.title"></h2>
+        <p class="chart-scene__sub" data-t="map.subtitle"></p>
+        <div class="chart-scene__grid chart-scene__grid--flip">
+          <figure class="chart" id="chart-map"></figure>
+          <div class="chart-scene__text">
+            <p class="prose reveal" data-t="map.a"></p>
+            <p class="prose reveal" data-t="map.b"></p>
+            <p class="prose reveal note" data-t="map.note"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Relative age -->
+      <section class="chart-scene" id="age">
+        <h2 data-t="age.title"></h2>
+        <p class="chart-scene__sub" data-t="age.subtitle"></p>
+        <div class="chart-scene__grid">
+          <figure class="chart" id="chart-age"></figure>
+          <div class="chart-scene__text">
+            <p class="prose reveal" data-t="age.a"></p>
+            <p class="prose reveal" data-t="age.b"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Reading the patterns -->
+      <section class="patterns scene" data-parallax-scene>
+        <img class="patterns__table" src="/illustrations/table.webp" alt="People seated around a long table, with a green shell above them." data-speed="0.05" />
+        <div class="patterns__text">
+          <p class="prose reveal" data-t="patterns.a"></p>
+          <p class="prose reveal" data-t="patterns.b"></p>
+        </div>
+      </section>
+
+      <!-- 9. Return to the surface -->
+      <section class="conclusion scene" data-parallax-scene>
+        <div class="conclusion__text">
+          <p class="prose reveal" data-t="conclusion.a"></p>
+          <p class="prose reveal conclusion__q" data-t="conclusion.q"></p>
+          <p class="prose reveal" data-t="conclusion.b"></p>
+          <p class="prose reveal" data-t="conclusion.c"></p>
+          <a class="link-button" data-t="conclusion.button" data-href="conclusion.buttonHref"></a>
+        </div>
+        <img class="conclusion__queue" src="/illustrations/queue.webp" alt="A line of people walking toward a small green plant." data-speed="0.05" />
+      </section>
+
+      <footer class="sources">
+        <h2 data-t="sources.title"></h2>
+        <ul id="source-list"></ul>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

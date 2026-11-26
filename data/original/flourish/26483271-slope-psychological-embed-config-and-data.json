@@ -1,0 +1,240 @@
+{
+ "data": {
+  "data": [
+   {
+    "color_category": "ADHD (Children)",
+    "id": "ADHD (Children)",
+    "metadata": [
+     "ADHD (Children)",
+     null,
+     11.4,
+     6,
+     11.4,
+     "Ever diagnosed (parent report survey)",
+     "Neurodevelopmental",
+     "CDC National Survey of Children\u2019s Health (2022); historic estimate from CDC archived surveys and meta-analysis"
+    ],
+    "values": [
+     6,
+     11.4
+    ]
+   },
+   {
+    "color_category": "Autism (Children)",
+    "id": "Autism (Children)",
+    "metadata": [
+     "Autism (Children)",
+     0.67,
+     2.8,
+     0.67,
+     3,
+     "CDC surveillance of 8-year-olds (diagnosed or educational classification)",
+     "Neurodevelopmental",
+     "CDC ADDM Network 2000 and 2022 surveillance"
+    ],
+    "values": [
+     0.67,
+     3
+    ]
+   },
+   {
+    "color_category": "Tourette Syndrome (Children)",
+    "id": "Tourette Syndrome (Children)",
+    "metadata": [
+     "Tourette Syndrome (Children)",
+     null,
+     0.3,
+     0.3,
+     0.6,
+     "Ever diagnosed survey estimate",
+     "Neurodevelopmental",
+     "CDC National Survey of Children\u2019s Health; NIMH overview (range rather than precise trend)"
+    ],
+    "values": [
+     0.3,
+     0.6
+    ]
+   },
+   {
+    "color_category": "Bipolar Disorder (Adults)",
+    "id": "Bipolar Disorder (Adults)",
+    "metadata": [
+     "Bipolar Disorder (Adults)",
+     null,
+     null,
+     1,
+     2.8,
+     "Structured diagnostic interview prevalence",
+     "Mood / Bipolar Spectrum",
+     "National Comorbidity Survey Replication (NCS-R 2001\u20132003) and later adult mental health estimates"
+    ],
+    "values": [
+     1,
+     2.8
+    ]
+   },
+   {
+    "color_category": "PTSD (Adults)",
+    "id": "PTSD (Adults)",
+    "metadata": [
+     "PTSD (Adults)",
+     3.6,
+     null,
+     2,
+     4,
+     "Structured diagnostic interview",
+     "Trauma-linked",
+     "National Comorbidity Survey; VA & NIMH PTSD epidemiology reports"
+    ],
+    "values": [
+     2,
+     4
+    ]
+   }
+  ]
+ },
+ "data_column_names": {
+  "data": {
+   "color_category": "Condition",
+   "id": "Condition",
+   "metadata": [
+    "Condition",
+    "StatDetailsB",
+    "StatDetailsC",
+    "1999\u20132000",
+    "2021\u20132022",
+    "MeasurementType",
+    "Category",
+    "Sources"
+   ],
+   "values": [
+    "1999\u20132000",
+    "2021\u20132022"
+   ]
+  }
+ },
+ "data_metadata": {
+  "data": {
+   "color_category": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "id": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "metadata": [
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    },
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    },
+    {
+     "type": "string",
+     "type_id": "string$arbitrary_string",
+     "output_format_id": "string$arbitrary_string"
+    }
+   ],
+   "values": [
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    },
+    {
+     "type": "number",
+     "type_id": "number$comma_point",
+     "output_format_id": "number$comma_point"
+    }
+   ]
+  }
+ },
+ "settings": {
+  "axis_font_size": 1.4,
+  "axis_labels_position": "top",
+  "circle_radius": 0.5,
+  "color.categorical_custom_palette": "",
+  "color.categorical_extend": false,
+  "color.categorical_palette": [
+   "#135ae1",
+   "#f54e8b",
+   "#2197ff",
+   "#9852d9",
+   "#058896",
+   "#fa6502",
+   "#09aa64",
+   "#de2c35",
+   "#a7abaf",
+   "#808080"
+  ],
+  "curve": "linear",
+  "formatting.suffix": "%",
+  "labels_name_position": "side",
+  "labels_position": "start",
+  "layout.background_color": "#f50000",
+  "layout.background_color_enabled": false,
+  "layout.background_image_enabled": true,
+  "layout.background_image_position": "bottom center",
+  "layout.background_image_size": "contain",
+  "layout.background_image_src": "https://public.flourish.studio/uploads/2787243/9e523917-3dce-465c-bd30-33a64d62a905.png",
+  "layout.body_font": {
+   "name": "Roboto Condensed",
+   "url": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700"
+  },
+  "layout.border.enabled": false,
+  "layout.header_align": "center",
+  "layout.header_text": "Based on percent of Americans affected with mental illness within the last two decades",
+  "layout.layout_order": "stack-default",
+  "layout.margin_top": 1,
+  "layout.max_width_target": "none",
+  "layout.space_between_sections": "custom",
+  "layout.subtitle": "",
+  "layout.title": "Psychological Illness Rates are Increasing ",
+  "legend_categorical.show_legend": false,
+  "line_labels.data_point_margin": 0.75,
+  "line_labels.max_width": 12,
+  "line_labels.overlap_mode": "spread",
+  "popup.mode": "popup",
+  "popup.popup_custom_header": "Statistic Detail",
+  "popup.popup_custom_main": "<b>Illness: </b> {{Condition}}\n<div></div>\n<b>Measurement Type: </b> {{MeasurementType}}\n<div></div><b>Source: </b> {{Sources}}",
+  "popup.popup_is_custom": true,
+  "selected_slopes": "",
+  "value_type": "scores",
+  "layout.footer_logo_enabled": false,
+  "layout.header_logo_enabled": false
+ },
+ "template_id": 91589,
+ "visualisation_version_number": 212
+}

@@ -1,0 +1,224 @@
+{
+ "data": {
+  "data": [
+   {
+    "icon_id": "shell",
+    "main_category": "Oct",
+    "metadata": [],
+    "values": [
+     "7",
+     "9.3"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Nov",
+    "metadata": [],
+    "values": [
+     "12.4",
+     "17.1"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Dec",
+    "metadata": [],
+    "values": [
+     "13.4",
+     "16.2"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Jan",
+    "metadata": [],
+    "values": [
+     "10.7",
+     "17.7"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Feb",
+    "metadata": [],
+    "values": [
+     "16.1",
+     "16.4"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Mar",
+    "metadata": [],
+    "values": [
+     "17.9",
+     "23.5"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Apr",
+    "metadata": [],
+    "values": [
+     "17.3",
+     "19.2"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "May",
+    "metadata": [],
+    "values": [
+     "16.3",
+     "17.6"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "June",
+    "metadata": [],
+    "values": [
+     "27.3",
+     "27.5"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "July",
+    "metadata": [],
+    "values": [
+     "22.6",
+     "26"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Aug",
+    "metadata": [],
+    "values": [
+     "29",
+     "29.2"
+    ]
+   },
+   {
+    "icon_id": "",
+    "main_category": "Sept",
+    "metadata": [],
+    "values": [
+     "27.3",
+     "27.5"
+    ]
+   }
+  ],
+  "icons": []
+ },
+ "data_column_names": {
+  "data": {
+   "icon_id": "id",
+   "main_category": "",
+   "metadata": [],
+   "values": [
+    "Teacher observes benefit of medication",
+    "Teachers suspect student has ADHD"
+   ]
+  },
+  "icons": {
+   "id": "",
+   "path_string": ""
+  }
+ },
+ "data_metadata": {
+  "data": {
+   "icon_id": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "main_category": {
+    "type": "number",
+    "type_id": "number$none_point",
+    "output_format_id": "number$none_point"
+   },
+   "metadata": [],
+   "values": [
+    null,
+    null
+   ]
+  },
+  "icons": {
+   "id": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   },
+   "path_string": {
+    "type": "string",
+    "type_id": "string$arbitrary_string",
+    "output_format_id": "string$arbitrary_string"
+   }
+  }
+ },
+ "data_timestamps": "ERR Expecting value: line 1 column 25 (char 24)",
+ "settings": {
+  "auto_icon_value": true,
+  "axis.flip": false,
+  "axis.line_visible": false,
+  "axis.tick_label_line_height": 1,
+  "axis.tick_label_size": 1.1,
+  "axis.tick_label_styling": true,
+  "axis.tick_label_weight": "normal",
+  "axis.tick_side": "out",
+  "axis.title": "Birth month of student (Students born in September were the youngest in their class)",
+  "axis.title_mode": "custom",
+  "bar_label_size": 1.1,
+  "bar_orientation": "vertical",
+  "color.categorical_extend": false,
+  "color.categorical_palette": [
+   "#451603",
+   "#9a370a",
+   "#e25501",
+   "#ff942c",
+   "#ffd393"
+  ],
+  "color_legend.orientation": "horizontal",
+  "color_legend.show_legend": true,
+  "color_legend.swatch_outline": true,
+  "color_legend.title_mode": "auto",
+  "flip_bars": false,
+  "icon_color": "#f06f05",
+  "icons": "child",
+  "icon_style": "solid",
+  "layout.background_color_enabled": false,
+  "layout.background_image_enabled": false,
+  "layout.body_font": {
+   "name": "Roboto Condensed",
+   "url": "https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700"
+  },
+  "layout.footer_note": "",
+  "layout.footer_note_secondary": "",
+  "layout.header_text_styling": true,
+  "layout.source_name": "",
+  "layout.source_url": "",
+  "layout.subtitle": "Percent of sampled 1,294 students across 17 elementary schools",
+  "layout.subtitle_line_height": 1.2,
+  "layout.subtitle_size": "1.4",
+  "layout.subtitle_styling": true,
+  "layout.title": "Younger Students Are More Likely to Be Identified for ADHD",
+  "layout.title_styling": true,
+  "legend_container.alignment": "start",
+  "legend_container.orientation": "horizontal",
+  "number_format.n_dec": 0,
+  "number_format.suffix": "%",
+  "popup.mode": "popup",
+  "popup.panel_position": "overlay",
+  "popup.popup_list_type": "ul",
+  "popup.show_popup_styles": true,
+  "use_filler_icons": false,
+  "value_legend.icon_color": "#000000",
+  "value_legend.show_legend": true,
+  "value_legend.swatch_outline": false
+ },
+ "template_id": 91595,
+ "visualisation_id": 25475988,
+ "visualisation_version_number": 193
+}

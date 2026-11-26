@@ -1,0 +1,17 @@
+:root {
+  --paper: #f4ead9;
+  --paper-deep: #eadcc4;
+  --ink: #2a2420;
+  --ink-soft: #6a5f55;
+  --plum: #4a3550;
+  --rose: #b0587c;
+  --rust: #a8431f;
+  --ochre: #d08a3c;
+  --teal: #3c6e71;
+  --blue: #5b7fa3;
+  --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, sans-serif;
+  --measure: 30rem;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --halo: 0 0 14px var(--paper), 0 0 6px var(--paper), 0 0 2px var(--paper);
+}

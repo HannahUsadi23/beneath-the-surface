@@ -1,0 +1,60 @@
+/* Data visualisation uses the sans face; narrative stays serif */
+.chart { margin: 0; font-family: var(--font-sans); }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid line { stroke: rgba(42, 36, 32, 0.09); }
+.chart .axis text { font: 400 13px var(--font-sans); fill: var(--ink-soft); }
+.chart .axis path, .chart .axis line { stroke: rgba(42, 36, 32, 0.28); }
+.chart .axis-title { font: 600 13px var(--font-sans); fill: var(--ink-soft); letter-spacing: 0.02em; }
+.chart .axis-title--center { font-size: 14px; fill: var(--ink); }
+.chart .value-label { font: 600 15px var(--font-sans); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+.chart .value-label--major { font-size: 19px; }
+.chart .month-label { font: 400 13px var(--font-sans); fill: var(--ink-soft); }
+.chart .month-label--major { font-weight: 600; fill: var(--ink); }
+.chart .annotation { font: italic 400 15px var(--font-serif); fill: var(--ink); }
+.chart .marker { stroke: var(--ink-soft); stroke-width: 1.2; stroke-dasharray: 2 4; }
+.chart .marker-label { font: 600 12px var(--font-sans); fill: var(--ink-soft); }
+.chart .series-label { font: 600 13px var(--font-sans); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+.chart .area { opacity: 0.3; }
+.chart .line { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.state { stroke: var(--paper); stroke-width: 1; transition: fill 0.9s ease; }
+.state:hover, .state:focus { stroke: var(--ink); stroke-width: 2; outline: none; }
+.map-period { font: italic 400 34px var(--font-serif); fill: var(--ink); }
+.chart .callout { font: 600 14px var(--font-sans); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+.map-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.1rem; font-size: 0.85rem; margin-top: 0.6rem; color: var(--ink-soft); }
+.map-controls label { display: flex; align-items: center; gap: 0.7rem; }
+.map-controls input { accent-color: var(--rust); width: 9rem; }
+
+.pill { font: 600 0.85rem var(--font-sans); padding: 0.45rem 1rem; border-radius: 99px; border: 1.5px solid var(--ink-soft); background: transparent; color: var(--ink); cursor: pointer; transition: background 0.2s, color 0.2s; }
+.pill:hover { border-color: var(--ink); }
+.pill[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+
+.kid { fill: none; }
+.kid--empty { fill: rgba(42, 36, 32, 0.12); }
+.slope-label { font: 600 14px var(--font-sans); }
+.slope-value { font-weight: 400; }
+.chart--wide { max-width: 860px; margin: 0 auto; }
+
+/* Quiet supporting material */
+.chart__source { font-size: 0.75rem; color: var(--ink-soft); margin-top: 0.8rem; }
+.about, .datatable { margin-top: 0.5rem; font-size: 0.75rem; color: var(--ink-soft); }
+.about summary, .datatable summary { cursor: pointer; display: inline-block; text-decoration: underline; text-decoration-color: rgba(106, 95, 85, 0.4); text-underline-offset: 3px; }
+.about p { margin-top: 0.5rem; max-width: 40rem; line-height: 1.5; }
+.slope-sources { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; gap: 0.5rem; line-height: 1.45; }
+.datatable table { border-collapse: collapse; margin-top: 0.5rem; width: 100%; }
+.datatable caption { text-align: left; font-weight: 600; padding-bottom: 0.3rem; }
+.datatable th, .datatable td { text-align: left; padding: 0.2rem 0.8rem 0.2rem 0; border-bottom: 1px solid rgba(42, 36, 32, 0.12); font-weight: 400; }
+.datatable thead th { font-weight: 600; }
+
+/* Small screens: keep chart text readable by letting the drawing scroll sideways instead of shrinking */
+@media (max-width: 820px) {
+  .chart { overflow-x: auto; padding-bottom: 0.4rem; }
+  #chart-rates > svg { min-width: 600px; }
+  #chart-age > svg { min-width: 470px; }
+  #chart-psych > svg, #chart-medical > svg { min-width: 520px; }
+  #chart-map::before { content: none; }
+  .chart::before { content: 'Swipe to explore the full chart →'; display: block; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 0.3rem; }
+  .chart--wide { padding: 0; }
+  .map-controls, .tabs, .chart__source, .about, .datatable { position: sticky; left: 0; max-width: calc(100vw - 2 * var(--gutter)); }
+}
