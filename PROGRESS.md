@@ -1,5 +1,12 @@
 # PROGRESS.md
 
+## Cleanup pass 5 (2026-11-26)
+- Both thought bubbles repositioned from measured art coordinates (tail end of the bubble art vs. top of her head); the tail now ends just above her head in the phone scene (within ~15px) and the fall scene (~25px above the hair, moves with her rotation), at desktop and mobile.
+- Phone-scene text moved up directly under the card strip (was far below); gap between "patterns" text and the conclusion cut from ~160px to ~54px.
+- Yellow low-opacity light over the card strip (multiply overlay) and a warm tint/glow on the falling cards.
+- "Check Out More Work" links to https://hannahusadi.com.
+- Checked numerically only (screenshot-viewing quota exhausted): please eyeball the bubbles.
+
 ## Cleanup pass 4 (2026-11-26)
 - **Bridge into ADHD:** the section after the fall now reads: "One of the most common diagnoses I saw, and the one I identified with most, was ADHD." → ADHD is legitimate / can change a life / online communities can help → "But it made me curious how we arrive at a diagnosis…" → the birthday line. [APPROVED fact from Hannah: she identified with ADHD content.]
 - **Layout of that section:** one left-aligned text column with the vines illustration beside it at a larger size; the floating light-beam art was removed.

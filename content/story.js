@@ -87,7 +87,7 @@ export const story = {
     b: 'The alternative to overdiagnosis isn’t dismissing people’s experiences.',
     c: 'Shared uncertainty offers a different approach: acknowledging what we don’t know while still providing care and support.',
     button: 'Check Out More Work by Hannah Usadi',
-    buttonHref: '#', // OPEN: original link target not recovered
+    buttonHref: 'https://hannahusadi.com',
   },
 
   sources: {

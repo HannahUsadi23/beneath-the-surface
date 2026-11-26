@@ -23,12 +23,12 @@
 /* Phone scene: girl and her bubble share one box, so the bubble stays attached to her */
 .phone__scene { position: absolute; right: 3vw; bottom: 0; width: min(94vw, 76svh); aspect-ratio: 1700 / 1286; }
 .phone__girl { width: 100%; height: 100%; }
-.phone__bubble { width: 40%; left: 54%; top: -9%; }
+.phone__bubble { width: 40%; left: 61.6%; top: -7%; }
 
 /* Fall scene: figure and bubble share one box that moves/rotates together */
 .fall__figure { position: absolute; left: 50%; top: 24svh; width: min(80vw, 56svh); aspect-ratio: 1; translate: -50% 0; transform: translateY(calc(var(--p, 0) * 10svh)) rotate(calc(var(--p, 0) * -10deg)); z-index: 2; }
 .fall__figure > img { width: 100%; height: 100%; }
-.fall__bubble { width: 46%; left: 37%; top: -34%; }
+.fall__bubble { width: 46%; left: 40.8%; top: -23%; }
 
 .intro { padding: 22vh var(--gutter) 18vh; }
 .intro__text { display: grid; gap: clamp(2.2rem, 7vh, 4rem); max-width: 36rem; margin: 0 auto; }
@@ -38,12 +38,13 @@
 .phone { position: relative; height: 300vh; }
 .phone__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .phone__cards { position: absolute; inset: 3svh 0 auto; height: 33svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
+.phone__cards::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255, 205, 70, 0.30), rgba(255, 190, 60, 0.18)); mix-blend-mode: multiply; pointer-events: none; }
 .phone__cards.is-on { opacity: 1; }
 .phone__track { display: flex; gap: 2.4vw; height: 100%; width: max-content; animation: marquee 70s linear infinite; }
 .phone__track img { height: 100%; width: auto; }
 @keyframes marquee { to { transform: translateX(-50%); } }
-.phone__lines { position: absolute; left: var(--gutter); bottom: 9svh; width: min(26rem, 40vw); display: grid; z-index: 4; }
-.phone__line { grid-area: 1 / 1; align-self: end; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.phone__lines { position: absolute; left: var(--gutter); top: 44svh; width: min(26rem, 40vw); display: grid; z-index: 4; }
+.phone__line { grid-area: 1 / 1; align-self: start; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .phone__line.is-on { opacity: 1; transform: none; }
 .phone__time { font-family: var(--font-sans); font-weight: 600; letter-spacing: 0.04em; }
 
@@ -52,7 +53,7 @@
 .fall__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .fall__art { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); }
 .fall__water { position: absolute; left: 50%; top: 0; height: 210svh; width: auto; max-width: none; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh)); opacity: 0.9; }
-.fall__card { position: absolute; left: var(--x); top: 0; height: calc(var(--h, 36) * 1svh); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; }
+.fall__card { position: absolute; left: var(--x); top: 0; height: calc(var(--h, 36) * 1svh); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; filter: sepia(0.35) saturate(1.25) brightness(1.04) drop-shadow(0 0 26px rgba(255, 205, 70, 0.45)); }
 .fall__lines { position: absolute; right: var(--gutter); top: 34svh; z-index: 3; width: min(24rem, 26vw); }
 .fall__line { opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .fall__line.is-on { opacity: 1; transform: none; }
@@ -74,7 +75,7 @@
 .chart { margin: 0; }
 
 /* 7. Patterns */
-.patterns { position: relative; padding: 10vh var(--gutter) 12vh; overflow: hidden; }
+.patterns { position: relative; padding: 8vh var(--gutter) 2vh; overflow: hidden; }
 .patterns__table { display: block; margin: 0 auto; height: min(62svh, 52vw); width: auto; max-width: none; }
 .patterns__text { position: relative; display: grid; gap: 2rem; justify-items: center; text-align: center; margin: 2rem auto 0; max-width: 34rem; }
 .patterns__text .prose:last-child { font-style: italic; }
@@ -82,7 +83,7 @@
 
 /* 9. Conclusion */
 /* Conclusion: text left, whole queue illustration right (stacked on small screens) */
-.conclusion { position: relative; padding: 14vh var(--gutter) 10vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 2rem; align-items: center; }
+.conclusion { position: relative; padding: 4vh var(--gutter) 10vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 2rem; align-items: start; }
 .conclusion__text { position: relative; z-index: 2; display: grid; gap: 2.2rem; justify-items: start; max-width: 34rem; }
 .conclusion__q { font-size: clamp(1.5rem, 1.15rem + 1.1vw, 2.2rem) !important; line-height: 1.15 !important; font-style: italic; max-width: 30rem; }
 .conclusion__queue { width: 100%; margin: 0; }
@@ -95,15 +96,15 @@
   .conclusion { grid-template-columns: 1fr; }
   .hero__diver { left: 24vw; height: 86svh; top: 12svh; }
   .phone__scene { right: 3vw; bottom: 16svh; }
-  .phone__bubble { width: 56%; left: 42%; top: -30%; }
+  .phone__bubble { width: 56%; left: 52.8%; top: -26%; }
   .fall__figure { top: 28svh; }
-  .fall__bubble { width: 56%; left: 30%; top: -43%; }
+  .fall__bubble { width: 56%; left: 35.3%; top: -31.9%; }
   .chart-scene__grid { grid-template-columns: 1fr; }
   .chart-scene__text { position: static; }
   .hero__text { top: 18%; max-width: 90vw; }
   .phone { height: 280vh; }
   .phone__cards { height: 30svh; }
-  .phone__lines { width: calc(100% - 2 * var(--gutter)); bottom: 3svh; }
+  .phone__lines { width: calc(100% - 2 * var(--gutter)); top: 40svh; }
   .fall { height: 300vh; }
   .fall__card { height: calc(var(--h, 36) * 0.78svh); }
   .fall__lines { right: auto; left: var(--gutter); top: auto; bottom: 4svh; width: calc(100% - 2 * var(--gutter)); }
