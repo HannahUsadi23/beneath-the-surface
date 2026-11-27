@@ -64,3 +64,6 @@ These are **not** among the 38 files in `originals/` (no dimension matches in `m
 | `card3.png` | 1207×1113 | Advanced Medical Technology | Heart in a glass jar |
 | `card4.png` | 1434×945 | Overtesting and Expanded Screening | Gloved hand with test-tube rack |
 Note: card2 shows the phone-scene character with a PTSD-quiz card; if the first-person scene keeps this art, the caption must follow Hannah's real experience (no invented details).
+
+## Recovered shell video (2026-11-27)
+`original-shell.mp4` is not in the ZIP or `originals/`, but it is on Vev's public CDN (`cdn.vev.design/a/fT1qXwYLDMdA067s8Oyq/og/video/NDvU3C1ax3/original-shell.mp4`) and was downloaded read-only. Copy: `assets-review/vev-video/original-shell.mp4` (1920x1920, 25 fps, 0.44 s, 11 frames). It shows an open hand holding a green shell from which a red hermit crab emerges. The site uses its 11 frames as a WebP sequence (`public/illustrations/shell-opening/00-10.webp`, cropped to the drawing), scrubbed by scroll in the closing scene. Frame backgrounds are the paper colour, blended with multiply.

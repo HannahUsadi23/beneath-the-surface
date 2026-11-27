@@ -28,7 +28,7 @@ export const story = {
 
   meaning: {
     comfort: 'There was something comforting about finding a possible explanation for the things I struggled with. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
-    finding: 'As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined.',
+    finding: 'As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined.',    bridge: 'Most ADHD research I found focused on children, since that is when the diagnosis is often first made. So I started there: how common is a childhood ADHD diagnosis, and has that changed?',
   },
 
   rates: {
@@ -90,7 +90,7 @@ export const story = {
 
   conclusion: {
     a: 'But what surprised me in my research was how much the circumstances surrounding a child could matter in the process of diagnosis.',
-    q: 'Perhaps understanding what someone is going through also requires understanding the world they’re living in.',
+    q: 'A diagnosis can tell us something real about a child. It can also tell us something about the room that child is sitting in.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },

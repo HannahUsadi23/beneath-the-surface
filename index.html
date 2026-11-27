@@ -68,13 +68,13 @@
         <div class="fall__stage">
           <div class="fall__art">
             <img class="fall__water" src="/illustrations/water-column.webp" alt="" />
-            <img class="fall__card" style="--x: 7%; --start: 110svh; --s: 1.1; --r: -8deg; --h: 30" src="/illustrations/fall-find-out.webp" alt="" />
-          <img class="fall__card" style="--x: 19%; --start: 165svh; --s: 1.35; --r: 7deg; --h: 40" src="/illustrations/fall-bipolar.webp" alt="" />
-          <img class="fall__card" style="--x: 30%; --start: 205svh; --s: 1.25; --r: -6deg; --h: 34" src="/illustrations/fall-autism.webp" alt="" />
-          <img class="fall__card" style="--x: 61%; --start: 120svh; --s: 1.5; --r: 9deg; --h: 22" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 44%; --start: 255svh; --s: 1.5; --r: 5deg; --h: 32" src="/illustrations/fall-ptsd.webp" alt="" />
-          <img class="fall__card" style="--x: 12%; --start: 300svh; --s: 1.2; --r: -5deg; --h: 28" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 65%; --start: 190svh; --s: 1.7; --r: 8deg; --h: 22" src="/illustrations/fall-autism.webp" alt="" />
+            <img class="fall__card" style="--x: 6%; --start: 110svh; --s: 1.1; --r: -8deg; --h: 46" src="/illustrations/fall-find-out.webp" alt="" />
+          <img class="fall__card" style="--x: 17%; --start: 175svh; --s: 1.3; --r: 7deg; --h: 52" src="/illustrations/fall-bipolar.webp" alt="" />
+          <img class="fall__card" style="--x: 30%; --start: 215svh; --s: 1.2; --r: -6deg; --h: 46" src="/illustrations/fall-autism.webp" alt="" />
+          <img class="fall__card" style="--x: 58%; --start: 125svh; --s: 1.4; --r: 9deg; --h: 36" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 41%; --start: 265svh; --s: 1.5; --r: 5deg; --h: 50" src="/illustrations/fall-ptsd.webp" alt="" />
+          <img class="fall__card" style="--x: 10%; --start: 305svh; --s: 1.2; --r: -5deg; --h: 42" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 52%; --start: 195svh; --s: 1.6; --r: 8deg; --h: 38" src="/illustrations/fall-autism.webp" alt="" />
             <div class="fall__figure">
             <img src="/illustrations/falling-phone.webp" alt="A person with long hair tumbles through blue water, holding a phone." />
           </div>
@@ -101,6 +101,7 @@
       <section class="meaning scene">
         <div class="meaning__text">
           <p class="prose reveal" data-t="meaning.finding"></p>
+          <p class="prose reveal" data-t="meaning.bridge"></p>
         </div>
         <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
       </section>
@@ -145,9 +146,12 @@
       <!-- 6. Relative age -->
       <section class="chart-scene" id="age">
         <h2 data-t="age.title"></h2>
-        <div class="chart-scene__before">
-          <p class="prose reveal" data-t="age.lead1"></p>
-          <p class="prose reveal" data-t="age.lead2"></p>
+        <div class="age-intro">
+          <img class="age-intro__art" src="/illustrations/table.webp" alt="Children seated around a long table, with a green shell drifting above them." />
+          <div class="age-intro__text">
+            <p class="prose reveal" data-t="age.lead1"></p>
+            <p class="prose reveal" data-t="age.lead2"></p>
+          </div>
         </div>
         <p class="chart-scene__sub" data-t="age.subtitle"></p>
         <p class="chart-scene__context" data-t="age.context"></p>
@@ -164,28 +168,37 @@
         </div>
       </section>
 
-      <!-- 7. Reading the patterns -->
-      <section class="patterns scene" data-parallax-scene>
-        <img class="patterns__table" src="/illustrations/table.webp" alt="People seated around a long table, with a green shell above them." data-speed="0.05" />
-        <div class="patterns__text">
-          <p class="prose reveal" data-t="patterns.a"></p>
-          <p class="prose reveal" data-t="patterns.b"></p>
-        </div>
-      </section>
-
       <!-- 9. Return to the surface -->
       <section class="conclusion scene" data-parallax-scene>
         <div class="conclusion__text">
+          <p class="prose reveal" data-t="patterns.a"></p>
+          <p class="prose reveal" data-t="patterns.b"></p>
           <p class="prose reveal" data-t="conclusion.a"></p>
-          <p class="prose reveal conclusion__q" data-t="conclusion.q"></p>
-          <a class="link-button" data-t="conclusion.button" data-href="conclusion.buttonHref"></a>
         </div>
         <img class="conclusion__queue" src="/illustrations/queue.webp" alt="A line of people walking toward a small green plant." data-speed="0.05" />
       </section>
 
-      <section class="coda" aria-label="The shell, lit from above">
-        <img class="coda__beam" src="/illustrations/light-beam.webp" alt="" />
-        <img class="coda__shell reveal" src="/illustrations/shell-figure.webp" alt="A green shell on the sea floor, lit by a warm yellow glow." />
+      <!-- 10. Coda: the shell in an open hand; a hermit crab emerges as you scroll -->
+      <section class="coda" id="coda" data-beats="2" aria-label="A hand holding a shell, from which a hermit crab emerges">
+        <div class="coda__stage">
+          <div class="coda__frames" data-sequence="0.55">
+            <img src="/illustrations/shell-opening/00.webp" alt="" />
+            <img src="/illustrations/shell-opening/01.webp" alt="" />
+            <img src="/illustrations/shell-opening/02.webp" alt="" />
+            <img src="/illustrations/shell-opening/03.webp" alt="" />
+            <img src="/illustrations/shell-opening/04.webp" alt="" />
+            <img src="/illustrations/shell-opening/05.webp" alt="" />
+            <img src="/illustrations/shell-opening/06.webp" alt="" />
+            <img src="/illustrations/shell-opening/07.webp" alt="" />
+            <img src="/illustrations/shell-opening/08.webp" alt="" />
+            <img src="/illustrations/shell-opening/09.webp" alt="" />
+            <img src="/illustrations/shell-opening/10.webp" alt="" />
+          </div>
+          <div class="coda__text">
+            <p class="prose coda__line" data-step="2" data-t="conclusion.q"></p>
+            <a class="link-button coda__link" data-step="2" data-t="conclusion.button" data-href="conclusion.buttonHref"></a>
+          </div>
+        </div>
       </section>
 
       <footer class="sources">

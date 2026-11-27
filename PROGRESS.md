@@ -1,5 +1,14 @@
 # PROGRESS.md
 
+## Pass 9 (2026-11-27)
+- **Closing line** replaced (PROPOSED, Hannah to edit): "A diagnosis can tell us something real about a child. It can also tell us something about the room that child is sitting in." It now lands after the shell animation, not in the middle of the conclusion text.
+- **Transition into childhood ADHD** (PROPOSED): after "As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined." comes "Most ADHD research I found focused on children, since that is when the diagnosis is often first made. So I started there: how common is a childhood ADHD diagnosis, and has that changed?" [VERIFY the "often first made in childhood" claim against CDC before publishing.]
+- **Falling cards** are bigger (36-52% of screen height) and spread across the left and centre-right (6%-58% of width); the one that crossed the text moved; text column narrower. On phones the artwork fades out under the text.
+- **Map hover card** (desktop hover, keyboard focus, phone tap): state name, ever-diagnosed % for both periods, rank among the 51 areas for each period, and the change in percentage points. Only the "ever diagnosed" measure is shown: the "currently has ADHD" values stay out until their labels are matched to the CDC tables.
+- **Relative-age section:** the classroom illustration (cropped to the drawing) now introduces the example, beside the two-children text, with more space before the chart. It no longer appears at the end.
+- **Ending:** your original shell video, found on Vev's public CDN, now plays as a scroll-scrubbed sequence: open hand with the shell, the crab emerges, then the closing line and the portfolio link appear. The earlier still shell and beam are gone. Reduced motion shows the final frame.
+- Not re-checked: tablet widths; the first frame of the animation before scrolling into view on slow connections (11 small images load with the page).
+
 ## Editorial refinement pass (2026-11-27)
 All wording from Hannah, applied in `content/story.js`:
 - **Intro:** "Around this time, I noticed a shift… I began recognizing things about myself that I had never considered symptoms before." The feed line and card animation are unchanged.

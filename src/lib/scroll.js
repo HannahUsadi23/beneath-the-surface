@@ -21,12 +21,18 @@ export function initScroll() {
     n: Number(el.dataset.beats),
     items: [...el.querySelectorAll('[data-step]')],
   }));
+  const sequences = [...document.querySelectorAll('[data-sequence]')].map((el) => ({
+    section: el.closest('[data-beats]'),
+    end: parseFloat(el.dataset.sequence),
+    frames: [...el.children],
+  }));
   let ticking = false;
 
   const update = () => {
     ticking = false;
     if (reduced.matches) {
       beatSections.forEach((s) => s.items.forEach((i) => i.classList.add('is-on')));
+      sequences.forEach(({ frames }) => frames.forEach((f, k) => f.classList.toggle('is-on', k === frames.length - 1)));
       return;
     }
     const vh = window.innerHeight;
@@ -35,6 +41,13 @@ export function initScroll() {
       if (r.bottom < -300 || r.top > vh + 300) return;
       const offset = (r.top + r.height / 2 - vh / 2) * parseFloat(el.dataset.speed);
       el.style.setProperty('--py', `${offset.toFixed(1)}px`);
+    });
+    sequences.forEach(({ section, end, frames }) => {
+      const r = section.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > vh * 2) return;
+      const p = Math.min(1, Math.max(0, -r.top / (r.height - vh)));
+      const k = Math.min(frames.length - 1, Math.floor((p / end) * frames.length));
+      frames.forEach((f, i) => f.classList.toggle('is-on', i === k));
     });
     beatSections.forEach(({ el, n, items }) => {
       const r = el.getBoundingClientRect();

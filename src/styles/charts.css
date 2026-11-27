@@ -62,3 +62,17 @@
 .pill .dot { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 50%; margin-right: 0.45rem; vertical-align: -1px; box-shadow: 0 0 0 1.5px var(--paper); }
 .chart__measure { font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 0.4rem; }
 .chart__measure strong { font-weight: 600; }
+
+/* Map hover card */
+.chart { position: relative; }
+.state.is-active { stroke: var(--ink); stroke-width: 2.2; }
+.map-tip { position: absolute; z-index: 5; pointer-events: none; min-width: 12.5rem; padding: 0.7rem 0.9rem 0.75rem; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 6px; box-shadow: 0 6px 22px rgba(42, 36, 32, 0.18); font-family: var(--font-sans); font-size: 0.85rem; line-height: 1.35; color: var(--ink); }
+.map-tip[hidden] { display: none; }
+.map-tip strong { display: block; font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; }
+.map-tip__sub { display: block; color: var(--ink-soft); font-size: 0.75rem; margin-bottom: 0.35rem; }
+.map-tip table { border-collapse: collapse; width: 100%; }
+.map-tip th { text-align: left; font-weight: 400; color: var(--ink-soft); padding: 0.1rem 0.8rem 0.1rem 0; }
+.map-tip td { padding: 0.1rem 0.7rem 0.1rem 0; font-variant-numeric: tabular-nums; }
+.map-tip td:last-child { color: var(--ink-soft); padding-right: 0; }
+.map-tip tr.is-selected th, .map-tip tr.is-selected td { color: var(--ink); font-weight: 600; }
+.map-tip__change { display: block; margin-top: 0.4rem; font-size: 0.75rem; color: var(--ink-soft); }
