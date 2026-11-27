@@ -13,6 +13,7 @@
       <!-- 1. Opening -->
       <header class="hero scene" data-parallax-scene>
         <img class="hero__diver" src="/illustrations/diver.webp" alt="A diver in blue water follows a beam of yellow light toward a shell on the sea floor." data-speed="-0.12" />
+        <img class="hero__shell" src="/illustrations/shell.webp" alt="A green shell glowing at the end of the light beam." data-speed="0.05" />
         <div class="hero__text">
           <h1 data-t="hero.title"></h1>
           <p class="hero__subtitle" data-t="hero.subtitle"></p>
@@ -20,25 +21,6 @@
         </div>
         <p class="hero__scroll" aria-hidden="true"><span data-t="hero.scroll"></span><i></i></p>
       </header>
-
-      <!-- 1b. Descent: the diver reaches the glowing shells -->
-      <section class="descent" id="descent" data-beats="1" aria-label="The shells at the bottom of the water">
-        <div class="descent__stage">
-          <img class="descent__beam" src="/illustrations/light-beam.webp" alt="" />
-          <div class="descent__shells" aria-hidden="true">
-            <img style="--i: 0; --x: 18%; --y: 70%; --w: 11vw; --r: -24deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 1; --x: 24%; --y: 84%; --w: 8vw; --r: 14deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 2; --x: 12%; --y: 48%; --w: 7vw; --r: 36deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 3; --x: 74%; --y: 74%; --w: 12vw; --r: 18deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 4; --x: 84%; --y: 56%; --w: 8vw; --r: -30deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 5; --x: 76%; --y: 90%; --w: 7vw; --r: -8deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 6; --x: 90%; --y: 82%; --w: 9vw; --r: 28deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 7; --x: 5%; --y: 80%; --w: 9vw; --r: 6deg" src="/illustrations/shell.webp" alt="" />
-            <img style="--i: 8; --x: 92%; --y: 40%; --w: 6vw; --r: -40deg" src="/illustrations/shell.webp" alt="" />
-          </div>
-          <img class="descent__lead" src="/illustrations/shell.webp" alt="A green shell lit by a warm yellow glow." />
-        </div>
-      </section>
 
       <section class="intro">
         <div class="intro__text">
@@ -51,7 +33,7 @@
       <!-- 2. The phone -->
       <section class="phone" id="phone" data-beats="3" aria-label="A late night on my phone">
         <div class="phone__stage">
-          <div class="phone__cards" data-step="3" aria-hidden="true">
+          <div class="phone__cards" data-step="2 3" aria-hidden="true">
             <div class="phone__track">
               <img src="/illustrations/card-going-on.webp" alt="" />
               <img src="/illustrations/card-adhd-finger.webp" alt="" />
@@ -69,13 +51,12 @@
           </div>
           <div class="phone__row">
             <div class="phone__lines">
-              <p class="prose phone__line" data-step="1" data-t="phone.setup"></p>
-              <p class="prose phone__line phone__time" data-step="2" data-t="phone.time"></p>
-              <p class="prose phone__line" data-step="3" data-t="phone.feed"></p>
+              <p class="prose phone__line phone__time" data-step="1" data-t="phone.time"></p>
+              <p class="prose phone__line" data-step="2 3" data-t="phone.feed"></p>
             </div>
             <div class="phone__scene">
               <img class="phone__girl" src="/illustrations/girl-bed.webp" alt="Illustration of a person lying on a bed, lit by the glow of a phone." />
-              <div class="bubble bubble--flip phone__bubble" data-step="2">
+              <div class="bubble bubble--flip phone__bubble" data-step="3">
                 <img src="/illustrations/thought-bubble.webp" alt="" />
                 <p data-t="phone.wish"></p>
               </div>
@@ -100,7 +81,7 @@
             <img src="/illustrations/falling-phone.webp" alt="A person with long hair tumbles through blue water, holding a phone." />
           </div>
           <div class="fall__lines">
-            <p class="prose fall__line" data-step="1 2" data-t="phone.sick"></p>
+            <p class="prose fall__line" data-step="1 2" data-t="meaning.comfort"></p>
           </div>
         </div>
       </section>
@@ -115,15 +96,14 @@
           </div>
         </div>
         <div class="recognition__text">
-          <p class="prose reveal" data-t="meaning.a"></p>
-          <p class="prose reveal" data-t="meaning.b"></p>
+          <p class="prose reveal" data-t="recognition.adhd"></p>
         </div>
       </section>
 
       <section class="meaning scene">
         <div class="meaning__text">
-          <p class="prose reveal" data-t="meaning.c"></p>
-          <p class="prose reveal" data-t="meaning.d"></p>
+          <p class="prose reveal" data-t="meaning.understand"></p>
+          <p class="prose reveal" data-t="meaning.finding"></p>
         </div>
         <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
       </section>
@@ -138,8 +118,12 @@
             <p class="prose reveal" data-t="rates.a"></p>
             <p class="prose reveal" data-t="rates.b"></p>
             <p class="prose reveal" data-t="rates.c"></p>
-            <p class="prose reveal" data-t="rates.d"></p>
           </div>
+        </div>
+        <div class="chart-scene__after">
+          <p class="prose reveal chart-scene__lead" data-t="rates.criteria1"></p>
+          <p class="prose reveal" data-t="rates.criteria2"></p>
+          <p class="prose reveal" data-t="rates.criteria3"></p>
         </div>
       </section>
 
@@ -152,21 +136,33 @@
           <div class="chart-scene__text">
             <p class="prose reveal" data-t="map.a"></p>
             <p class="prose reveal" data-t="map.b"></p>
+            <p class="prose reveal" data-t="map.c"></p>
             <p class="prose reveal note" data-t="map.note"></p>
           </div>
+        </div>
+        <div class="chart-scene__after">
+          <p class="prose reveal chart-scene__lead" data-t="map.d"></p>
         </div>
       </section>
 
       <!-- 6. Relative age -->
       <section class="chart-scene" id="age">
         <h2 data-t="age.title"></h2>
+        <div class="chart-scene__before">
+          <p class="prose reveal" data-t="age.lead1"></p>
+          <p class="prose reveal" data-t="age.lead2"></p>
+        </div>
         <p class="chart-scene__sub" data-t="age.subtitle"></p>
         <div class="chart-scene__grid">
           <figure class="chart" id="chart-age"></figure>
           <div class="chart-scene__text">
-            <p class="prose reveal" data-t="age.a"></p>
-            <p class="prose reveal" data-t="age.b"></p>
+            <p class="prose reveal" data-t="age.study"></p>
+            <p class="prose reveal" data-t="age.medication"></p>
           </div>
+        </div>
+        <div class="chart-scene__after">
+          <p class="prose reveal chart-scene__lead" data-t="age.wonder"></p>
+          <p class="prose reveal" data-t="age.caveat"></p>
         </div>
       </section>
 
@@ -183,9 +179,8 @@
       <section class="conclusion scene" data-parallax-scene>
         <div class="conclusion__text">
           <p class="prose reveal" data-t="conclusion.a"></p>
-          <p class="prose reveal conclusion__q" data-t="conclusion.q"></p>
           <p class="prose reveal" data-t="conclusion.b"></p>
-          <p class="prose reveal" data-t="conclusion.c"></p>
+          <p class="prose reveal conclusion__q" data-t="conclusion.q"></p>
           <a class="link-button" data-t="conclusion.button" data-href="conclusion.buttonHref"></a>
         </div>
         <img class="conclusion__queue" src="/illustrations/queue.webp" alt="A line of people walking toward a small green plant." data-speed="0.05" />
