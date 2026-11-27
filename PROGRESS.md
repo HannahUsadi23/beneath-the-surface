@@ -1,5 +1,16 @@
 # PROGRESS.md
 
+## Cleanup pass 6 (2026-11-26)
+**Found in the original Vev data (`index.html` in the zip):** the opening is a scroll-driven sequence of nine copies of the green shell (`gT6KnDwulY`), the diver (`kGCdLvrNhX`), then four copies of the large glowing shell (`gTtJlRJqI2`), each bouncing in as it becomes visible. The "pathological condition" visual is the figure lit by a beam of light (`QK4MoViFk5`) followed by a plain thought bubble (`nKhgohbFmD`) holding "This explains so much. / I have a pathological condition."
+**Added**
+- **Descent scene** after the hero (sticky, ~260vh): the yellow beam, nine small shells settling one by one (scroll-linked, with a glow) around the large glowing shell. No text. Reduced motion shows everything at once.
+- **Recognition scene** before the ADHD text: the lit figure with a thought bubble attached to her head, text beside her. Bubble text is a softened replacement for "I have a pathological condition" and uses only your intro's own idea ("having a name for the things I struggled with"): "This explains so much. Maybe there's a name for what I've been feeling." [PROPOSED wording, please edit].
+**Fixed**
+- Phone scene: text and girl now sit in one centered row with a ~4vw gap (was a very wide gap with the girl pinned right); text stays directly under the card strip.
+- Fall scene: cards are now spread on both sides of the figure (7 cards, left, behind, and right) instead of all on the left; text stays upper right.
+- Wording: restored your original "This got me interested in how we arrive at medical diagnoses in the first place. In my reading, I came across a curious finding about childhood ADHD." (my rewrite had said "curious" twice).
+**Unresolved / needs input:** mobile fall-scene text sits over the water at the top (legible but busy); the original used the large shell four times, I use it once; the shells' exact arrangement/animation in Vev is unknown (no layout coordinates recovered), so positions are my composition; the "pathological" bubble wording; vines/other unplaced art (`falling` Y-p_X1aUOA, `lilies-fire`, `crowd`, `queue` used; `lilies-strip`, `water-column` partly).
+
 ## Cleanup pass 5 (2026-11-26)
 - Both thought bubbles repositioned from measured art coordinates (tail end of the bubble art vs. top of her head); the tail now ends just above her head in the phone scene (within ~15px) and the fall scene (~25px above the hair, moves with her rotation), at desktop and mobile.
 - Phone-scene text moved up directly under the card strip (was far below); gap between "patterns" text and the conclusion cut from ~160px to ~54px.

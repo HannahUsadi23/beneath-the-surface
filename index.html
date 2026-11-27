@@ -21,6 +21,25 @@
         <p class="hero__scroll" aria-hidden="true"><span data-t="hero.scroll"></span><i></i></p>
       </header>
 
+      <!-- 1b. Descent: the diver reaches the glowing shells -->
+      <section class="descent" id="descent" data-beats="1" aria-label="The shells at the bottom of the water">
+        <div class="descent__stage">
+          <img class="descent__beam" src="/illustrations/light-beam.webp" alt="" />
+          <div class="descent__shells" aria-hidden="true">
+            <img style="--i: 0; --x: 18%; --y: 70%; --w: 11vw; --r: -24deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 1; --x: 24%; --y: 84%; --w: 8vw; --r: 14deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 2; --x: 12%; --y: 48%; --w: 7vw; --r: 36deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 3; --x: 74%; --y: 74%; --w: 12vw; --r: 18deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 4; --x: 84%; --y: 56%; --w: 8vw; --r: -30deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 5; --x: 76%; --y: 90%; --w: 7vw; --r: -8deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 6; --x: 90%; --y: 82%; --w: 9vw; --r: 28deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 7; --x: 5%; --y: 80%; --w: 9vw; --r: 6deg" src="/illustrations/shell.webp" alt="" />
+            <img style="--i: 8; --x: 92%; --y: 40%; --w: 6vw; --r: -40deg" src="/illustrations/shell.webp" alt="" />
+          </div>
+          <img class="descent__big" src="/illustrations/shell-figure.webp" alt="A large green shell resting on the sea floor, lit by a warm yellow glow." />
+        </div>
+      </section>
+
       <section class="intro">
         <div class="intro__text">
           <p class="prose reveal" data-t="intro.a"></p>
@@ -48,17 +67,19 @@
               <img src="/illustrations/card-bipolar.webp" alt="" />
             </div>
           </div>
-          <div class="phone__scene">
-            <img class="phone__girl" src="/illustrations/girl-bed.webp" alt="Illustration of a person lying on a bed, lit by the glow of a phone." />
-            <div class="bubble bubble--flip phone__bubble" data-step="2">
-              <img src="/illustrations/thought-bubble.webp" alt="" />
-              <p data-t="phone.wish"></p>
+          <div class="phone__row">
+            <div class="phone__lines">
+              <p class="prose phone__line" data-step="1" data-t="phone.setup"></p>
+              <p class="prose phone__line phone__time" data-step="2" data-t="phone.time"></p>
+              <p class="prose phone__line" data-step="3" data-t="phone.feed"></p>
             </div>
-          </div>
-          <div class="phone__lines">
-            <p class="prose phone__line" data-step="1" data-t="phone.setup"></p>
-            <p class="prose phone__line phone__time" data-step="2" data-t="phone.time"></p>
-            <p class="prose phone__line" data-step="3" data-t="phone.feed"></p>
+            <div class="phone__scene">
+              <img class="phone__girl" src="/illustrations/girl-bed.webp" alt="Illustration of a person lying on a bed, lit by the glow of a phone." />
+              <div class="bubble bubble--flip phone__bubble" data-step="2">
+                <img src="/illustrations/thought-bubble.webp" alt="" />
+                <p data-t="phone.wish"></p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -68,11 +89,13 @@
         <div class="fall__stage">
           <div class="fall__art">
             <img class="fall__water" src="/illustrations/water-column.webp" alt="" />
-            <img class="fall__card" style="--x: 12%; --start: 110svh; --s: 1.1; --r: -8deg; --h: 30" src="/illustrations/fall-find-out.webp" alt="" />
-          <img class="fall__card" style="--x: 3%; --start: 165svh; --s: 1.35; --r: 7deg; --h: 40" src="/illustrations/fall-bipolar.webp" alt="" />
-          <img class="fall__card" style="--x: 22%; --start: 205svh; --s: 1.25; --r: -6deg; --h: 34" src="/illustrations/fall-autism.webp" alt="" />
-          <img class="fall__card" style="--x: 38%; --start: 130svh; --s: 1.0; --r: 9deg; --h: 30" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 8%; --start: 255svh; --s: 1.5; --r: 5deg; --h: 36" src="/illustrations/fall-ptsd.webp" alt="" />
+            <img class="fall__card" style="--x: 7%; --start: 110svh; --s: 1.1; --r: -8deg; --h: 30" src="/illustrations/fall-find-out.webp" alt="" />
+          <img class="fall__card" style="--x: 19%; --start: 165svh; --s: 1.35; --r: 7deg; --h: 40" src="/illustrations/fall-bipolar.webp" alt="" />
+          <img class="fall__card" style="--x: 30%; --start: 205svh; --s: 1.25; --r: -6deg; --h: 34" src="/illustrations/fall-autism.webp" alt="" />
+          <img class="fall__card" style="--x: 61%; --start: 120svh; --s: 1.5; --r: 9deg; --h: 22" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 44%; --start: 255svh; --s: 1.5; --r: 5deg; --h: 32" src="/illustrations/fall-ptsd.webp" alt="" />
+          <img class="fall__card" style="--x: 12%; --start: 300svh; --s: 1.2; --r: -5deg; --h: 28" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 65%; --start: 190svh; --s: 1.7; --r: 8deg; --h: 22" src="/illustrations/fall-autism.webp" alt="" />
             <div class="fall__figure">
             <img src="/illustrations/falling-phone.webp" alt="A person with long hair tumbles through blue water, holding a phone." />
             <div class="bubble bubble--flip fall__bubble" data-step="2">
@@ -87,10 +110,22 @@
       </section>
 
       <!-- 3. What a diagnosis can do -->
-      <section class="meaning scene" data-parallax-scene>
-        <div class="meaning__text">
+      <section class="recognition" aria-label="Recognizing myself">
+        <div class="recognition__scene">
+          <img class="recognition__figure" src="/illustrations/light-figure.webp" alt="A figure curled in the dark, her face lit by a bright beam of yellow light." />
+          <div class="bubble reveal recognition__bubble">
+            <img src="/illustrations/thought-bubble.webp" alt="" />
+            <p data-t="recognition.bubble"></p>
+          </div>
+        </div>
+        <div class="recognition__text">
           <p class="prose reveal" data-t="meaning.a"></p>
           <p class="prose reveal" data-t="meaning.b"></p>
+        </div>
+      </section>
+
+      <section class="meaning scene">
+        <div class="meaning__text">
           <p class="prose reveal" data-t="meaning.c"></p>
           <p class="prose reveal" data-t="meaning.d"></p>
         </div>

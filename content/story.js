@@ -27,10 +27,14 @@ export const story = {
     maybe: 'Maybe this is what’s wrong with me.',
   },
 
+  recognition: {
+    bubble: 'This explains so much. Maybe there’s a name for what I’ve been feeling.',
+  },
+
   meaning: {
     a: 'One of the most common diagnoses I saw, and the one I identified with most, was ADHD.',
     b: 'ADHD is a legitimate condition, and a diagnosis can change someone’s life: it can explain a struggle and open the door to care. Online communities can help people get there.',
-    c: 'But it made me curious how we arrive at a diagnosis in the first place. In my reading, I came across a curious finding about childhood ADHD.',
+    c: 'This got me interested in how we arrive at medical diagnoses in the first place. In my reading, I came across a curious finding about childhood ADHD.',
     d: 'Something as seemingly arbitrary as a child’s birthday was associated with their likelihood of receiving a diagnosis.',
   },
 
