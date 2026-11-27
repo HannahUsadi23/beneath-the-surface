@@ -1,5 +1,17 @@
 # PROGRESS.md
 
+## Editorial refinement pass (2026-11-27)
+All wording from Hannah, applied in `content/story.js`:
+- **Intro:** "Around this time, I noticed a shift… I began recognizing things about myself that I had never considered symptoms before." The feed line and card animation are unchanged.
+- **Transition into ADHD:** "One of the conditions I encountered most frequently… ADHD." then "As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined." The early birthday sentence and "I wanted to understand…" line are removed, so the birthday finding now pays off in the relative-age section.
+- **Rates:** "How much of this rise reflects better recognition of ADHD, and how much reflects changes in how it is defined?"
+- **Geography to relative age:** "But it wasn't just where a child was born that seemed to matter. It was when." (hook after the map; the two-children example follows).
+- **Québec chart:** subtitle is now "Teachers' perceptions of ADHD and potential medication benefit, by birth month", with the study population and the school-entry cutoff as a smaller context line. The two measures now have distinct colours (ochre-to-rust for suspicion; teal-to-plum for medication benefit), colour-keyed tab dots, and a live "Showing: …" line.
+- **Conclusion:** four-paragraph version (nights scrolling → name can bring relief → "what surprised me in my research…" → "Perhaps understanding what someone is going through also requires understanding the world they're living in."), split across the table illustration and the queue illustration.
+**Verification of the Québec chart (PMC9221667):** re-read the paper's table of outcomes by birth month and compared it with what the chart actually renders, in code. Default view = teacher suspicion: 9.3, 17.1, 16.2, 17.7, 16.4, 23.5, 19.2, 17.6, 27.5, 26.0, 29.2, 28.6 (exact match). Switching to medication benefit: 7.0, 12.4, 13.4, 10.7, 16.1, 17.9, 17.3, 16.3, 27.3, 22.6, 29.0, 22.2 (exact match). The displayed values were not mixed up; the two series are close in value, so the labelling was the weak point (now fixed). No data changed.
+**One wording change you did not ask for (please confirm):** the sentence "The researchers also found a relative-age effect in teachers' perceptions of whether children would benefit from ADHD medication" is not supported by anything I could find in the paper: the table gives percentages by month, but I found no statistical test for the medication-benefit measure (tests were reported for teacher suspicion, diagnosis, etc.). It now reads: "Teachers were also more likely to say the youngest children would benefit from ADHD medication: about 7% of children born in October, compared with about 22% of those born in September." (the two table values, no significance claim). Revert if you have a source.
+**Still marked VERIFY:** 5.5% (1997) and 11.4% (2022) CDC figures and the age range; DSM-5 wording; the state comparison.
+
 ## Pass 8 (2026-11-27)
 - **Conclusion spacing:** the queue illustration had ~30% empty margin above it and ~20% below (content spans y 428-1167 of 1500); it is now cropped to its drawing in `scripts/optimize-images.mjs` (original untouched) and vertically centered against the text.
 - **Hero:** removed the extra spiral shell; only the shell lit by the light beam (part of the diver illustration) remains.

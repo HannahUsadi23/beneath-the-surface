@@ -83,6 +83,7 @@
 .chart-scene__text .prose { font-size: clamp(1.1rem, 1.02rem + 0.25vw, 1.25rem); line-height: 1.5; }
 .chart-scene > h2 { max-width: 34ch; margin-inline: auto; font-size: clamp(1.6rem, 1.3rem + 0.9vw, 2rem); line-height: 1.15; font-weight: 420; }
 .chart { margin: 0; }
+.chart-scene__context { text-align: center; font-family: var(--font-sans); color: var(--ink-soft); font-size: 0.85rem; max-width: 38rem; margin: -0.8rem auto 1.6rem; text-wrap: balance; }
 .chart-scene__before, .chart-scene__after { display: grid; gap: 1.4rem; justify-items: center; text-align: center; max-width: 36rem; margin: 0 auto; }
 .chart-scene__before { margin: 2rem auto 2.4rem; }
 .chart-scene__after { margin-top: 4rem; }

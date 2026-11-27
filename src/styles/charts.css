@@ -58,3 +58,7 @@
   .chart--wide { padding: 0; }
   .map-controls, .tabs, .chart__source, .about, .datatable { position: sticky; left: 0; max-width: calc(100vw - 2 * var(--gutter)); }
 }
+
+.pill .dot { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 50%; margin-right: 0.45rem; vertical-align: -1px; box-shadow: 0 0 0 1.5px var(--paper); }
+.chart__measure { font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 0.4rem; }
+.chart__measure strong { font-weight: 600; }

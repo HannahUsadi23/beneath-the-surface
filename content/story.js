@@ -13,7 +13,7 @@ export const story = {
   intro: {
     a: 'Like many people my age, I spent much of the pandemic on the internet. My family was halfway across the world, and between online classes and internships, I seemed to spend nearly every waking hour in front of a screen.',
     b: 'Despite keeping myself busy, I felt increasingly disconnected from my own life.',
-    c: 'It was around this time that I noticed a shift in the way people talked about mental health online. I would scroll past videos describing symptoms of disorders and recognize things about myself that I had never considered symptoms before.',
+    c: 'Around this time, I noticed a shift in the way people talked about mental health online. I began recognizing things about myself that I had never considered symptoms before.',
   },
 
   phone: {
@@ -28,8 +28,7 @@ export const story = {
 
   meaning: {
     comfort: 'There was something comforting about finding a possible explanation for the things I struggled with. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
-    understand: 'I wanted to understand more about how medical diagnoses are made and what influences them.',
-    finding: 'As I read about ADHD, I came across a curious finding: something as seemingly arbitrary as a child’s birthday was associated with their likelihood of receiving a diagnosis.',
+    finding: 'As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined.',
   },
 
   rates: {
@@ -37,7 +36,7 @@ export const story = {
     subtitle: 'Share of children whose parents say a health care provider has ever diagnosed them with ADHD',
     a: 'In 1997, about 5.5% of U.S. children had been diagnosed with ADHD, according to parents surveyed by the CDC. By 2022, that figure had reached 11.4%.', // VERIFY
     b: 'For many children, receiving a diagnosis can be life-changing. It can help explain difficulties at school, provide access to treatment and make everyday life more manageable.',
-    c: 'But the rise in diagnoses also raises a question: are we getting better at recognizing ADHD, or has what we recognize as ADHD changed?',
+    c: 'How much of this rise reflects better recognition of ADHD, and how much reflects changes in how it is defined?',
     criteria1: 'The definition itself has evolved.',
     criteria2: 'In 2013, the DSM-5, the diagnostic manual used by clinicians, raised the age by which symptoms must first appear from 7 to 12. It also lowered the number of symptoms required for a diagnosis among people aged 17 and older.', // VERIFY against NBK519704
     criteria3: 'These changes broadened who could qualify for a diagnosis. How much they contributed to rising diagnosis rates, however, remains unclear.',
@@ -55,7 +54,7 @@ export const story = {
     a: 'The likelihood of receiving an ADHD diagnosis also varies considerably depending on where a child lives.',
     b: 'Between 2020 and 2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California.', // VERIFY against CDC tables
     c: 'Differences in healthcare access, school environments and clinical practices may all play a role.',
-    d: 'But geography was not the only pattern that caught my attention.',
+    d: 'But it wasn’t just where a child was born that seemed to matter. It was when.',
     note: 'The CDC notes that differences between states may not all be statistically significant.', // VERIFY
     play: 'Play',
     pause: 'Pause',
@@ -67,15 +66,17 @@ export const story = {
 
   age: {
     title: 'The youngest children in a classroom are more often suspected of having ADHD',
-    subtitle: 'Students suspected of having ADHD by their teachers, by birth month (Québec elementary schools; October birthdays are the oldest in class)',
+    subtitle: 'Teachers’ perceptions of ADHD and potential medication benefit, by birth month',
+    context: '1,294 students in 17 Québec elementary schools. October birthdays are the oldest in the class; September birthdays are the youngest, because of the school-entry cutoff.',
     lead1: 'Imagine two children sitting next to each other in a classroom. One has just turned six. The other is nearly seven.',
     lead2: 'At that age, a year can make a considerable difference in how children behave.',
     study: 'In a study of 1,294 elementary school children in Québec, researchers found that teachers suspected ADHD in about 9% of children born in October, the oldest in their class, compared with about 29% of those born in September, the youngest.',
-    medication: 'The researchers also found a relative-age effect in teachers’ perceptions of whether children would benefit from ADHD medication.', // VERIFY: confirm significance of the medication-benefit result in the paper
+    medication: 'Teachers were also more likely to say the youngest children would benefit from ADHD medication: about 7% of children born in October, compared with about 22% of those born in September.',
     wonder: 'It made me wonder how much our expectations of children are shaped by the people we compare them with.',
     caveat: 'These findings cannot establish whether individual children have been correctly or incorrectly diagnosed. But they offer a glimpse into how the environment in which behavior is observed may shape its interpretation.',
     suspect: 'Teachers suspect the child has ADHD',
     benefit: 'Teachers believe ADHD medication would benefit the child',
+    showing: 'Showing:',
     oldest: '← Oldest in class',
     youngest: 'Youngest in class →',
     source: 'Source: “Relative Age Effect in Attention Deficit/Hyperactivity Disorder at Various Stages of the Medicalization Process” (2022), 1,294 children in 17 Québec elementary schools. Each month includes roughly 80–130 children.',
@@ -84,13 +85,12 @@ export const story = {
 
   patterns: {
     a: 'When I think back to those nights spent scrolling through my phone, I remember how much I wanted an explanation for what I was feeling.',
-    b: 'I understand why a diagnosis can bring relief. Having a name for something can help us understand ourselves and find the support we need.',
+    b: 'Having a name for something can bring enormous relief. It can help us understand ourselves and find the support we need.',
   },
 
   conclusion: {
-    a: 'But I’ve also come to appreciate how complicated the process of arriving at that name can be.',
-    b: 'Where a child lives, when they were born, and the expectations of the people around them may all play a part in how their behavior is understood.',
-    q: 'Perhaps understanding what someone is experiencing also means looking more closely at the world in which they are experiencing it.',
+    a: 'But what surprised me in my research was how much the circumstances surrounding a child could matter in the process of diagnosis.',
+    q: 'Perhaps understanding what someone is going through also requires understanding the world they’re living in.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },

@@ -39,3 +39,6 @@ Notes: the CDC state page says estimates come from parent-reported provider diag
 
 ## Datasets needed
 CDC ADHD time series (and survey definition); NSCH state estimates; relative-age study data; Flourish exports from Hannah's account.
+
+## Note (2026-11-27)
+Québec study (PMC9221667): table of outcomes by birth month re-checked against the rendered chart for both teacher series (exact match, September corrected). The paper text I retrieved reports a statistical test for teacher suspicion (OR 1.11 per month; September vs October OR 3.03) but I found none for the medication-benefit measure, so the page describes that series by its table values only.
