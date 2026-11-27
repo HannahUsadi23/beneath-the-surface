@@ -13,7 +13,6 @@
       <!-- 1. Opening -->
       <header class="hero scene" data-parallax-scene>
         <img class="hero__diver" src="/illustrations/diver.webp" alt="A diver in blue water follows a beam of yellow light toward a shell on the sea floor." data-speed="-0.12" />
-        <img class="hero__shell" src="/illustrations/shell.webp" alt="A green shell glowing at the end of the light beam." data-speed="0.05" />
         <div class="hero__text">
           <h1 data-t="hero.title"></h1>
           <p class="hero__subtitle" data-t="hero.subtitle"></p>
@@ -31,9 +30,9 @@
       </section>
 
       <!-- 2. The phone -->
-      <section class="phone" id="phone" data-beats="3" aria-label="A late night on my phone">
+      <section class="phone" id="phone" data-beats="2" aria-label="A late night on my phone">
         <div class="phone__stage">
-          <div class="phone__cards" data-step="2 3" aria-hidden="true">
+          <div class="phone__cards" data-step="1 2" aria-hidden="true">
             <div class="phone__track">
               <img src="/illustrations/card-going-on.webp" alt="" />
               <img src="/illustrations/card-adhd-finger.webp" alt="" />
@@ -51,12 +50,11 @@
           </div>
           <div class="phone__row">
             <div class="phone__lines">
-              <p class="prose phone__line phone__time" data-step="1" data-t="phone.time"></p>
-              <p class="prose phone__line" data-step="2 3" data-t="phone.feed"></p>
+              <p class="prose phone__line" data-step="1 2" data-t="phone.feed"></p>
             </div>
             <div class="phone__scene">
               <img class="phone__girl" src="/illustrations/girl-bed.webp" alt="Illustration of a person lying on a bed, lit by the glow of a phone." />
-              <div class="bubble bubble--flip phone__bubble" data-step="3">
+              <div class="bubble bubble--flip phone__bubble" data-step="2">
                 <img src="/illustrations/thought-bubble.webp" alt="" />
                 <p data-t="phone.wish"></p>
               </div>
@@ -184,6 +182,11 @@
           <a class="link-button" data-t="conclusion.button" data-href="conclusion.buttonHref"></a>
         </div>
         <img class="conclusion__queue" src="/illustrations/queue.webp" alt="A line of people walking toward a small green plant." data-speed="0.05" />
+      </section>
+
+      <section class="coda" aria-label="The shell, lit from above">
+        <img class="coda__beam" src="/illustrations/light-beam.webp" alt="" />
+        <img class="coda__shell reveal" src="/illustrations/shell-figure.webp" alt="A green shell on the sea floor, lit by a warm yellow glow." />
       </section>
 
       <footer class="sources">

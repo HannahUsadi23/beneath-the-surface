@@ -1,5 +1,13 @@
 # PROGRESS.md
 
+## Pass 8 (2026-11-27)
+- **Conclusion spacing:** the queue illustration had ~30% empty margin above it and ~20% below (content spans y 428-1167 of 1500); it is now cropped to its drawing in `scripts/optimize-images.mjs` (original untouched) and vertically centered against the text.
+- **Hero:** removed the extra spiral shell; only the shell lit by the light beam (part of the diver illustration) remains.
+- **Shell metaphor returns at the end:** a short coda after the conclusion shows the glowing shell (`gTtJlRJqI2`) under a faint light beam, no text, to echo the opening. [PROPOSED: Hannah to confirm this is the right payoff image and size.]
+- **Phone scene:** "2:38 a.m." removed; the thought bubble now reads "Maybe I have some of these?" (ties to the tiles); beats reduced to two (feed line + cards, then bubble); scene shortened (300vh to 230vh). Bubble text enlarged and checked inside the cloud at 1440, 1280 and 390 wide.
+- **Fall scene text:** smaller (16-18px), grey, narrower, so it competes less with the moving cards.
+- Not re-checked: mobile layout of the coda.
+
 ## Narrative rewrite + shell change (2026-11-26)
 - **Hannah's new full narrative** is now the page text (`content/story.js`): new subtitle "What childhood ADHD diagnoses reveal about the role of context in medicine"; opening (3 paragraphs incl. "Despite keeping myself busy, I felt increasingly disconnected from my own life."); phone scene ("2:38 a.m." → feed line with the card strip lighting up → "I just wish I knew what was wrong with me." bubble); lit-figure scene with the ADHD identification line and "This explains so much." bubble; fall scene with the "something comforting… feel sicker than I was" paragraph; vines scene with "I wanted to understand…" and the birthday finding; rates chart + criteria text; state map + "geography was not the only pattern"; relative-age scene with the "two children" lead-in, Québec study, medication line, wonder line and caveat; reflection scene (table art) and conclusion (queue art, final italic line, portfolio link). Removed: slope charts, "Rising rates…" closing claims, "Holding both…" lines, overdiagnosis generalizations.
 - **Shells:** the glowing-shell descent scene is removed. The hero is back to the diver plus the single small shell at the end of the light beam, as in v0.1.

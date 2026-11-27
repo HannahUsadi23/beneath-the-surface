@@ -17,9 +17,8 @@ export const story = {
   },
 
   phone: {
-    time: '2:38 a.m.',
     feed: 'And my feed seemed to have an explanation for everything.',
-    wish: 'I just wish I knew what was wrong with me.',
+    wish: 'Maybe I have some of these?',
   },
 
   recognition: {

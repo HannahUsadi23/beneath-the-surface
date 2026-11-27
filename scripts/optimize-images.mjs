@@ -37,6 +37,7 @@ const jobs = {
   'water-column': [`${ORIGINALS}/yrxcock0Xy_2k49fu.png`, 600],
   'lilies-fire': [`${ORIGINALS}/hoRHDhIHg0_2k5tav.png`, 1200],
   'crowd': [`${ORIGINALS}/V_KLhBliuz_2k3d6n.png`, 1500],
+  'shell-figure': [`${ORIGINALS}/gTtJlRJqI2_2k6e9g.png`, 900],
   'queue': [`${ORIGINALS}/bq41VjQOUV_2k4k4t.png`, 1500],
   'table': [`${ORIGINALS}/FgpYySwXBD_2k6e9g.png`, 1500],
   'factor-definitions': [`${REVIEW}/card1.png`, 900],
@@ -46,7 +47,7 @@ const jobs = {
 };
 
 // Crops (source px) that trim stray marks lying outside the drawing; the original files are never touched.
-const cropByName = { 'girl-bed': { left: 0, top: 0, width: 2080, height: 1573 }, 'fall-find-out': { left: 0, top: 0, width: 1010, height: 1227 } };
+const cropByName = { 'girl-bed': { left: 0, top: 0, width: 2080, height: 1573 }, 'fall-find-out': { left: 0, top: 0, width: 1010, height: 1227 }, 'queue': { left: 90, top: 540, width: 1860, height: 1120 } };
 for (const [name, [src, width]] of Object.entries(jobs)) {
   let img = sharp(src);
   const crop = cropByName[name];
