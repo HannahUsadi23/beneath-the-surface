@@ -24,11 +24,10 @@ export const story = {
     wish: 'I just wish I knew what was wrong with me.',
     feed: 'And my feed seemed to have an explanation for everything.',
     sick: 'At first, it was comforting to recognize myself in these videos. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
-    maybe: 'Maybe this is what’s wrong with me.',
   },
 
   recognition: {
-    bubble: 'This explains so much. Maybe there’s a name for what I’ve been feeling.',
+    bubble: 'This explains so much.',
   },
 
   meaning: {
@@ -81,15 +80,15 @@ export const story = {
   },
 
   patterns: {
-    a: 'Rising rates, state differences and birthday effects don’t prove overdiagnosis. Underdiagnosis, misdiagnosis and overdiagnosis can all happen at once.',
-    b: 'What they do suggest is that a diagnosis isn’t only a measurement of what’s inside a child. It also reflects the setting where the question is asked.',
+    a: 'None of this shows that any child’s ADHD diagnosis is wrong, and it can’t say how many children are over- or underdiagnosed.',
+    b: 'What it suggests is that an ADHD diagnosis depends partly on context: where a child lives, and how old they are compared with their classmates.',
   },
 
   conclusion: {
-    a: 'Sometimes a diagnosis gives us certainty when not knowing feels unbearable. I understand that.',
-    q: 'How do we take people’s suffering seriously without overlooking the limits and consequences of diagnosis?',
-    b: 'The alternative to overdiagnosis isn’t dismissing people’s experiences.',
-    c: 'Shared uncertainty offers a different approach: acknowledging what we don’t know while still providing care and support.',
+    a: 'I know how comforting it can be to have a name for what you’re feeling.',
+    q: 'How do we take people’s struggles seriously while still asking how diagnoses are made?',
+    b: 'None of this takes anything away from the children who benefit from an ADHD diagnosis. It only suggests that context is part of the story.',
+    c: 'Holding both, care for the person and honesty about what we don’t know, feels like a good place to start.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },

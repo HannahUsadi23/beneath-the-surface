@@ -1,5 +1,14 @@
 # PROGRESS.md
 
+## Cleanup pass 7 (2026-11-26)
+- **Narrowed the closing claims to the ADHD case study** (Hannah: too broad). Patterns: "None of this shows that any child's ADHD diagnosis is wrong, and it can't say how many children are over- or underdiagnosed." / "What it suggests is that an ADHD diagnosis depends partly on context: where a child lives, and how old they are compared with their classmates." Conclusion: "I know how comforting it can be to have a name for what you're feeling." / "How do we take people's struggles seriously while still asking how diagnoses are made?" / "None of this takes anything away from the children who benefit from an ADHD diagnosis. It only suggests that context is part of the story." / "Holding both, care for the person and honesty about what we don't know, feels like a good place to start." [PROPOSED wording; Hannah to edit]. Removed "overdiagnosis / shared uncertainty" generalizations.
+- **Phone scene text** is larger (22-30px) and sits directly above the girl's head, overlapping the empty upper-left of her artwork; on phones it sits below the card strip without overlap. Fall-scene text enlarged.
+- **Subtitle** no longer wraps a single orphan word ("born"): balanced wrapping and a narrower measure.
+- **Removed the large glowing shell** (metaphor not formed yet); the descent scene now shows only the small green shells, with one shell near the centre catching the light. `shell-figure` art is no longer used.
+- **Removed the fall scene's thought bubble** and its text entirely.
+- **Bubble text fit:** text boxes now match the cloud shape (and mirror for flipped bubbles); checked numerically at 1440, 1280 and 390 wide: all text corners fall inside the cloud, no overflow.
+- Unresolved: closing wording; whether the descent scene still feels right without the big shell; "This explains so much." is the only text left in the recognition bubble.
+
 ## Cleanup pass 6 (2026-11-26)
 **Found in the original Vev data (`index.html` in the zip):** the opening is a scroll-driven sequence of nine copies of the green shell (`gT6KnDwulY`), the diver (`kGCdLvrNhX`), then four copies of the large glowing shell (`gTtJlRJqI2`), each bouncing in as it becomes visible. The "pathological condition" visual is the figure lit by a beam of light (`QK4MoViFk5`) followed by a plain thought bubble (`nKhgohbFmD`) holding "This explains so much. / I have a pathological condition."
 **Added**

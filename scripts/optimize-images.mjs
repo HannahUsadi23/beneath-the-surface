@@ -39,7 +39,6 @@ const jobs = {
   'crowd': [`${ORIGINALS}/V_KLhBliuz_2k3d6n.png`, 1500],
   'queue': [`${ORIGINALS}/bq41VjQOUV_2k4k4t.png`, 1500],
   'table': [`${ORIGINALS}/FgpYySwXBD_2k6e9g.png`, 1500],
-  'shell-figure': [`${ORIGINALS}/gTtJlRJqI2_2k6e9g.png`, 900],
   'factor-definitions': [`${REVIEW}/card1.png`, 900],
   'factor-internet': [`${REVIEW}/card2.png`, 900],
   'factor-technology': [`${REVIEW}/card3.png`, 900],
