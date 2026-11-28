@@ -125,7 +125,7 @@
   .phone__lines { flex: 0 0 auto; margin: 0; }
   .phone__line { font-size: 1.3rem; }
   .fall { height: 300vh; }
-  .fall__card { height: calc(var(--h, 36) * 0.78svh); }
+  .fall__card { height: calc(var(--h, 36) * 0.56svh); }
   .fall__lines { right: auto; left: var(--gutter); top: 3svh; bottom: auto; width: calc(100% - 2 * var(--gutter)); }
   .meaning { grid-template-columns: 1fr; }
   .meaning__vines { max-width: 240px; }

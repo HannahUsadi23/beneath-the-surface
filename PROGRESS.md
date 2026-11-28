@@ -1,5 +1,8 @@
 # PROGRESS.md
 
+## Fall cards: vertical stagger (2026-11-28, third round)
+The six ADHD cards' resting positions were solved with a small optimizer (rotated bounding boxes) instead of placed by eye. At the end of the scene they now sit at six different heights in a loose zigzag (top 0 to ~60% of the screen), with sizes growing in arrival order (22 to 48% of screen height) and tilts from -31 to +36 degrees. Measured in the browser at the final scroll position: overlap between ADHD cards is 0% at 1440 and 1280 wide (it was visibly overlapping before) and none touches the paragraph; at 390 wide the cards are smaller (0.56x) and overlap is 6% of the screen. Trade-off: the last card is smaller than in the previous round (48 vs 66% of screen height) so the six can sit apart. Arrival order and timing are unchanged.
+
 ## Fall cards + subtitle (2026-11-28, second round)
 - Text stays on the **right** (my earlier move to the left was a misreading); cards are still centred on their positions and sit around the figure.
 - ADHD cards now arrive **one at a time** (entering at roughly 46%, 55%, 64%, 73%, 82% and 91% of the scene) with varied sizes (24-66% of screen height) and tilts (-31 to +36 degrees); five mixed-diagnosis cards come first and are smaller. The last, largest ADHD card rises over the figure as the scene ends.
