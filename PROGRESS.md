@@ -1,5 +1,11 @@
 # PROGRESS.md
 
+## Fall cards + subtitle (2026-11-28, second round)
+- Text stays on the **right** (my earlier move to the left was a misreading); cards are still centred on their positions and sit around the figure.
+- ADHD cards now arrive **one at a time** (entering at roughly 46%, 55%, 64%, 73%, 82% and 91% of the scene) with varied sizes (24-66% of screen height) and tilts (-31 to +36 degrees); five mixed-diagnosis cards come first and are smaller. The last, largest ADHD card rises over the figure as the scene ends.
+- **Subtitle** is now "An exploration of how context shapes the way we recognize ADHD in children" (PROPOSED wording; changes the earlier "How context shapes the way we recognize ADHD"). The page description meta tag matches.
+- Phone widths: cards sit around and over the figure; the paragraph fades in on a clear band at the top. Not checked: tablet widths.
+
 ## Fall-scene cards (2026-11-28)
 Cards are now centred on their position (they were anchored by their left edge, which pushed the ADHD card left) and ordered as a sequence: five small mixed-diagnosis cards (18-30% of screen height) arrive first, then five ADHD cards that grow from 36% to 62% and come to rest on screen around the falling figure as the scene ends. The paragraph moved to the left so the centre is free. Cards still pass behind her. Checked at 1440 and 390 wide.
 

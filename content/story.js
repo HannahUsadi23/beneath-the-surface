@@ -5,7 +5,7 @@
 export const story = {
   hero: {
     title: 'Beneath the surface',
-    subtitle: 'How context shapes the way we recognize ADHD',
+    subtitle: 'An exploration of how context shapes the way we recognize ADHD in children',
     byline: 'By Hannah Usadi',
     scroll: 'Scroll to dive',
   },
