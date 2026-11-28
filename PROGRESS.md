@@ -1,5 +1,8 @@
 # PROGRESS.md
 
+## Fall-scene cards (2026-11-28)
+Cards are now centred on their position (they were anchored by their left edge, which pushed the ADHD card left) and ordered as a sequence: five small mixed-diagnosis cards (18-30% of screen height) arrive first, then five ADHD cards that grow from 36% to 62% and come to rest on screen around the falling figure as the scene ends. The paragraph moved to the left so the centre is free. Cards still pass behind her. Checked at 1440 and 390 wide.
+
 ## Narrative-structure pass (2026-11-27)
 **Thread:** interpretation, not causation. Subtitle is now "How context shapes the way we recognize ADHD". The personal opening and phone/fall/lit-figure scenes are unchanged.
 **Transition into research** (Hannah's wording, lightly refined to avoid repeating "wonder"): "What interested me was how differently I had begun to see myself." / "I wanted to understand what shapes the way we interpret symptoms, beyond our own perceptions. So I started looking into childhood ADHD, where concerns about a child's behavior often come from the adults around them." / "What decides whether a child's behavior is seen as part of growing up or as a symptom of a disorder?" The earlier "most ADHD research focused on children, since that is when the diagnosis is often first made" sentence is gone (it was an unverified claim).
