@@ -100,59 +100,61 @@
 
       <section class="meaning scene">
         <div class="meaning__text">
-          <p class="prose reveal" data-t="meaning.finding"></p>
-          <p class="prose reveal" data-t="meaning.bridge"></p>
+          <p class="prose reveal" data-t="meaning.a"></p>
+          <p class="prose reveal" data-t="meaning.b"></p>
+          <p class="prose reveal" data-t="meaning.c"></p>
         </div>
         <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
       </section>
 
-      <!-- 4. ADHD rates -->
-      <section class="chart-scene" id="rates">
+      <!-- 4. Background: how the definition has changed (kept light) -->
+      <section class="chart-scene chart-scene--compact" id="rates">
+        <p class="chart-scene__kicker reveal" data-t="rates.lead"></p>
         <h2 data-t="rates.title"></h2>
         <p class="chart-scene__sub" data-t="rates.subtitle"></p>
-        <div class="chart-scene__grid">
-          <figure class="chart" id="chart-rates"></figure>
-          <div class="chart-scene__text">
-            <p class="prose reveal" data-t="rates.a"></p>
-            <p class="prose reveal" data-t="rates.b"></p>
-            <p class="prose reveal" data-t="rates.c"></p>
-          </div>
-        </div>
-        <div class="chart-scene__after">
-          <p class="prose reveal chart-scene__lead" data-t="rates.criteria1"></p>
-          <p class="prose reveal" data-t="rates.criteria2"></p>
-          <p class="prose reveal" data-t="rates.criteria3"></p>
+        <figure class="chart chart--compact" id="chart-rates"></figure>
+        <div class="chart-scene__after chart-scene__after--left">
+          <p class="prose reveal" data-t="rates.a"></p>
+          <p class="prose reveal" data-t="rates.b"></p>
         </div>
       </section>
 
-      <!-- 5. State map -->
-      <section class="chart-scene" id="map">
+      <!-- 5. Differences across communities (kept concise) -->
+      <section class="chart-scene chart-scene--compact" id="map">
+        <p class="chart-scene__kicker reveal" data-t="map.lead"></p>
         <h2 data-t="map.title"></h2>
         <p class="chart-scene__sub" data-t="map.subtitle"></p>
-        <div class="chart-scene__grid chart-scene__grid--flip">
+        <div class="chart-scene__grid chart-scene__grid--map">
           <figure class="chart" id="chart-map"></figure>
           <div class="chart-scene__text">
             <p class="prose reveal" data-t="map.a"></p>
             <p class="prose reveal" data-t="map.b"></p>
-            <p class="prose reveal" data-t="map.c"></p>
-            <p class="prose reveal note" data-t="map.note"></p>
           </div>
-        </div>
-        <div class="chart-scene__after">
-          <p class="prose reveal chart-scene__lead" data-t="map.d"></p>
         </div>
       </section>
 
-      <!-- 6. Relative age -->
-      <section class="chart-scene" id="age">
-        <h2 data-t="age.title"></h2>
-        <div class="age-intro">
-          <img class="age-intro__art" src="/illustrations/table.webp" alt="Children seated around a long table, with a green shell drifting above them." />
-          <div class="age-intro__text">
-            <p class="prose reveal" data-t="age.lead1"></p>
-            <p class="prose reveal" data-t="age.lead2"></p>
+      <!-- 6. Centerpiece: interpreting behavior in the classroom -->
+      <div class="classroom-lead">
+        <p class="prose reveal" data-t="age.transition"></p>
+      </div>
+
+      <section class="classroom" id="classroom" data-beats="3" aria-label="Two children in the same classroom">
+        <div class="classroom__stage">
+          <img class="classroom__art" src="/illustrations/table.webp" alt="Children seated around a long table, with a green shell drifting above them." />
+          <div class="classroom__copy">
+            <div class="classroom__lines">
+              <p class="prose classroom__line" data-step="1" data-t="age.s1"></p>
+              <p class="prose classroom__line" data-step="2" data-t="age.s2"></p>
+              <p class="prose classroom__line" data-step="3" data-t="age.s3"></p>
+            </div>
+            <figure class="classroom__strip" id="cutoff-strip"></figure>
           </div>
         </div>
+      </section>
+
+      <section class="chart-scene" id="age">
+        <p class="chart-scene__kicker reveal" data-t="age.ask"></p>
+        <h2 data-t="age.title"></h2>
         <p class="chart-scene__sub" data-t="age.subtitle"></p>
         <p class="chart-scene__context" data-t="age.context"></p>
         <div class="chart-scene__grid">
@@ -160,6 +162,7 @@
           <div class="chart-scene__text">
             <p class="prose reveal" data-t="age.study"></p>
             <p class="prose reveal" data-t="age.medication"></p>
+            <p class="prose reveal note note--measured" data-t="age.measured"></p>
           </div>
         </div>
         <div class="chart-scene__after">

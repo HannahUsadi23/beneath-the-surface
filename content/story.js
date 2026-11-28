@@ -5,7 +5,7 @@
 export const story = {
   hero: {
     title: 'Beneath the surface',
-    subtitle: 'What childhood ADHD diagnoses reveal about the role of context in medicine',
+    subtitle: 'How context shapes the way we recognize ADHD',
     byline: 'By Hannah Usadi',
     scroll: 'Scroll to dive',
   },
@@ -28,52 +28,57 @@ export const story = {
 
   meaning: {
     comfort: 'There was something comforting about finding a possible explanation for the things I struggled with. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
-    finding: 'As I began reading about it, I found that the question of who receives a diagnosis was more complicated than I had imagined.',    bridge: 'Most ADHD research I found focused on children, since that is when the diagnosis is often first made. So I started there: how common is a childhood ADHD diagnosis, and has that changed?',
+    a: 'What interested me was how differently I had begun to see myself.',
+    b: 'I wanted to understand what shapes the way we interpret symptoms, beyond our own perceptions. So I started looking into childhood ADHD, where concerns about a child’s behavior often come from the adults around them.',
+    c: 'What decides whether a child’s behavior is seen as part of growing up or as a symptom of a disorder?',
   },
 
   rates: {
+    lead: 'How has the way medicine recognizes ADHD changed over time?',
     title: 'ADHD diagnoses among U.S. children have become more common',
     subtitle: 'Share of children whose parents say a health care provider has ever diagnosed them with ADHD',
-    a: 'In 1997, about 5.5% of U.S. children had been diagnosed with ADHD, according to parents surveyed by the CDC. By 2022, that figure had reached 11.4%.', // VERIFY
-    b: 'For many children, receiving a diagnosis can be life-changing. It can help explain difficulties at school, provide access to treatment and make everyday life more manageable.',
-    c: 'How much of this rise reflects better recognition of ADHD, and how much reflects changes in how it is defined?',
-    criteria1: 'The definition itself has evolved.',
-    criteria2: 'In 2013, the DSM-5, the diagnostic manual used by clinicians, raised the age by which symptoms must first appear from 7 to 12. It also lowered the number of symptoms required for a diagnosis among people aged 17 and older.', // VERIFY against NBK519704
-    criteria3: 'These changes broadened who could qualify for a diagnosis. How much they contributed to rising diagnosis rates, however, remains unclear.',
-    note: 'NHIS and NSCH are different surveys, so the two lines shouldn’t be read as one continuous series. Points shown are reference values from the CDC series, pending verification.',
     legendNHIS: 'National Health Interview Survey (NHIS)',
     legendNSCH: 'National Survey of Children’s Health (NSCH)',
-    dsmIV: 'DSM-IV published (1994)',
-    dsm5: 'DSM-5 published (2013)',
     axis: 'Share of children ever diagnosed (%)',
+    note: 'NHIS and NSCH are different surveys, so the two lines shouldn’t be read as one continuous series. Points shown are reference values from the CDC series, pending verification.',
+    a: 'Since 1997, the share of U.S. children with an ADHD diagnosis has roughly doubled, from about 5.5% to 11.4% in 2022, according to parents surveyed by the CDC.', // VERIFY
+    b: 'Better recognition and wider access to care likely explain part of that. So may changes to the definition itself, like the DSM-5’s in 2013. A rising rate on its own doesn’t show that any of it is overdiagnosis.',
+    dsm: [
+      { year: 1994, name: 'DSM-IV · 1994', lines: ['Symptoms before age 7', 'Six or more symptoms', 'Impairment in 2+ settings'] },
+      { year: 2013, name: 'DSM-5 · 2013', lines: ['Symptoms before age 12', 'Six symptoms; five at 17+', 'Symptoms in 2+ settings'] }, // VERIFY against NBK519704
+    ],
   },
 
   map: {
+    lead: 'Diagnostic criteria are shared across the United States, yet the proportion of children receiving an ADHD diagnosis varies considerably from state to state.',
     title: 'ADHD diagnosis rates vary widely across the United States',
     subtitle: 'Percent of children ages 3–17 whose parents report an ADHD diagnosis, by state',
-    a: 'The likelihood of receiving an ADHD diagnosis also varies considerably depending on where a child lives.',
-    b: 'Between 2020 and 2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California.', // VERIFY against CDC tables
-    c: 'Differences in healthcare access, school environments and clinical practices may all play a role.',
-    d: 'But it wasn’t just where a child was born that seemed to matter. It was when.',
-    note: 'The CDC notes that differences between states may not all be statistically significant.', // VERIFY
     play: 'Play',
     pause: 'Pause',
     slider: 'See change over time',
     p1: '2016–2019',
     p2: '2020–2023',
     source: 'Source: CDC / HRSA National Survey of Children’s Health, parent report. Boundaries: U.S. Census Bureau (2021).',
+    a: 'Written criteria are only one part of the diagnostic process. Who notices a child’s behavior, whether a family can get an evaluation, and how clinicians apply the criteria can all differ from place to place.',
+    b: 'In 2020–2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California. Healthcare access and demographics may play a role, and the CDC notes that not every difference between states is statistically significant.', // VERIFY against CDC tables
   },
 
   age: {
-    title: 'The youngest children in a classroom are more often suspected of having ADHD',
+    transition: 'But the context in which a child’s behavior is interpreted can be much more immediate than the state they live in. Even their age relative to the other children in their classroom seems to matter.',
+    s1: 'Imagine two children sitting next to each other in a classroom. One has just turned six. The other is nearly seven.',
+    s2: 'Schools set a cutoff date for starting. In Québec, where the study I found took place, it falls on October 1: children born in October are the oldest in their class, and children born in September the youngest, nearly a year apart.',
+    s3: 'At that age, a year can make a considerable difference in how children behave.',
+    stripAria: 'Birth months from October to September. Children born in October are the oldest in a class and those born in September the youngest, nearly a year apart.',
+    cutoff: 'School-entry cutoff: October 1',
+    oldestShort: 'Oldest',
+    youngestShort: 'Youngest',
+    apart: 'Nearly a year apart',
+    ask: 'So what do teachers notice? Researchers in Québec asked teachers about the children in their classrooms.',
+    title: 'Teachers were more likely to suspect ADHD in the youngest children in their class',
     subtitle: 'Teachers’ perceptions of ADHD and potential medication benefit, by birth month',
     context: '1,294 students in 17 Québec elementary schools. October birthdays are the oldest in the class; September birthdays are the youngest, because of the school-entry cutoff.',
-    lead1: 'Imagine two children sitting next to each other in a classroom. One has just turned six. The other is nearly seven.',
-    lead2: 'At that age, a year can make a considerable difference in how children behave.',
     study: 'In a study of 1,294 elementary school children in Québec, researchers found that teachers suspected ADHD in about 9% of children born in October, the oldest in their class, compared with about 29% of those born in September, the youngest.',
     medication: 'Teachers were also more likely to say the youngest children would benefit from ADHD medication: about 7% of children born in October, compared with about 22% of those born in September.',
-    wonder: 'It made me wonder how much our expectations of children are shaped by the people we compare them with.',
-    caveat: 'These findings cannot establish whether individual children have been correctly or incorrectly diagnosed. But they offer a glimpse into how the environment in which behavior is observed may shape its interpretation.',
     suspect: 'Teachers suspect the child has ADHD',
     benefit: 'Teachers believe ADHD medication would benefit the child',
     showing: 'Showing:',
@@ -81,6 +86,9 @@ export const story = {
     youngest: 'Youngest in class →',
     source: 'Source: “Relative Age Effect in Attention Deficit/Hyperactivity Disorder at Various Stages of the Medicalization Process” (2022), 1,294 children in 17 Québec elementary schools. Each month includes roughly 80–130 children.',
     legend: 'Each figure is about 3 percentage points.',
+    measured: 'These are teachers’ impressions, not diagnoses. A teacher suspecting ADHD is not a clinical diagnosis, and a teacher saying a child would benefit from medication is an opinion, not evidence of how well treatment works.',
+    wonder: 'It made me wonder how much our expectations of children are shaped by the people we compare them with.',
+    caveat: 'The study can’t say whether any child was correctly or incorrectly diagnosed.',
   },
 
   patterns: {
@@ -89,7 +97,7 @@ export const story = {
   },
 
   conclusion: {
-    a: 'But what surprised me in my research was how much the circumstances surrounding a child could matter in the process of diagnosis.',
+    a: 'What I hadn’t expected to find was how much interpretation depends on who is looking, and what they are comparing us with.',
     q: 'A diagnosis can tell us something real about a child. It can also tell us something about the room that child is sitting in.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',

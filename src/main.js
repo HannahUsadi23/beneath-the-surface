@@ -11,6 +11,7 @@ import { initScroll } from './lib/scroll.js';
 import { drawRates } from './charts/rates.js';
 import { drawMap } from './charts/stateMap.js';
 import { drawAge } from './charts/relativeAge.js';
+import { drawCutoff } from './charts/cutoff.js';
 
 const get = (path) => path.split('.').reduce((o, k) => o?.[k], story);
 
@@ -31,5 +32,6 @@ story.sources.items.forEach((text) => {
 drawRates(document.getElementById('chart-rates'), story.rates);
 drawMap(document.getElementById('chart-map'), story.map);
 drawAge(document.getElementById('chart-age'), story.age);
+drawCutoff(document.getElementById('cutoff-strip'), story.age);
 
 initScroll();
