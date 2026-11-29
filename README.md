@@ -1,12 +1,12 @@
 # Beneath the Surface
 
-An illustrated, scroll-driven story about how context shapes the way we recognize ADHD in children. It begins with my own experience of recognizing symptoms in online videos during the pandemic, then follows three pieces of evidence, from diagnostic definitions and state-by-state rates to the effect of a child's age within a classroom.
+An illustrated, scroll-driven story about how context shapes the way we recognize ADHD in children. It begins with my own experience of recognizing symptoms in online videos during the pandemic, then follows three pieces of evidence: diagnostic definitions, state-by-state rates and the effect of a child's age within a classroom.
 
 **Live project:** _[deployed URL to be added]_
 
 ## My contributions
 
-I wrote the story, drew all illustrations and selected the research and data. The piece began as an interactive project in Vev, created during my master's in data visualization; this repository is a custom-coded rebuild. I directed the rebuild's editorial and design decisions. The code was written with an AI coding assistant (GitHub Copilot).
+I wrote the story, drew all illustrations and selected the research and data. The piece began as a Vev project during my master's in data visualization; this repository is a custom-coded rebuild whose editorial and design decisions I directed. The code was written with an AI coding assistant (GitHub Copilot).
 
 ## Technologies
 
@@ -23,7 +23,7 @@ I wrote the story, drew all illustrations and selected the research and data. Th
 - **Diagnostic criteria:** DSM-IV and DSM-5 comparison from [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK519704/table/ch3.t21).
 - **Relative age:** teacher reports by birth month from a [2022 Québec study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221667/) of 1,294 children. I corrected a transcription error in my original September values against the paper.
 
-Claims still awaiting source checks are tracked in `SOURCES.md` and `PROGRESS.md`.
+Remaining source checks are tracked in `SOURCES.md`.
 
 ## Running locally
 
