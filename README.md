@@ -13,7 +13,7 @@ I wrote the story, drew all illustrations and selected the research and data. Th
 - JavaScript (ES modules), HTML, CSS; no UI framework
 - D3.js for the charts and map (SVG)
 - Vite for development and builds; deployed on Vercel
-- Sharp (WebP image optimization) and Python (data preparation)
+- Sharp (WebP optimization) and Python (data preparation)
 - Newsreader and Source Sans 3 typefaces
 
 ## Data and methodology
