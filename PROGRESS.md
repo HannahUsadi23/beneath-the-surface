@@ -220,3 +220,8 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - Replaced the SVG turbulence filter (it could leave a hard vertical tile edge in some browsers) with a canvas ripple in `src/lib/ripple.js`. The same `water-column.webp` is re-drawn in 2px slices shifted by travelling sine waves; the original image is untouched and a CSS mask still confines the effect to the surface.
 - The ripple is gentle while scrolling (amplitude 4 source px) and swells to 22 px about 180 ms after scrolling stops, easing in slowly and out quickly. Off-screen it stops; reduced-motion users get the still painting.
 - Measured in Chrome at 2x: 61 fps, no console errors, no column-wide hard edge; surface pixels changing between frames roughly doubled after a pause.
+
+## Night bedroom scene
+- The page darkens to a deep ink-blue (`--night-bg`) for the phone scene and fades into the water as she falls; scroll-driven in `src/lib/underwater.js` (`NIGHT` stops, `--night`, `--night-text`). The phone text turns warm cream on dark.
+- The girl-bed drawing is unfilled pencil, so `scripts/figure-fill.py` builds `girl-bed-fill.webp`: a soft watercolour-textured body colour (cool slate, warmed to skin tones near the phone-lit face) placed behind the untouched original. It fades in with `--night`.
+- Verified numerically only (colour samples and contrast); needs a visual review by Hannah. The marquee of feed cards at the top still shows as light cards on the dark page.

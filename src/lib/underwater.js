@@ -25,22 +25,41 @@ const LIT_BEAM = { y0: 0.06, x0: 0.63, slope: -0.23, width: 0.03 }; // light-fig
 // The crop of the painted light layer (light-beam.webp) that holds one ray, as fractions of that image.
 const RAY = { x0: 0.14, x1: 0.52, y0: 0.34, y1: 0.68, topX: 0.758, botX: 0.466, midW: 0.466 };
 
+// Night: the bedroom scene darkens the whole page (someone scrolling in the dark, lit only by the phone), then
+// fades into the water as she falls. [selector, fraction of its height, night 0..1]
+const NIGHT = [
+  ['.intro', 1, 0],
+  ['#phone', 0.12, 1],
+  ['#phone', 0.8, 1],
+  ['#fall', 0.14, 0],
+];
+
 export function initUnderwater() {
   const root = document.documentElement;
   const styles = getComputedStyle(root);
   const tan = hex(styles.getPropertyValue('--paper'));
   const mid = hex(styles.getPropertyValue('--water-mid'));
   const deep = hex(styles.getPropertyValue('--water-deep'));
+  const night = hex(styles.getPropertyValue('--night-bg'));
+  const nightInk = hex(styles.getPropertyValue('--night-ink'));
+  const ink = hex(styles.getPropertyValue('--ink'));
 
   const probe = document.createElement('div');
   probe.style.cssText = 'position:fixed;left:-9999px;top:0;height:100svh;width:1px;visibility:hidden';
   document.body.append(probe);
 
   let stops = [];
+  let nstops = [];
   const measure = () => {
     stops = STOPS.map(([sel, f, d]) => {
       const el = document.querySelector(sel);
       return el ? [el.getBoundingClientRect().top + window.scrollY + el.offsetHeight * f, d] : null;
+    })
+      .filter(Boolean)
+      .sort((a, b) => a[0] - b[0]);
+    nstops = NIGHT.map(([sel, f, n]) => {
+      const el = document.querySelector(sel);
+      return el ? [el.getBoundingClientRect().top + window.scrollY + el.offsetHeight * f, n] : null;
     })
       .filter(Boolean)
       .sort((a, b) => a[0] - b[0]);
@@ -63,9 +82,29 @@ export function initUnderwater() {
     return stops[stops.length - 1][1];
   };
 
+  const nightAt = (y) => {
+    if (!nstops.length) return 0;
+    if (y <= nstops[0][0]) return nstops[0][1];
+    for (let i = 1; i < nstops.length; i++) {
+      if (y <= nstops[i][0]) {
+        const [y0, n0] = nstops[i - 1];
+        const [y1, n1] = nstops[i];
+        const t = (y - y0) / Math.max(1, y1 - y0);
+        return n0 + (n1 - n0) * t * t * (3 - 2 * t);
+      }
+    }
+    return nstops[nstops.length - 1][1];
+  };
+
   const paint = () => {
-    const d = depthAt(window.scrollY + window.innerHeight * 0.5);
-    const c = d < 0.5 ? mix(tan, mid, d / 0.5) : mix(mid, deep, (d - 0.5) / 0.5);
+    const y = window.scrollY + window.innerHeight * 0.5;
+    const d = depthAt(y);
+    const n = nightAt(y);
+    let c = d < 0.5 ? mix(tan, mid, d / 0.5) : mix(mid, deep, (d - 0.5) / 0.5);
+    c = mix(c, night, n);
+    const t = mix(ink, nightInk, n);
+    root.style.setProperty('--night', n.toFixed(3));
+    root.style.setProperty('--night-text', `rgb(${t[0]}, ${t[1]}, ${t[2]})`);
     root.style.setProperty('--bg', `rgb(${c[0]}, ${c[1]}, ${c[2]})`);
     root.style.setProperty('--depth', d.toFixed(3));
   };

@@ -26,7 +26,9 @@
 /* the phone scene is scaled slightly less than the rest so the bubble clears the card strip */
 .phone { --ill: 1.2; }
 .phone__scene { position: relative; flex: 0 0 auto; align-self: flex-end; width: calc(min(60vw, 76svh) * var(--ill)); aspect-ratio: 1700 / 1286; }
-.phone__girl { width: 100%; height: 100%; }
+.phone__girl, .phone__fill { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* the drawing is unfilled pencil; this soft body colour (scripts/figure-fill.py) sits behind it so she reads on the dark page */
+.phone__fill { opacity: var(--night); }
 .phone__bubble p { font-size: 10cqw; }
 .phone__bubble { width: 40%; left: 61.6%; top: -1.5%; }
 
@@ -57,7 +59,7 @@
 .phone__track img { height: 100%; width: auto; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .phone__lines { flex: 0 0 min(27rem, 36vw); align-self: flex-start; margin-top: 3svh; margin-right: calc(min(60vw, 76svh) * var(--ill) * -0.5); position: relative; z-index: 4; display: grid; }
-.phone__line { grid-area: 1 / 1; align-self: start; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.9rem); line-height: 1.32; }
+.phone__line { color: var(--night-text); grid-area: 1 / 1; align-self: start; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.9rem); line-height: 1.32; }
 .phone__line.is-on { opacity: 1; transform: none; }
 
 /* 2b. Fall: the water column drifts up and cards rise past the figure */

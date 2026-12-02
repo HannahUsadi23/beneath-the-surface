@@ -4,6 +4,10 @@
      lily-pad watercolours), then softened toward the paper so the blue stays muted. */
   --water-mid: #adc9cf;
   --water-deep: #76a0b6;
+  --night-bg: #1c2233; /* the dark bedroom; deep ink-blue sampled from the cool shadows of the pencil figure */
+  --night-ink: #efe3cc;
+  --night: 0;
+  --night-text: var(--ink);
   --bg: var(--paper); /* set from scroll position by src/lib/underwater.js */
   --paper-deep: #eadcc4;
   --ink: #2a2420;
