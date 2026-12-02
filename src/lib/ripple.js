@@ -26,23 +26,26 @@ export function initRipple() {
   svg.setAttribute('aria-hidden', 'true');
   svg.style.position = 'absolute';
   svg.innerHTML = `
-    <filter id="water-ripple" x="-4%" y="-2%" width="108%" height="104%" color-interpolation-filters="sRGB">
-      <feTurbulence id="water-ripple-noise" type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="2" seed="7" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="water-ripple" filterUnits="userSpaceOnUse" x="-120" y="-120" width="840" height="2100" color-interpolation-filters="sRGB">
+      <feTurbulence id="water-ripple-noise" type="fractalNoise" baseFrequency="0.006 0.02" numOctaves="2" seed="7" result="n"/>
+      <feOffset id="water-ripple-slide" in="n" dx="0" dy="0" result="ns"/>
+      <feDisplacementMap in="SourceGraphic" in2="ns" scale="30" xChannelSelector="R" yChannelSelector="G"/>
     </filter>`;
   document.body.append(svg);
 
   const noise = svg.querySelector('#water-ripple-noise');
+  const slide = svg.querySelector('#water-ripple-slide');
   let raf = 0;
   let live_on = false;
   const t0 = performance.now();
   const frame = (now) => {
     if (!live_on) return;
     const t = (now - t0) / 1000;
-    // The horizontal frequency stays low (long, slow swells); the vertical frequency drifts a little so the surface breathes.
-    const fy = 0.045 + Math.sin(t * 0.5) * 0.007;
-    const fx = 0.004 + Math.cos(t * 0.37) * 0.0008;
-    noise.setAttribute('baseFrequency', `${fx.toFixed(5)} ${fy.toFixed(5)}`);
+    // The noise field drifts sideways and breathes, so swells travel across the surface instead of flickering in place.
+    slide.setAttribute('dx', (Math.sin(t * 0.55) * 110 + t * 14).toFixed(1));
+    slide.setAttribute('dy', (Math.cos(t * 0.4) * 60).toFixed(1));
+    const fy = 0.02 + Math.sin(t * 0.45) * 0.004;
+    noise.setAttribute('baseFrequency', `0.006 ${fy.toFixed(5)}`);
     raf = requestAnimationFrame(frame);
   };
 
