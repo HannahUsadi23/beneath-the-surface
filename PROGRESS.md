@@ -244,3 +244,9 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Fill colour and classroom lead-in
 - The falling person's body fill is now a warm muted skin tone instead of water blue, so she separates from the water behind her.
 - The classroom lead-in ("But the context in which a child's behavior is interpreted...") was an italic serif; it now uses the Caveat handwriting font like the other reflective lines.
+
+## Italics vs handwriting audit
+- Handwriting (Caveat) = the narrator's own voice: rates.lead question, age.wonder reflection, plus existing bubbles/reflections/ending/classroom lead-in.
+- Upright serif: map.lead and age.ask are research framing, so they lose the italic.
+- Kept italic: hero subtitle, "Read the sources" link button, chart annotations/labels (conventional).
+- Falling-person fill is now built from the dark pencil lines only, so it no longer colours the painted water wash around her.

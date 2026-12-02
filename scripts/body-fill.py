@@ -8,7 +8,7 @@ from scipy import ndimage as ndi
 
 JOBS = {
     # name: (outline alpha threshold, closing passes, base colour, fill opacity, how much of the drawing's own colour to blend in)
-    'falling-phone': (60, 12, (176, 134, 112), 0.78, 0.15),
+    'falling-phone': (60, 16, (64, 108, 134), 0.80, 0.25),
     'light-figure': (120, 12, (40, 62, 92), 0.78, 0.40),
 }
 rng = np.random.default_rng(3)
@@ -17,6 +17,9 @@ for name, (th, it, base, op, own) in JOBS.items():
     W, H = im.size
     arr = np.array(im).astype(float)
     sil = arr[..., 3] > th
+    if name == 'falling-phone':
+        # the drawing sits on a painted blue wash; outline the figure from its dark pencil lines only
+        sil = (arr[..., 3] > 100) & (arr[..., :3].mean(axis=2) < 90)
     sil = ndi.binary_closing(sil, np.ones((3, 3)), iterations=it)
     sil = ndi.binary_fill_holes(sil)
     sil = ndi.binary_opening(sil, np.ones((3, 3)), iterations=6)
