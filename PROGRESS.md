@@ -218,5 +218,5 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## Ripple: seam removed, pause-to-reveal
 - Replaced the SVG turbulence filter (it could leave a hard vertical tile edge in some browsers) with a canvas ripple in `src/lib/ripple.js`. The same `water-column.webp` is re-drawn in 2px slices shifted by travelling sine waves; the original image is untouched and a CSS mask still confines the effect to the surface.
-- The ripple is gentle while scrolling (amplitude 4 source px) and swells to 15 px about 180 ms after scrolling stops, easing in slowly and out quickly. Off-screen it stops; reduced-motion users get the still painting.
+- The ripple is gentle while scrolling (amplitude 4 source px) and swells to 22 px about 180 ms after scrolling stops, easing in slowly and out quickly. Off-screen it stops; reduced-motion users get the still painting.
 - Measured in Chrome at 2x: 61 fps, no console errors, no column-wide hard edge; surface pixels changing between frames roughly doubled after a pause.
