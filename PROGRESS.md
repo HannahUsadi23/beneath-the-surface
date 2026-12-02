@@ -225,3 +225,9 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - The page darkens to a deep ink-blue (`--night-bg`) for the phone scene and fades into the water as she falls; scroll-driven in `src/lib/underwater.js` (`NIGHT` stops, `--night`, `--night-text`). The phone text turns warm cream on dark.
 - The girl-bed drawing is unfilled pencil, so `scripts/figure-fill.py` builds `girl-bed-fill.webp`: a soft watercolour-textured body colour (cool slate, warmed to skin tones near the phone-lit face) placed behind the untouched original. It fades in with `--night`.
 - Verified numerically only (colour samples and contrast); needs a visual review by Hannah. The marquee of feed cards at the top still shows as light cards on the dark page.
+
+## Night pass 2
+- Body fill now uses only the strong outline (no floor-shadow scribbles), with a smooth soft edge, and a stronger/wider warm phone glow across the body.
+- Background goes ink-navy -> deep water blue (`--night-deep`, `DUSK` stops) through the fall instead of lightening first; fall text stays cream until the water lightens around the lily-pad scene.
+- Feed cards each glow yellow individually (drop-shadow) instead of sitting on a yellow strip.
+- Ripple amplitude raised: 8 px while scrolling, 40 px when paused.

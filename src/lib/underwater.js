@@ -30,8 +30,13 @@ const RAY = { x0: 0.14, x1: 0.52, y0: 0.34, y1: 0.68, topX: 0.758, botX: 0.466, 
 const NIGHT = [
   ['.intro', 1, 0],
   ['#phone', 0.12, 1],
-  ['#phone', 0.8, 1],
-  ['#fall', 0.14, 0],
+  ['#fall', 0.9, 1],
+  ['.recognition', 0.5, 0],
+];
+// The dark room turns from ink-navy into deep water blue as she falls, rather than lightening first.
+const DUSK = [
+  ['#phone', 0.8, 0],
+  ['#fall', 0.2, 1],
 ];
 
 export function initUnderwater() {
@@ -41,6 +46,7 @@ export function initUnderwater() {
   const mid = hex(styles.getPropertyValue('--water-mid'));
   const deep = hex(styles.getPropertyValue('--water-deep'));
   const night = hex(styles.getPropertyValue('--night-bg'));
+  const dusk = hex(styles.getPropertyValue('--night-deep'));
   const nightInk = hex(styles.getPropertyValue('--night-ink'));
   const ink = hex(styles.getPropertyValue('--ink'));
 
@@ -50,6 +56,7 @@ export function initUnderwater() {
 
   let stops = [];
   let nstops = [];
+  let dstops = [];
   const measure = () => {
     stops = STOPS.map(([sel, f, d]) => {
       const el = document.querySelector(sel);
@@ -63,6 +70,10 @@ export function initUnderwater() {
     })
       .filter(Boolean)
       .sort((a, b) => a[0] - b[0]);
+    dstops = DUSK.map(([sel, f, n]) => {
+      const el = document.querySelector(sel);
+      return el ? [el.getBoundingClientRect().top + window.scrollY + el.offsetHeight * f, n] : null;
+    }).filter(Boolean);
     layoutShaft();
     paint();
   };
@@ -101,7 +112,10 @@ export function initUnderwater() {
     const d = depthAt(y);
     const n = nightAt(y);
     let c = d < 0.5 ? mix(tan, mid, d / 0.5) : mix(mid, deep, (d - 0.5) / 0.5);
-    c = mix(c, night, n);
+    let k = 0;
+    if (dstops.length === 2) k = Math.min(1, Math.max(0, (y - dstops[0][0]) / Math.max(1, dstops[1][0] - dstops[0][0])));
+    k = k * k * (3 - 2 * k);
+    c = mix(c, mix(night, dusk, k), n);
     const t = mix(ink, nightInk, n);
     root.style.setProperty('--night', n.toFixed(3));
     root.style.setProperty('--night-text', `rgb(${t[0]}, ${t[1]}, ${t[2]})`);

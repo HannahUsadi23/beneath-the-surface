@@ -14,10 +14,11 @@ W, H = im.size
 a = np.array(im)[..., 3].astype(float)
 
 # silhouette: join the pencil outline, fill its interior, drop stray scribbles
-sil = a > 30
-sil = ndi.binary_closing(sil, structure=np.ones((3, 3)), iterations=7)
+sil = a > 110
+sil = ndi.binary_closing(sil, structure=np.ones((3, 3)), iterations=14)
 sil = ndi.binary_fill_holes(sil)
-sil = ndi.binary_opening(sil, structure=np.ones((3, 3)), iterations=4)
+sil = ndi.binary_opening(sil, structure=np.ones((3, 3)), iterations=8)
+sil = ndi.binary_erosion(sil, structure=np.ones((3, 3)), iterations=5)
 lab, n = ndi.label(sil)
 if n:
     sizes = ndi.sum(sil, lab, range(1, n + 1))
@@ -31,16 +32,16 @@ def noise(scale, amp):
     return n * amp
 
 # irregular, slightly bleeding watercolour edge
-edge = ndi.gaussian_filter(sil.astype(float), 3.5) + noise(40, 0.10) + noise(9, 0.05)
-alpha = np.clip((edge - 0.45) * 4.0, 0, 1)
+edge = ndi.gaussian_filter(sil.astype(float), 7) + noise(60, 0.05)
+alpha = np.clip((edge - 0.4) * 3.0, 0, 1)
 alpha *= 0.94 + noise(60, 0.04)
 
 # colour: cool slate body, warmed by the phone light near the face and hand
 yy, xx = np.mgrid[0:H, 0:W]
 d = np.hypot(xx - FACE[0], (yy - FACE[1]) * 1.15)
-warm = np.clip(1 - d / 330, 0, 1) ** 1.6
+warm = 0.8 * np.clip(1 - d / 620, 0, 1) ** 1.25
 cool = np.array([96, 104, 128], float)
-lit = np.array([196, 150, 96], float)
+lit = np.array([214, 168, 104], float)
 tone = noise(70, 0.5) + noise(18, 0.25)
 base = cool[None, None, :] * (1 + tone[..., None] * 0.10)
 rgb = base * (1 - warm[..., None]) + lit[None, None, :] * warm[..., None]

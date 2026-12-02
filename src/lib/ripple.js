@@ -9,8 +9,8 @@
 const SRC = '/illustrations/water-column.webp';
 const BAND = 0.3; // fraction of the painting height that can ripple (matches the CSS mask)
 const SLICE = 2; // source rows per slice
-const AMP_MOVING = 4; // sideways shift in source pixels while scrolling
-const AMP_PAUSED = 22; // ...and when the reader has paused
+const AMP_MOVING = 8; // sideways shift in source pixels while scrolling
+const AMP_PAUSED = 40; // ...and when the reader has paused
 const SETTLE_MS = 180;
 
 export function initRipple() {

@@ -5,6 +5,7 @@
   --water-mid: #adc9cf;
   --water-deep: #76a0b6;
   --night-bg: #1c2233; /* the dark bedroom; deep ink-blue sampled from the cool shadows of the pencil figure */
+  --night-deep: #1c3c52; /* the dark room becomes deep water */
   --night-ink: #efe3cc;
   --night: 0;
   --night-text: var(--ink);
