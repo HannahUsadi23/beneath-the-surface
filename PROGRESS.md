@@ -257,3 +257,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## Chart title spacing
 - More room between the lead-in line and the chart title (2.6–4rem, was 1.4rem) and between the title and its subtitle (about 1rem + 0.9rem), for all three chart sections.
+
+## Stray light and coda spacing
+- Removed the faint light layer that ran down across the lily pads; the shaft and the golden pool on the shell stay.
+- Closing scene: hand sits slightly lower and the text higher, so the gap between them is smaller.
