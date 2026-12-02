@@ -1,10 +1,17 @@
 // Water ripple for the surface of the falling-scene watercolour.
-// The painting itself is never altered or redrawn. One SVG turbulence filter is applied to the picture and its
-// displacement map is moved slowly, so the painted surface wavers like water. A soft mask confines the effect to the
-// top of the image (the surface), so the figure, the light below and the rest of the column stay perfectly still.
-// It only runs while the scene is on screen, and reduced-motion users get the still painting.
+// The painting is never altered or redrawn: the same image is re-drawn each frame in thin horizontal slices that are
+// nudged sideways by travelling waves, so the painted surface wavers like water. A canvas (rather than an SVG filter)
+// is used so it renders identically in every browser, with no tile seams. A soft CSS mask confines the effect to the
+// top of the image, so the figure and the rest of the column stay still.
+// The ripple is gentle while the reader scrolls and swells once they pause. It only runs while the scene is on
+// screen, and reduced-motion users get the still painting.
 
-const SVG = 'http://www.w3.org/2000/svg';
+const SRC = '/illustrations/water-column.webp';
+const BAND = 0.3; // fraction of the painting height that can ripple (matches the CSS mask)
+const SLICE = 2; // source rows per slice
+const AMP_MOVING = 4; // sideways shift in source pixels while scrolling
+const AMP_PAUSED = 15; // ...and when the reader has paused
+const SETTLE_MS = 180;
 
 export function initRipple() {
   const water = document.querySelector('.fall__water');
@@ -12,49 +19,60 @@ export function initRipple() {
   if (!water || !scene) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  // The rippling copy sits on top of the still painting and is masked to the surface only.
-  const live = document.createElement('img');
-  live.className = 'fall__water-live';
-  live.src = '/illustrations/water-column.webp';
-  live.alt = '';
-  live.setAttribute('aria-hidden', 'true');
-  water.append(live);
+  const img = new Image();
+  img.decoding = 'async';
+  img.src = SRC;
 
-  const svg = document.createElementNS(SVG, 'svg');
-  svg.setAttribute('width', '0');
-  svg.setAttribute('height', '0');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.style.position = 'absolute';
-  svg.innerHTML = `
-    <filter id="water-ripple" filterUnits="userSpaceOnUse" x="-120" y="-120" width="840" height="2100" color-interpolation-filters="sRGB">
-      <feTurbulence id="water-ripple-noise" type="fractalNoise" baseFrequency="0.006 0.02" numOctaves="2" seed="7" result="n"/>
-      <feOffset id="water-ripple-slide" in="n" dx="0" dy="0" result="ns"/>
-      <feDisplacementMap in="SourceGraphic" in2="ns" scale="30" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>`;
-  document.body.append(svg);
+  const canvas = document.createElement('canvas');
+  canvas.className = 'fall__water-live';
+  canvas.setAttribute('aria-hidden', 'true');
+  water.append(canvas);
+  const ctx = canvas.getContext('2d');
 
-  const noise = svg.querySelector('#water-ripple-noise');
-  const slide = svg.querySelector('#water-ripple-slide');
+  let ready = false;
+  img.decode().then(() => {
+    canvas.width = img.naturalWidth;
+    canvas.height = Math.round(img.naturalHeight * BAND);
+    ready = true;
+  }).catch(() => {});
+
   let raf = 0;
-  let live_on = false;
+  let on = false;
+  let amp = AMP_MOVING;
+  let lastScroll = 0;
+  let lastY = scrollY;
+  window.addEventListener('scroll', () => {
+    if (Math.abs(scrollY - lastY) > 0.5) lastScroll = performance.now();
+    lastY = scrollY;
+  }, { passive: true });
+
   const t0 = performance.now();
   const frame = (now) => {
-    if (!live_on) return;
-    const t = (now - t0) / 1000;
-    // The noise field drifts sideways and breathes, so swells travel across the surface instead of flickering in place.
-    slide.setAttribute('dx', (Math.sin(t * 0.55) * 110 + t * 14).toFixed(1));
-    slide.setAttribute('dy', (Math.cos(t * 0.4) * 60).toFixed(1));
-    const fy = 0.02 + Math.sin(t * 0.45) * 0.004;
-    noise.setAttribute('baseFrequency', `0.006 ${fy.toFixed(5)}`);
+    if (!on) return;
     raf = requestAnimationFrame(frame);
+    if (!ready) return;
+    const target = now - lastScroll > SETTLE_MS ? AMP_PAUSED : AMP_MOVING;
+    amp += (target - amp) * (target > amp ? 0.035 : 0.12);
+    const t = (now - t0) / 1000;
+    const w = canvas.width;
+    const h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+    for (let y = 0; y < h; y += SLICE) {
+      const k = y / h;
+      const envelope = Math.min(1, k * 8); // nothing moves at the very top edge
+      const dx =
+        amp * envelope *
+        (Math.sin(y * 0.045 + t * 1.5) + 0.6 * Math.sin(y * 0.11 - t * 2.1) + 0.35 * Math.sin(y * 0.021 + t * 0.7));
+      ctx.drawImage(img, 0, y, w, SLICE, dx, y, w, SLICE);
+    }
   };
 
   new IntersectionObserver(
     ([e]) => {
-      live_on = e.isIntersecting;
-      scene.classList.toggle('is-live', live_on);
+      on = e.isIntersecting;
+      scene.classList.toggle('is-live', on);
       cancelAnimationFrame(raf);
-      if (live_on) raf = requestAnimationFrame(frame);
+      if (on) raf = requestAnimationFrame(frame);
     },
     { rootMargin: '5% 0px' },
   ).observe(scene);
