@@ -250,3 +250,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - Upright serif: map.lead and age.ask are research framing, so they lose the italic.
 - Kept italic: hero subtitle, "Read the sources" link button, chart annotations/labels (conventional).
 - Falling-person fill is now built from the dark pencil lines only, so it no longer colours the painted water wash around her.
+
+## Type pairing and gentler night entry
+- Body serif is now Spectral, titles (h1/h2) Fraunces, the inner voice stays Caveat, labels stay Source Sans 3. Newsreader and the unused candidate fonts were removed. Layout checks (overflow, bubble fit, coda spacing) pass at 1440, 1280, 1100 and 390 wide.
+- The light-to-dark entry into the bedroom scene now starts earlier (35% through the intro) and completes 30% into the phone scene, so it is slower.

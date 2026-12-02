@@ -28,8 +28,8 @@ const RAY = { x0: 0.14, x1: 0.52, y0: 0.34, y1: 0.68, topX: 0.758, botX: 0.466, 
 // Night: the bedroom scene darkens the whole page (someone scrolling in the dark, lit only by the phone), then
 // fades into the water as she falls. [selector, fraction of its height, night 0..1]
 const NIGHT = [
-  ['.intro', 1, 0],
-  ['#phone', 0.12, 1],
+  ['.intro', 0.35, 0],
+  ['#phone', 0.3, 1],
   ['#fall', 0.9, 1],
   ['.recognition', 0.5, 0],
 ];

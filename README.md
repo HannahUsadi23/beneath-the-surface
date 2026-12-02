@@ -14,7 +14,7 @@ I wrote the story, drew all illustrations and selected the research and data. Th
 - D3.js for the charts and map (SVG)
 - Vite for development and builds; deployed on Vercel
 - Sharp (WebP optimization) and Python (data preparation)
-- Newsreader and Source Sans 3 typefaces
+- Spectral, Fraunces, Caveat and Source Sans 3 typefaces
 
 ## Data and methodology
 

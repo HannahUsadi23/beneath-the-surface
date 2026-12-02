@@ -19,7 +19,8 @@
   --ochre: #d08a3c;
   --teal: #3c6e71;
   --blue: #5b7fa3;
-  --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Spectral', Georgia, 'Times New Roman', serif;
+  --font-display: 'Fraunces Variable', 'Spectral', Georgia, serif; /* titles */
   /* The narrator's inner voice: thought bubbles, personal reflections and the ending. Everything else keeps the serif. */
   --font-hand: 'Caveat Variable', 'Segoe Print', cursive;
   --font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, sans-serif;
