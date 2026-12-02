@@ -23,6 +23,8 @@
 
 /* Phone scene: girl and her bubble share one box, so the bubble stays attached to her */
 .phone__row { position: absolute; left: 0; right: 0; top: 36svh; bottom: 0; display: flex; justify-content: center; gap: clamp(1.5rem, 4vw, 4rem); padding: 0 var(--gutter); z-index: 3; }
+/* the phone scene is scaled slightly less than the rest so the bubble clears the card strip */
+.phone { --ill: 1.2; }
 .phone__scene { position: relative; flex: 0 0 auto; align-self: flex-end; width: calc(min(60vw, 76svh) * var(--ill)); aspect-ratio: 1700 / 1286; }
 .phone__girl { width: 100%; height: 100%; }
 .phone__bubble p { font-size: 7.8cqw; }
@@ -34,7 +36,7 @@
 
 
 /* 3a. Recognition: the lit figure with her thought bubble, text beside her */
-.recognition { --rw: calc(min(44vw, 540px) * var(--ill)); padding: 12vh var(--gutter) 4vh; display: grid; grid-template-columns: var(--rw) minmax(0, 28rem); gap: clamp(2rem, 6vw, 6rem); align-items: center; justify-content: center; }
+.recognition { --rw: calc(min(44vw, 540px) * var(--ill)); padding: 0 var(--gutter) 4vh; display: grid; grid-template-columns: var(--rw) minmax(0, 28rem); gap: clamp(2rem, 6vw, 6rem); align-items: center; justify-content: center; position: relative; }
 .recognition__scene { position: relative; width: var(--rw); aspect-ratio: 1400 / 1292; margin-top: calc(var(--rw) * 0.2); }
 .recognition__figure { width: 100%; height: 100%; }
 .recognition__bubble { width: 40%; left: 24%; top: -16.6%; }
@@ -48,7 +50,7 @@
 /* 2. Phone: sticky stage; scroll picks one of three beats */
 .phone { position: relative; height: 230vh; }
 .phone__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
-.phone__cards { position: absolute; inset: 1svh 0 auto; height: 33svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
+.phone__cards { position: absolute; inset: 1svh 0 auto; height: 30svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
 .phone__cards::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255, 205, 70, 0.30), rgba(255, 190, 60, 0.18)); mix-blend-mode: multiply; pointer-events: none; }
 .phone__cards.is-on { opacity: 1; }
 .phone__track { display: flex; gap: 2.4vw; height: 100%; width: max-content; animation: marquee 70s linear infinite; }
@@ -63,9 +65,9 @@
 .fall__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .fall__art { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); }
 .fall__water { position: absolute; left: 50%; top: 0; height: 210svh; width: auto; max-width: none; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh)); opacity: 0.9; }
-.fall__card { position: absolute; left: var(--x); translate: -50% 0; top: 0; height: calc(var(--h, 36) * 1svh * var(--ill)); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; filter: sepia(0.35) saturate(1.25) brightness(1.04) drop-shadow(0 0 26px rgba(255, 205, 70, 0.45)); }
+.fall__card { position: absolute; left: var(--x); translate: -50% 0; top: 0; height: calc(var(--h, 36) * 1svh * 1.12); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; filter: sepia(0.35) saturate(1.25) brightness(1.04) drop-shadow(0 0 26px rgba(255, 205, 70, 0.45)); }
 .fall__lines { position: absolute; right: var(--gutter); top: 34svh; z-index: 3; width: min(17rem, 20vw); display: grid; }
-.fall__line { grid-area: 1 / 1; font-size: clamp(1rem, 0.95rem + 0.2vw, 1.15rem); line-height: 1.45; color: var(--ink-soft); opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.fall__line { grid-area: 1 / 1; font-size: clamp(1.05rem, 0.98rem + 0.25vw, 1.2rem); line-height: 1.45; color: var(--ink); opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .fall__line.is-on { opacity: 1; transform: none; }
 
 /* 3. Meaning: one text column with the vines illustration beside it */
@@ -73,10 +75,27 @@
 .meaning__text { display: grid; gap: 2.4rem; }
 .meaning__text .prose { max-width: none; }
 .meaning__text .prose:last-child { font-style: italic; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 2rem); line-height: 1.3; }
-.meaning__vines { width: 100%; max-width: calc(380px * var(--ill)); height: auto; justify-self: center;
-  /* the blue watercolour already fades to transparent at its edges; this only softens the very top and bottom further */
+
+.meaning__figure { width: 100%; max-width: calc(380px * var(--ill)); justify-self: center; padding-bottom: 9%; }
+.meaning__art { position: relative; }
+.meaning__vines { display: block; width: 100%; height: auto; position: relative;
+  /* the original blue watercolour already fades to transparent at its edges; this only softens the very top and bottom further */
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 93%, transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 93%, transparent 100%); }
+/* the small shell beneath the lower figure, reusing the glowing shell from the opening and ending */
+.meaning__shell { position: absolute; left: 24.8%; top: 91.4%; width: 21%; height: auto; max-width: none; z-index: 2; }
+/* a faint extension of the surface light, running down past the figures to the shell */
+.meaning__light { position: absolute; left: 24.8%; top: 36%; width: 20%; height: 62%; opacity: 0.5; z-index: 0; }
+
+/* One painted ray from the original light layer (light-beam.webp), cropped by CSS only; the file is untouched */
+.ray { background-image: url('/illustrations/light-beam.webp'); background-repeat: no-repeat; background-size: 263.2% 294.1%; background-position: 22.6% 51.5%; }
+/* Shared shaft of light between two consecutive underwater illustrations (positioned by src/lib/underwater.js) */
+.underwater { position: relative; }
+.shaft { position: absolute; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 0.4s ease;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 22%, #000 78%, transparent 100%); }
+.shaft[data-ready='true'] { opacity: 0.9; }
+.shaft__ray { width: 100%; height: 100%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 26%, #000 74%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 26%, #000 74%, transparent 100%); }
 
 /* Chart scenes */
 .chart-scene { padding: 9vh var(--gutter); max-width: 1360px; margin: 0 auto; }
@@ -131,7 +150,7 @@
   .fall__card { height: calc(var(--h, 36) * 0.5svh); }
   .fall__lines { right: auto; left: var(--gutter); top: 3svh; bottom: auto; width: calc(100% - 2 * var(--gutter)); }
   .meaning { grid-template-columns: 1fr; }
-  .meaning__vines { max-width: 300px; }
+  .meaning__figure { max-width: 320px; }
   .patterns__table { height: auto; width: 96vw; }
 }
 
@@ -154,7 +173,7 @@
 /* Coda: your hand-and-shell animation, scrubbed by scroll; the crab appears, then the closing line */
 .coda { position: relative; height: 520vh; }
 .coda__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
-.coda__frames { position: absolute; left: 50%; top: 44%; width: min(88vw, 970px); aspect-ratio: 1100 / 471; translate: -50% -50%; }
+.coda__frames { position: absolute; left: 50%; top: 44%; width: min(92vw, 1080px); aspect-ratio: 1100 / 471; translate: -50% -50%; }
 .coda__frames img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; mix-blend-mode: multiply; }
 .coda__frames img.is-on { opacity: 1; }
 .coda__text { position: absolute; left: 50%; bottom: 9svh; translate: -50% 0; width: min(34rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; }
@@ -192,7 +211,7 @@
 .classroom-lead { max-width: 38rem; margin: 6vh auto 0; padding: 0 var(--gutter); text-align: center; }
 .classroom-lead .prose { max-width: none; font-style: italic; font-size: clamp(1.35rem, 1.1rem + 0.9vw, 1.9rem); line-height: 1.3; }
 .classroom { position: relative; height: 340vh; }
-.classroom__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; max-width: 1360px; margin: 0 auto; padding: 0 var(--gutter); }
+.classroom__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 4.5vw, 4.5rem); align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 var(--gutter); }
 .classroom__art { width: 100%; height: auto; max-height: 86svh; object-fit: contain; }
 .classroom__copy { display: grid; gap: 2.2rem; align-content: center; }
 .classroom__lines { display: grid; }

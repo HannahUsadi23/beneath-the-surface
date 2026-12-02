@@ -8,6 +8,7 @@ import './styles/charts.css';
 
 import { story } from '../content/story.js';
 import { initScroll } from './lib/scroll.js';
+import { initUnderwater } from './lib/underwater.js';
 import { drawRates } from './charts/rates.js';
 import { drawMap } from './charts/stateMap.js';
 import { drawAge } from './charts/relativeAge.js';
@@ -35,3 +36,4 @@ drawAge(document.getElementById('chart-age'), story.age);
 drawCutoff(document.getElementById('cutoff-strip'), story.age);
 
 initScroll();
+initUnderwater();

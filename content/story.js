@@ -101,7 +101,7 @@ export const story = {
 
   conclusion: {
     wonder: 'I wonder what I would have noticed about myself during those months if I hadn’t been so preoccupied with finding out what was wrong with me.',
-    last: 'Perhaps in finding an answer, I had stopped looking for one.',
+    last: 'I was looking for an explanation. I hadn’t considered what else might come with it.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },

@@ -1,5 +1,10 @@
 :root {
   --paper: #f4ead9;
+  /* Page colour as the reader descends: sampled from the water in the original illustrations (water-column and
+     lily-pad watercolours), then softened toward the paper so the blue stays muted. */
+  --water-mid: #adc9cf;
+  --water-deep: #76a0b6;
+  --bg: var(--paper); /* set from scroll position by src/lib/underwater.js */
   --paper-deep: #eadcc4;
   --ink: #2a2420;
   --ink-soft: #6a5f55;
@@ -12,7 +17,7 @@
   --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
   --font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, sans-serif;
   --measure: 30rem;
-  --ill: 1.12; /* display scale of the watercolour illustrations (1 = original layout) */
+  --ill: 1.25; /* display scale of the watercolour illustrations (1 = original layout) */
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
-  --halo: 0 0 14px var(--paper), 0 0 6px var(--paper), 0 0 2px var(--paper);
+  --halo: 0 0 14px var(--bg), 0 0 6px var(--bg), 0 0 2px var(--bg);
 }

@@ -63,6 +63,7 @@
         </div>
       </section>
 
+      <div class="underwater" id="underwater">
       <!-- 2b. Falling: cards drift past as I sink -->
       <section class="fall" id="fall" data-beats="2" aria-label="Falling through the posts">
         <div class="fall__stage">
@@ -73,11 +74,11 @@
           <img class="fall__card" style="--x: 82%; --start: 125.6svh; --s: 0.579; --r: 6deg; --h: 24" src="/illustrations/fall-ptsd.webp" alt="" />
           <img class="fall__card" style="--x: 58%; --start: 136.7svh; --s: 0.564; --r: -7deg; --h: 28" src="/illustrations/fall-bipolar.webp" alt="" />
           <img class="fall__card" style="--x: 30%; --start: 156.6svh; --s: 0.660; --r: 9deg; --h: 26" src="/illustrations/fall-find-out.webp" alt="" />
-          <img class="fall__card" style="--x: 40.1%; --start: 133.1svh; --s: 0.353; --r: -6deg; --h: 22" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 18.0%; --start: 163.3svh; --s: 0.609; --r: 24deg; --h: 28" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 38.8%; --start: 181.5svh; --s: 0.697; --r: -22deg; --h: 32" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 60.0%; --start: 142.4svh; --s: 0.326; --r: -31deg; --h: 38" src="/illustrations/fall-adhd.webp" alt="" />
-          <img class="fall__card" style="--x: 18.0%; --start: 166.7svh; --s: 0.467; --r: 36deg; --h: 42" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 40.1%; --start: 133.1svh; --s: 0.354; --r: -6deg; --h: 22" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 18.0%; --start: 163.2svh; --s: 0.608; --r: 24deg; --h: 28" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 38.8%; --start: 181.6svh; --s: 0.698; --r: -22deg; --h: 32" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 60.0%; --start: 142.6svh; --s: 0.328; --r: -31deg; --h: 38" src="/illustrations/fall-adhd.webp" alt="" />
+          <img class="fall__card" style="--x: 18.0%; --start: 166.8svh; --s: 0.467; --r: 36deg; --h: 42" src="/illustrations/fall-adhd.webp" alt="" />
           <img class="fall__card" style="--x: 61.9%; --start: 252.5svh; --s: 0.978; --r: 4deg; --h: 48" src="/illustrations/fall-adhd.webp" alt="" />
             <div class="fall__figure">
             <img src="/illustrations/falling-phone.webp" alt="A person with long hair tumbles through blue water, holding a phone." />
@@ -89,6 +90,9 @@
           </div>
         </div>
       </section>
+
+      <!-- The painted shaft of light joining the two illustrations above and below it (laid out by src/lib/underwater.js) -->
+      <div class="shaft" id="shaft" aria-hidden="true"><div class="shaft__ray ray"></div></div>
 
       <!-- 3. What a diagnosis can do -->
       <section class="recognition" aria-label="Recognizing myself">
@@ -110,8 +114,15 @@
           <p class="prose reveal" data-t="meaning.b"></p>
           <p class="prose reveal" data-t="meaning.c"></p>
         </div>
-        <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
+        <div class="meaning__figure">
+          <div class="meaning__art">
+            <div class="meaning__light ray" aria-hidden="true"></div>
+            <img class="meaning__vines" src="/illustrations/vines.webp" alt="Two figures climb tangled green vines beneath pink water lilies." />
+            <img class="meaning__shell" src="/illustrations/shell-figure.webp" alt="A small green shell rests in the water beneath them, in a faint golden light." />
+          </div>
+        </div>
       </section>
+      </div>
 
       <!-- 4. Background: how the definition has changed (kept light) -->
       <section class="chart-scene chart-scene--compact" id="rates">

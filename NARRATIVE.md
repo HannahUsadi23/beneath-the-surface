@@ -163,3 +163,6 @@ Removed from the page: "What I hadn't expected to find was how much interpretati
 
 **Claims introduced by me, for review:** none in the story text. Layout and timing decisions only (see PROGRESS.md).
 **Unresolved VERIFY flags still in `content/story.js`:** 5.5% (1997) and 11.4% (2022) CDC figures and age range; the DSM-IV and DSM-5 criteria on the chart cards (check against NBK519704); the "Mississippi, Louisiana, Alabama and South Carolina vs California" state comparison and the CDC significance note.
+
+## 9. Ending line changed (2026-12-01)
+Final line is now "I was looking for an explanation. I hadn't considered what else might come with it." (replaces "Perhaps in finding an answer, I had stopped looking for one."). It still appears at the same scroll position as the crab (40% of the ending scene), after "I wonder what I would have noticed about myself during those months…". Section 8 above is otherwise current.
