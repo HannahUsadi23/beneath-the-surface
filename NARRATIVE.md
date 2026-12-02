@@ -138,3 +138,28 @@ Layton TJ, Barnett ML, Hicks TR, Jena AB. *Attention Deficit-Hyperactivity Disor
 **Cautions:** different country, population (insured children), outcome (diagnosis codes, not teacher perception), and years; it cannot show whether any diagnosis is correct; it does not show why the gap exists; the two studies must not be merged into one chart or presented as one mechanism. Both findings are associations.
 **Recommended form (smallest that works):** NOT a second chart. A short annotated callout directly after the Québec chart, e.g. "A separate study of U.S. insurance records found a similar pattern in recorded diagnoses: in states with a September 1 cutoff, children born in August were diagnosed at 85 per 10,000 vs 64 for children born in September. In states without that cutoff, the gap was not statistically significant." plus a label "Different study, different population, different measure." Optional tiny two-row dot comparison if you want a visual, but I would skip it so the Québec chart stays the centerpiece.
 **Decision needed from Hannah:** (a) add the callout as above, (b) add the callout plus the tiny comparison, or (c) leave Layton out of the page and cite it only in SOURCES.md.
+
+---
+
+## 8. CURRENT PAGE TEXT, in reading order (2026-12-01). This supersedes sections 3 and 6 above.
+Source of truth is `content/story.js`; this section mirrors it. **Wording supplied by Hannah** unless marked [MINE]. Unresolved source flags (VERIFY) are unchanged and listed at the end.
+
+**Title / subtitle:** Beneath the surface / What childhood ADHD diagnoses reveal about our search for answers
+
+**Opening (unchanged):** the three intro paragraphs; then, over the phone scene, "And my feed seemed to have an explanation for everything." and the bubble "Maybe I have some of these?"; recognition scene: "One of the conditions I encountered most frequently, and the one I identified with most, was ADHD." with the bubble "This explains so much."
+
+**Comfort and doubt (over the falling-through-the-cards scene, two beats):**
+1. "There was something comforting about finding a possible explanation for the things I struggled with. If I could put a name to what I was experiencing, perhaps I could finally do something about it."
+2. "But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing."
+Then, beside the lily-pad and vines illustration: "What interested me was how differently I had begun to see myself, even though nothing about me had actually changed." / "I wanted to understand what shapes the way we interpret symptoms. So I started looking into childhood ADHD, where concerns about a child's behavior often come from the adults around them." / "What decides whether a child's behavior is seen as part of growing up or as a symptom of a disorder?" [MINE: the split of Hannah's five-paragraph block across the fall scene and the vines scene.]
+
+**Data investigation (unchanged):** definitions over time (rates chart with DSM cards), differences across states (map), the classroom (cutoff strip, then the Québec chart with the "teachers' impressions, not diagnoses" note and the caveat "The study can't say whether any child was correctly or incorrectly diagnosed.").
+**New after the caveat:** "I found myself thinking about what it would mean to be one of those children. How might being told there was something wrong with the way I behaved have changed the way I understood myself?"
+
+**Return to the personal story (beside the queue illustration, replaces the old patterns section):** "When I think back to those nights spent scrolling through my phone, I remember how much I wanted there to be an answer." / "Having a name for something can bring enormous relief. A diagnosis can help us understand ourselves and give us access to treatment and support that we might have needed for years." / "But an explanation can also change the way we interpret everything that comes after it. We may begin to see things in ourselves that we wouldn't have noticed before, or overlook other explanations for what we're experiencing."
+
+**Ending (over the hand-and-shell animation):** "I wonder what I would have noticed about myself during those months if I hadn't been so preoccupied with finding out what was wrong with me." then, as the crab appears, "Perhaps in finding an answer, I had stopped looking for one." The scene then holds for about two screens of scrolling with nothing else on it; only after that does the portfolio link appear, followed by sources. The shell and crab are never explained in text.
+Removed from the page: "What I hadn't expected to find was how much interpretation depends on who is looking…" and the closing line "A diagnosis can tell us something real about a child. It can also tell us something about the room that child is sitting in." (replaced by the new ending, per Hannah's brief; she had earlier asked to keep that sentence, so please confirm it is meant to go.)
+
+**Claims introduced by me, for review:** none in the story text. Layout and timing decisions only (see PROGRESS.md).
+**Unresolved VERIFY flags still in `content/story.js`:** 5.5% (1997) and 11.4% (2022) CDC figures and age range; the DSM-IV and DSM-5 criteria on the chart cards (check against NBK519704); the "Mississippi, Louisiana, Alabama and South Carolina vs California" state comparison and the CDC significance note.

@@ -31,7 +31,6 @@ const jobs = {
   'falling-phone': [`${ORIGINALS}/viS3tdhhqD_2k47qv.png`, 1100],
   'falling': [`${ORIGINALS}/Y-p_X1aUOA_2k47v7.png`, 1400],
   'light-figure': [`${ORIGINALS}/QK4MoViFk5_2k47g0.png`, 1400],
-  'vines': [`${ORIGINALS}/V2UDk9tRcq_2k5tbf.png`, 800],
   'lilies-strip': [`${ORIGINALS}/UvBLNbKsSa_2k5tf8.png`, 700],
   'light-beam': [`${ORIGINALS}/DlcE35Fz74_2k5tgt.png`, 700],
   'water-column': [`${ORIGINALS}/yrxcock0Xy_2k49fu.png`, 600],
@@ -54,4 +53,14 @@ for (const [name, [src, width]] of Object.entries(jobs)) {
   if (crop) img = img.extract(crop);
   const info = await img.resize({ width, withoutEnlargement: true }).webp({ quality: 82 }).toFile(`${OUT}/${name}.webp`);
   console.log(name, info.width + 'x' + info.height, Math.round(info.size / 1024) + 'KB');
+}
+
+// Lily pads: the original blue watercolour (UvBLNbKsSa) sits under the vines-and-figures layer (V2UDk9tRcq).
+// Both originals are 892x2160 and are layered unchanged; only the empty transparent margin is trimmed.
+{
+  const bg = `${ORIGINALS}/UvBLNbKsSa_2k5tf8.png`;
+  const fg = `${ORIGINALS}/V2UDk9tRcq_2k5tbf.png`;
+  const layered = await sharp(bg).composite([{ input: fg }]).png().toBuffer();
+  const info = await sharp(layered).extract({ left: 0, top: 235, width: 892, height: 1860 }).webp({ quality: 84 }).toFile(`${OUT}/vines.webp`);
+  console.log('vines (with blue background)', info.width + 'x' + info.height, Math.round(info.size / 1024) + 'KB');
 }

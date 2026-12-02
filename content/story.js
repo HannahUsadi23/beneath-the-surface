@@ -5,7 +5,7 @@
 export const story = {
   hero: {
     title: 'Beneath the surface',
-    subtitle: 'An exploration of how context shapes the way we recognize ADHD in children',
+    subtitle: 'What childhood ADHD diagnoses reveal about our search for answers',
     byline: 'By Hannah Usadi',
     scroll: 'Scroll to dive',
   },
@@ -27,9 +27,10 @@ export const story = {
   },
 
   meaning: {
-    comfort: 'There was something comforting about finding a possible explanation for the things I struggled with. But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
-    a: 'What interested me was how differently I had begun to see myself.',
-    b: 'I wanted to understand what shapes the way we interpret symptoms, beyond our own perceptions. So I started looking into childhood ADHD, where concerns about a child’s behavior often come from the adults around them.',
+    comfort: 'There was something comforting about finding a possible explanation for the things I struggled with. If I could put a name to what I was experiencing, perhaps I could finally do something about it.',
+    internet: 'But I began to wonder whether the internet was making me feel sicker than I was, and how many others might be experiencing the same thing.',
+    a: 'What interested me was how differently I had begun to see myself, even though nothing about me had actually changed.',
+    b: 'I wanted to understand what shapes the way we interpret symptoms. So I started looking into childhood ADHD, where concerns about a child’s behavior often come from the adults around them.',
     c: 'What decides whether a child’s behavior is seen as part of growing up or as a symptom of a disorder?',
   },
 
@@ -89,16 +90,18 @@ export const story = {
     measured: 'These are teachers’ impressions, not diagnoses. A teacher suspecting ADHD is not a clinical diagnosis, and a teacher saying a child would benefit from medication is an opinion, not evidence of how well treatment works.',
     wonder: 'It made me wonder how much our expectations of children are shaped by the people we compare them with.',
     caveat: 'The study can’t say whether any child was correctly or incorrectly diagnosed.',
+    reflection: 'I found myself thinking about what it would mean to be one of those children. How might being told there was something wrong with the way I behaved have changed the way I understood myself?',
   },
 
   patterns: {
-    a: 'When I think back to those nights spent scrolling through my phone, I remember how much I wanted an explanation for what I was feeling.',
-    b: 'Having a name for something can bring enormous relief. It can help us understand ourselves and find the support we need.',
+    a: 'When I think back to those nights spent scrolling through my phone, I remember how much I wanted there to be an answer.',
+    b: 'Having a name for something can bring enormous relief. A diagnosis can help us understand ourselves and give us access to treatment and support that we might have needed for years.',
+    c: 'But an explanation can also change the way we interpret everything that comes after it. We may begin to see things in ourselves that we wouldn’t have noticed before, or overlook other explanations for what we’re experiencing.',
   },
 
   conclusion: {
-    a: 'What I hadn’t expected to find was how much interpretation depends on who is looking, and what they are comparing us with.',
-    q: 'A diagnosis can tell us something real about a child. It can also tell us something about the room that child is sitting in.',
+    wonder: 'I wonder what I would have noticed about myself during those months if I hadn’t been so preoccupied with finding out what was wrong with me.',
+    last: 'Perhaps in finding an answer, I had stopped looking for one.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },

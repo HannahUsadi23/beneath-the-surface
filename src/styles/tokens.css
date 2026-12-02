@@ -12,6 +12,7 @@
   --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
   --font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, sans-serif;
   --measure: 30rem;
+  --ill: 1.12; /* display scale of the watercolour illustrations (1 = original layout) */
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
   --halo: 0 0 14px var(--paper), 0 0 6px var(--paper), 0 0 2px var(--paper);
 }
