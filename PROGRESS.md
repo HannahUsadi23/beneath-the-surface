@@ -254,3 +254,6 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Type pairing and gentler night entry
 - Body serif is now Spectral, titles (h1/h2) Fraunces, the inner voice stays Caveat, labels stay Source Sans 3. Newsreader and the unused candidate fonts were removed. Layout checks (overflow, bubble fit, coda spacing) pass at 1440, 1280, 1100 and 390 wide.
 - The light-to-dark entry into the bedroom scene now starts earlier (35% through the intro) and completes 30% into the phone scene, so it is slower.
+
+## Chart title spacing
+- More room between the lead-in line and the chart title (2.6–4rem, was 1.4rem) and between the title and its subtitle (about 1rem + 0.9rem), for all three chart sections.
