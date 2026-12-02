@@ -8,7 +8,7 @@ from scipy import ndimage as ndi
 
 JOBS = {
     # name: (outline alpha threshold, closing passes, base colour, fill opacity, how much of the drawing's own colour to blend in)
-    'falling-phone': (60, 12, (64, 108, 134), 0.80, 0.25),
+    'falling-phone': (60, 12, (176, 134, 112), 0.78, 0.15),
     'light-figure': (120, 12, (40, 62, 92), 0.78, 0.40),
 }
 rng = np.random.default_rng(3)

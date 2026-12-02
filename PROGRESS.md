@@ -240,3 +240,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - Bedroom body fill: eroded and feathered more so it stays inside the outline with a soft edge (no hard line against the floor shadow).
 - Feed-card strip: glow no longer clipped to a hard line (taller box, soft top/bottom mask).
 - `scripts/body-fill.py` adds a soft body colour under the falling person and the person finding the shell, written as `falling-phone-filled.webp` and `light-figure-filled.webp` (originals untouched; `index.html` uses the filled versions).
+
+## Fill colour and classroom lead-in
+- The falling person's body fill is now a warm muted skin tone instead of water blue, so she separates from the water behind her.
+- The classroom lead-in ("But the context in which a child's behavior is interpreted...") was an italic serif; it now uses the Caveat handwriting font like the other reflective lines.
