@@ -52,9 +52,9 @@
 /* 2. Phone: sticky stage; scroll picks one of three beats */
 .phone { position: relative; height: 230vh; }
 .phone__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
-.phone__cards { position: absolute; inset: -1svh 0 auto; height: 36svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
+.phone__cards { position: absolute; inset: -5svh 0 auto; height: 44svh; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 78%, transparent 100%); opacity: 0.2; transition: opacity 0.9s ease; }
 .phone__cards.is-on { opacity: 1; }
-.phone__track { display: flex; gap: 2.4vw; height: 100%; box-sizing: border-box; padding: 3svh 0; width: max-content; animation: marquee 70s linear infinite; }
+.phone__track { display: flex; gap: 2.4vw; height: 100%; box-sizing: border-box; padding: 8svh 0; width: max-content; animation: marquee 70s linear infinite; }
 .phone__track img { height: 100%; width: auto; filter: sepia(0.4) saturate(1.25) brightness(1.04) drop-shadow(0 0 14px rgba(255, 205, 70, 0.55)) drop-shadow(0 0 36px rgba(255, 190, 60, 0.32)); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .phone__lines { flex: 0 0 min(27rem, 36vw); align-self: flex-start; margin-top: 3svh; margin-right: calc(min(60vw, 76svh) * var(--ill) * -0.5); position: relative; z-index: 4; display: grid; }
@@ -158,7 +158,7 @@
   .chart-scene__text { position: static; }
   .hero__text { top: 18%; max-width: 90vw; }
   .phone { height: 220vh; }
-  .phone__cards { height: 30svh; }
+  .phone__cards { height: 40svh; }
   .phone__lines { flex: 0 0 auto; margin: 0; }
   .phone__line { font-size: 1.3rem; }
   .fall { height: 300vh; }

@@ -18,7 +18,7 @@ sil = a > 110
 sil = ndi.binary_closing(sil, structure=np.ones((3, 3)), iterations=14)
 sil = ndi.binary_fill_holes(sil)
 sil = ndi.binary_opening(sil, structure=np.ones((3, 3)), iterations=8)
-sil = ndi.binary_erosion(sil, structure=np.ones((3, 3)), iterations=5)
+sil = ndi.binary_erosion(sil, structure=np.ones((3, 3)), iterations=16)
 lab, n = ndi.label(sil)
 if n:
     sizes = ndi.sum(sil, lab, range(1, n + 1))
@@ -32,8 +32,8 @@ def noise(scale, amp):
     return n * amp
 
 # irregular, slightly bleeding watercolour edge
-edge = ndi.gaussian_filter(sil.astype(float), 7) + noise(60, 0.05)
-alpha = np.clip((edge - 0.4) * 3.0, 0, 1)
+edge = ndi.gaussian_filter(sil.astype(float), 16) + noise(60, 0.05)
+alpha = np.clip((edge - 0.3) * 1.8, 0, 1)
 alpha *= 0.94 + noise(60, 0.04)
 
 # colour: cool slate body, warmed by the phone light near the face and hand

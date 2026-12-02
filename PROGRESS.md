@@ -235,3 +235,8 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Opaque falling cards
 - The falling feed cards (`fall-*.webp`) were pencil on transparency, so the dark water showed through. `scripts/card-paper.py` lays cream paper under each drawing and writes `fall-*-solid.webp` (originals untouched; run after `optimize-images.mjs`); `index.html` now uses the solid versions.
 - Marquee cards in the bedroom scene get a yellow tint on the card itself in addition to the glow behind it.
+
+## Night pass 3
+- Bedroom body fill: eroded and feathered more so it stays inside the outline with a soft edge (no hard line against the floor shadow).
+- Feed-card strip: glow no longer clipped to a hard line (taller box, soft top/bottom mask).
+- `scripts/body-fill.py` adds a soft body colour under the falling person and the person finding the shell, written as `falling-phone-filled.webp` and `light-figure-filled.webp` (originals untouched; `index.html` uses the filled versions).
