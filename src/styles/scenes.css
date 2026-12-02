@@ -55,7 +55,7 @@
 .phone__cards { position: absolute; inset: -1svh 0 auto; height: 36svh; overflow: hidden; opacity: 0.2; transition: opacity 0.9s ease; }
 .phone__cards.is-on { opacity: 1; }
 .phone__track { display: flex; gap: 2.4vw; height: 100%; box-sizing: border-box; padding: 3svh 0; width: max-content; animation: marquee 70s linear infinite; }
-.phone__track img { height: 100%; width: auto; filter: drop-shadow(0 0 14px rgba(255, 205, 70, 0.55)) drop-shadow(0 0 36px rgba(255, 190, 60, 0.32)); }
+.phone__track img { height: 100%; width: auto; filter: sepia(0.4) saturate(1.25) brightness(1.04) drop-shadow(0 0 14px rgba(255, 205, 70, 0.55)) drop-shadow(0 0 36px rgba(255, 190, 60, 0.32)); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .phone__lines { flex: 0 0 min(27rem, 36vw); align-self: flex-start; margin-top: 3svh; margin-right: calc(min(60vw, 76svh) * var(--ill) * -0.5); position: relative; z-index: 4; display: grid; }
 .phone__line { color: var(--night-text); grid-area: 1 / 1; align-self: start; opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.9rem); line-height: 1.32; }

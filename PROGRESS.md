@@ -231,3 +231,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - Background goes ink-navy -> deep water blue (`--night-deep`, `DUSK` stops) through the fall instead of lightening first; fall text stays cream until the water lightens around the lily-pad scene.
 - Feed cards each glow yellow individually (drop-shadow) instead of sitting on a yellow strip.
 - Ripple amplitude raised: 8 px while scrolling, 40 px when paused.
+
+## Opaque falling cards
+- The falling feed cards (`fall-*.webp`) were pencil on transparency, so the dark water showed through. `scripts/card-paper.py` lays cream paper under each drawing and writes `fall-*-solid.webp` (originals untouched; run after `optimize-images.mjs`); `index.html` now uses the solid versions.
+- Marquee cards in the bedroom scene get a yellow tint on the card itself in addition to the glow behind it.
