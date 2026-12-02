@@ -18,7 +18,7 @@
 .bubble.is-on { opacity: 1; }
 .bubble > img { width: 100%; height: auto; }
 .bubble--flip > img { transform: scaleX(-1); }
-.bubble p { position: absolute; inset: 17% 24.5% 47% 17.5%; display: grid; place-items: center; text-align: center; font-style: italic; font-size: 5.8cqw; line-height: 1.2; text-wrap: balance; }
+.bubble p { position: absolute; inset: 17% 24.5% 47% 17.5%; display: grid; place-items: center; text-align: center; font-family: var(--font-hand); font-weight: 500; font-size: 7.4cqw; line-height: 1.05; text-wrap: balance; }
 .bubble--flip p { inset: 17% 17.5% 47% 24.5%; }
 
 /* Phone scene: girl and her bubble share one box, so the bubble stays attached to her */
@@ -27,7 +27,7 @@
 .phone { --ill: 1.2; }
 .phone__scene { position: relative; flex: 0 0 auto; align-self: flex-end; width: calc(min(60vw, 76svh) * var(--ill)); aspect-ratio: 1700 / 1286; }
 .phone__girl { width: 100%; height: 100%; }
-.phone__bubble p { font-size: 7.8cqw; }
+.phone__bubble p { font-size: 10cqw; }
 .phone__bubble { width: 40%; left: 61.6%; top: -1.5%; }
 
 /* Fall scene: figure and bubble share one box that moves/rotates together */
@@ -74,7 +74,7 @@
 .meaning { position: relative; padding: 6vh var(--gutter) 12vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 32rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; max-width: 1200px; margin: 0 auto; }
 .meaning__text { display: grid; gap: 2.4rem; }
 .meaning__text .prose { max-width: none; }
-.meaning__text .prose:last-child { font-style: italic; font-size: clamp(1.4rem, 1.1rem + 0.9vw, 2rem); line-height: 1.3; }
+.meaning__text .prose:last-child { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.6rem); line-height: 1.15; }
 
 .meaning__figure { width: 100%; max-width: calc(380px * var(--ill)); justify-self: center; padding-bottom: 9%; }
 .meaning__art { position: relative; }
@@ -83,9 +83,11 @@
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 93%, transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 93%, transparent 100%); }
 /* the small shell beneath the lower figure, reusing the glowing shell from the opening and ending */
-.meaning__shell { position: absolute; left: 24.8%; top: 91.4%; width: 21%; height: auto; max-width: none; z-index: 2; }
+.meaning__shell { position: absolute; left: 27.8%; top: 92.6%; width: 15%; height: auto; max-width: none; z-index: 2; filter: drop-shadow(0 0 10px rgba(255, 214, 90, 0.75)); }
+/* a soft pool of golden light the shell sits in, so the light visibly lands on it */
+.meaning__art::after { content: ''; position: absolute; left: 21%; top: 87.5%; width: 28%; height: 14%; z-index: 1; pointer-events: none; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 221, 120, 0.55), rgba(255, 221, 120, 0.22) 55%, transparent); filter: blur(5px); }
 /* a faint extension of the surface light, running down past the figures to the shell */
-.meaning__light { position: absolute; left: 24.8%; top: 36%; width: 20%; height: 62%; opacity: 0.5; z-index: 0; }
+.meaning__light { position: absolute; left: 24.8%; top: 40%; width: 20%; height: 58%; opacity: 0.85; z-index: 0; }
 
 /* One painted ray from the original light layer (light-beam.webp), cropped by CSS only; the file is untouched */
 .ray { background-image: url('/illustrations/light-beam.webp'); background-repeat: no-repeat; background-size: 263.2% 294.1%; background-position: 22.6% 51.5%; }
@@ -119,7 +121,7 @@
 /* Conclusion: text left, whole queue illustration right (stacked on small screens) */
 .conclusion { position: relative; padding: 12vh 4vw 8vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); gap: 2rem; align-items: center; }
 .conclusion__text { position: relative; z-index: 2; display: grid; gap: 2rem; justify-items: start; max-width: 34rem; }
-.conclusion__text .prose:last-child { font-style: italic; }
+.conclusion__text .prose:last-child { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.45rem, 1.2rem + 0.9vw, 2rem); line-height: 1.2; }
 .conclusion__queue { width: 100%; margin: 0; }
 
 .sources { max-width: 46rem; margin: 0 auto; padding: 4vh var(--gutter) 10vh; font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-soft); line-height: 1.5; }
@@ -173,11 +175,11 @@
 /* Coda: your hand-and-shell animation, scrubbed by scroll; the crab appears, then the closing line */
 .coda { position: relative; height: 520vh; }
 .coda__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
-.coda__frames { position: absolute; left: 50%; top: 44%; width: min(92vw, 1080px); aspect-ratio: 1100 / 471; translate: -50% -50%; }
+.coda__frames { position: absolute; left: 50%; top: 38%; width: min(92vw, 1080px, 112svh); aspect-ratio: 1100 / 471; translate: -50% -50%; }
 .coda__frames img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; mix-blend-mode: multiply; }
 .coda__frames img.is-on { opacity: 1; }
-.coda__text { position: absolute; left: 50%; bottom: 9svh; translate: -50% 0; width: min(34rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; }
-.coda__line { max-width: none; font-style: italic; font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); line-height: 1.3; }
+.coda__text { position: absolute; left: 50%; bottom: 5svh; translate: -50% 0; width: min(46rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; text-wrap: balance; }
+.coda__line { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.7rem); line-height: 1.15; }
 .coda__line { grid-area: 1 / 1; }
 .coda__line, .coda__link { opacity: 0; transform: translateY(12px); transition: opacity 0.8s ease, transform 0.8s ease; margin-top: 0; }
 .coda__line.is-on, .coda__link.is-on { opacity: 1; transform: none; }
@@ -236,7 +238,7 @@
 
 /* Classroom reflection: the personal turn after the findings and caveats */
 .chart-scene__reflection { max-width: 34rem; margin: 5rem auto 0; text-align: center; }
-.chart-scene__reflection .prose { max-width: none; font-style: italic; font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.7rem); line-height: 1.35; }
+.chart-scene__reflection .prose { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.7rem, 1.35rem + 1vw, 2.25rem); line-height: 1.2; }
 
 /* After the ending animation: quiet paper before the portfolio link */
 .outro { min-height: 70svh; display: grid; place-items: center; padding: 22vh var(--gutter) 12vh; }

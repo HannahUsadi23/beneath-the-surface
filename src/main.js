@@ -1,6 +1,7 @@
 import '@fontsource-variable/newsreader/opsz.css';
 import '@fontsource-variable/newsreader/opsz-italic.css';
 import '@fontsource-variable/source-sans-3/index.css';
+import '@fontsource-variable/caveat/index.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/scenes.css';
