@@ -68,7 +68,9 @@
       <section class="fall" id="fall" data-beats="2" aria-label="Falling through the posts">
         <div class="fall__stage">
           <div class="fall__art">
-            <img class="fall__water" src="/illustrations/water-column.webp" alt="" />
+            <div class="fall__water">
+              <img class="fall__water-base" src="/illustrations/water-column.webp" alt="" />
+            </div>
           <img class="fall__card" style="--x: 74%; --start: 105.4svh; --s: 0.521; --r: -9deg; --h: 18" src="/illustrations/fall-find-out.webp" alt="" />
           <img class="fall__card" style="--x: 36%; --start: 113.3svh; --s: 0.513; --r: 7deg; --h: 20" src="/illustrations/fall-autism.webp" alt="" />
           <img class="fall__card" style="--x: 82%; --start: 125.6svh; --s: 0.579; --r: 6deg; --h: 24" src="/illustrations/fall-ptsd.webp" alt="" />
@@ -88,6 +90,11 @@
             <p class="prose fall__line" data-step="1" data-t="meaning.comfort"></p>
             <p class="prose fall__line" data-step="2" data-t="meaning.internet"></p>
           </div>
+        </div>
+        <!-- Narrow screens: the same paragraph, stuck to the whole scene instead of the pinned stage, so it stays on screen while the artwork scrolls away -->
+        <div class="fall__pin">
+          <p class="prose fall__line" data-step="1" data-t="meaning.comfort"></p>
+          <p class="prose fall__line" data-step="2" data-t="meaning.internet"></p>
         </div>
       </section>
 
