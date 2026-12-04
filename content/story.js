@@ -51,8 +51,8 @@ export const story = {
   },
 
   map: {
-    lead: 'Diagnostic criteria are shared across the United States, yet the proportion of children receiving an ADHD diagnosis varies considerably from state to state.',
-    title: 'ADHD diagnosis rates vary widely across the United States',
+    lead: 'The criteria for diagnosing ADHD are the same across the United States. If they were applied the same way everywhere, we might expect similar rates from state to state. They aren’t.',
+    title: 'The same criteria, very different diagnosis rates',
     subtitle: 'Percent of children ages 3–17 whose parents report an ADHD diagnosis, by state',
     play: 'Play',
     pause: 'Pause',
@@ -60,8 +60,8 @@ export const story = {
     p1: '2016–2019',
     p2: '2020–2023',
     source: 'Source: CDC / HRSA National Survey of Children’s Health, parent report. Boundaries: U.S. Census Bureau (2021).',
-    a: 'Written criteria are only one part of the diagnostic process. Who notices a child’s behavior, whether a family can get an evaluation, and how clinicians apply the criteria can all differ from place to place.',
-    b: 'In 2020–2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California. Healthcare access and demographics may play a role, and the CDC notes that not every difference between states is statistically significant.', // VERIFY against CDC tables
+    a: 'In 2020–2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California.', // VERIFY against CDC tables
+    b: 'Access to care and demographics may explain part of that gap, and the CDC notes that not every difference between states is statistically significant. But a gap this wide is also what we would expect if the same written criteria are being interpreted differently from place to place: who notices a child’s behavior, whether a family can get an evaluation, and how a clinician weighs what they see. If so, the diagnosis may depend partly on where a child happens to live, and may not be as consistent or as accurate as the label makes it sound.', // VERIFY: author's inference, not a CDC finding
   },
 
   age: {

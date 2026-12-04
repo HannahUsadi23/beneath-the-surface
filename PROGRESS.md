@@ -261,3 +261,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Stray light and coda spacing
 - Removed the faint light layer that ran down across the lily pads; the shaft and the golden pool on the shell stay.
 - Closing scene: hand sits slightly lower and the text higher, so the gap between them is smaller.
+
+## Consultation drawing and state-variation text
+- Added the new drawing (source copied to `assets-source/consultation.png`, unmodified; cropped to `public/illustrations/consultation.webp` by `scripts/consultation.py`). Placed after the age-section reflection ("being told there was something wrong…"), before the conclusion.
+- Rewrote the map section (`map.lead`, `map.title`, `map.a`, `map.b`): same criteria nationwide, very different rates, which suggests interpretation differs by place and the diagnosis may be less consistent. Framed as the author's inference (VERIFY flag), with the CDC significance caveat kept.

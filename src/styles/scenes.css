@@ -254,6 +254,8 @@
 /* Classroom reflection: the personal turn after the findings and caveats */
 .chart-scene__reflection { max-width: 34rem; margin: 5rem auto 0; text-align: center; }
 .chart-scene__reflection .prose { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.7rem, 1.35rem + 1vw, 2.25rem); line-height: 1.2; }
+.chart-scene__consult { width: min(620px, 86%); margin: 3.5rem auto 0; }
+.chart-scene__consult img { display: block; width: 100%; height: auto; }
 
 /* After the ending animation: quiet paper before the portfolio link */
 .outro { min-height: 70svh; display: grid; place-items: center; padding: 22vh var(--gutter) 12vh; }
