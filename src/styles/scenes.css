@@ -124,7 +124,7 @@
 
 /* 9. Conclusion */
 /* Conclusion: text left, whole queue illustration right (stacked on small screens) */
-.conclusion { position: relative; padding: 12vh 4vw 8vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); gap: 2rem; align-items: center; }
+.conclusion { position: relative; padding: 8vh 4vw 2vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); gap: 2rem; align-items: center; }
 .conclusion__text { position: relative; z-index: 2; display: grid; gap: 2rem; justify-items: start; max-width: 34rem; }
 .conclusion__text .prose:last-child { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.45rem, 1.2rem + 0.9vw, 2rem); line-height: 1.2; }
 .conclusion__queue { width: 100%; margin: 0; }
@@ -187,7 +187,7 @@
 
 
 /* Coda: your hand-and-shell animation, scrubbed by scroll; the crab appears, then the closing line */
-.coda { position: relative; height: 520vh; }
+.coda { position: relative; height: 520vh; margin-top: -14vh; }
 .coda__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
 .coda__frames { position: absolute; left: 50%; top: 42%; width: min(92vw, 1080px, 112svh); aspect-ratio: 1100 / 471; translate: -50% -50%; }
 .coda__frames img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; mix-blend-mode: multiply; }
@@ -202,7 +202,7 @@
   .coda__frames { width: 96vw; top: 42%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .coda { height: auto; }
+  .coda { height: auto; margin-top: 0; }
   .coda__stage { position: relative; height: auto; padding: 4rem var(--gutter); gap: 2rem; }
   .coda__frames, .coda__text { position: static; translate: none; }
   .coda__line, .coda__link { opacity: 1; transform: none; }
@@ -258,4 +258,4 @@
 .chart-scene__consult img { display: block; width: 100%; height: auto; }
 
 /* After the ending animation: quiet paper before the portfolio link */
-.outro { min-height: 70svh; display: grid; place-items: center; padding: 22vh var(--gutter) 12vh; }
+.outro { display: grid; place-items: center; padding: 8vh var(--gutter) 4vh; margin-top: -16vh; }

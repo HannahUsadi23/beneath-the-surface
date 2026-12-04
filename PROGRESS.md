@@ -265,3 +265,6 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Consultation drawing and state-variation text
 - Added the new drawing (source copied to `assets-source/consultation.png`, unmodified; cropped to `public/illustrations/consultation.webp` by `scripts/consultation.py`). Placed after the age-section reflection ("being told there was something wrong…"), before the conclusion.
 - Rewrote the map section (`map.lead`, `map.title`, `map.a`, `map.b`): same criteria nationwide, very different rates, which suggests interpretation differs by place and the diagnosis may be less consistent. Framed as the author's inference (VERIFY flag), with the CDC significance caveat kept.
+
+## Ending spacing pass
+- Measured gaps from the age section to the sources. Tightened `.conclusion` padding (12vh/8vh → 8vh/2vh), pulled `.coda` up 14vh (the blank gap before the hand was ~350px, now ~110px), and reduced `.outro` (no min-height; −16vh pull-up) so the closing line, link and sources sit closer. Reduced-motion layout resets the coda offset.
