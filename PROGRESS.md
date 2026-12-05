@@ -291,3 +291,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Fall timing revision
 - First pose replaced with `Untitled_Artwork 159` (`assets-source/transition-to-falling-2.png`), body-filled the same way.
 - The water column/ripple now rises into view late (hidden until p≈0.27; `.fall__water` transform adds a 130svh offset that eases to 0 by p=0.5, so its end position and the light-shaft layout are unchanged). The phone pose has the dark water to itself first; it crossfades to the tumbling pose over p≈0.14–0.26, so only the tumbling pose is on screen once the ripple appears.
+
+## Fall refinements
+- `scripts/transition-clean.py` fades the pale-blue wash out of the phone pose (alpha by blueness, source untouched); `body-fill.py` now keeps that pose's fill within reach of drawn pixels, which removed boxy halo patches between the limbs. Run order: transition-clean.py, then body-fill.py.
+- Phone pose is larger (135% of the figure box). The crossfade to the tumbling pose now runs after the ripple has arrived (p≈0.32–0.44). Widths previously never applied because `.fall__figure > img` out-specified them; fixed.

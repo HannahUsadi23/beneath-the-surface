@@ -30,6 +30,9 @@ for name, (th, it, base, op, own) in JOBS.items():
         sizes = ndi.sum(sil, lab, range(1, n + 1))
         sil = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s > 0.15 * sizes.max()])
     sil = ndi.binary_erosion(sil, np.ones((3, 3)), iterations=3)
+    if name == 'falling-transition':
+        # heavy closing bridges gaps between limbs into boxy patches; keep the fill within reach of drawn pixels only
+        sil &= ndi.binary_dilation(arr[..., 3] > 60, np.ones((3, 3)), iterations=4)
     edge = ndi.gaussian_filter(sil.astype(float), 6)
     alpha = np.clip((edge - 0.35) * 2.2, 0, 1) * op
     # the drawing's own colours (face light, skin) blurred wide, so the fill agrees with what is painted nearby
