@@ -261,7 +261,7 @@
 .outro { display: grid; place-items: center; padding: 8vh var(--gutter) 4vh; margin-top: -16vh; }
 
 .chart-scene__ask { position: relative; max-width: 34rem; margin: 0 auto; }
-.chart-scene__scope { position: absolute; left: calc(100% + 2.5rem); top: -1.2rem; width: clamp(130px, 13vw, 180px); height: auto; }
+.chart-scene__scope { position: absolute; left: calc(100% + 2.5rem); top: 50%; translate: 0 -50%; width: clamp(130px, 12vw, 165px); height: auto; }
 @media (max-width: 1100px) {
-  .chart-scene__scope { position: static; display: block; width: 130px; margin: -1.5rem auto 2rem; }
+  .chart-scene__scope { position: static; translate: none; display: block; width: 130px; margin: -1.5rem auto 2rem; }
 }
