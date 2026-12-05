@@ -268,3 +268,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## Ending spacing pass
 - Measured gaps from the age section to the sources. Tightened `.conclusion` padding (12vh/8vh → 8vh/2vh), pulled `.coda` up 14vh (the blank gap before the hand was ~350px, now ~110px), and reduced `.outro` (no min-height; −16vh pull-up) so the closing line, link and sources sit closer. Reduced-motion layout resets the coda offset.
+
+## Microscope and magnifier drawings
+- Sources copied unmodified to `assets-source/`; `scripts/research-art.py` removes the tick and its dashed trail, turns the magnifier's white paper transparent, crops, and writes `public/illustrations/microscope.webp` and `magnifier.webp`.
+- Microscope sits small to the right of the rates text (`.chart-scene__aside`); magnifier sits under the map text (`.chart-scene__magnifier`). Both stack below the text on mobile.

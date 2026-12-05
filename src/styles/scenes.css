@@ -259,3 +259,12 @@
 
 /* After the ending animation: quiet paper before the portfolio link */
 .outro { display: grid; place-items: center; padding: 8vh var(--gutter) 4vh; margin-top: -16vh; }
+
+.chart-scene--rel { position: relative; }
+.chart-scene--rel .chart-scene__after--left { max-width: 28rem; margin-left: 4rem; }
+.chart-scene__aside { position: absolute; right: var(--gutter); bottom: 2rem; width: clamp(140px, 14vw, 200px); height: auto; }
+.chart-scene__magnifier { width: clamp(110px, 11vw, 150px); height: auto; justify-self: end; margin-top: 0.5rem; }
+@media (max-width: 820px) {
+  .chart-scene--rel .chart-scene__after--left { margin-left: 0; max-width: 40rem; }
+  .chart-scene__aside { position: static; display: block; width: 150px; margin: 2rem 0 0 auto; }
+}
