@@ -283,3 +283,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - New art: `assets-source/bubbles-a.png`, `bubbles-b.png` (unmodified). `scripts/bubbles.py` crops them to `public/illustrations/bubble-{a,b}.webp` (white, for the water) and `bubble-{a,b}-ink.webp` (slate-tinted, same alpha, because white vanishes on the cream coda).
 - `#fall` bubbles were removed as distracting. Instead, five bubbles rise slowly from the shell in the `.recognition` scene (`.recognition__bubble-rise`, looping CSS, hidden under reduced motion).
 - `#coda`: six tinted bubbles drift up out of the crab/shell opening once the shell has opened, fading in then out (`.coda__bubble`). `scroll.js` excludes them from the frame sequence. Hidden under reduced motion.
+
+## Two-pose fall
+- New art `assets-source/transition-to-falling.png` and `falling-into-shell.png` (unmodified), converted to `falling-transition.webp` / `falling-down.webp`, then body-filled with `scripts/body-fill.py` (same recipe as the old falling figure) to `*-filled.webp`.
+- `#fall` figure now starts on the phone-in-hand pose and crossfades to the tumbling pose between p≈0.30–0.42 (`.fall__pose--start` / `--down`). The old `falling-phone-filled.webp` is no longer used.
