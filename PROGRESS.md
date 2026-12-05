@@ -278,3 +278,8 @@ Divvy project: separate repo/folder; this project shares no files with it.
 - The magnifier is now a small floated inset at the start of the state-map inference paragraph (`.chart-scene__flow`), so the text wraps around it instead of it hanging below the column.
 
 - Moved the magnifier from the map paragraph to the right of the "How has the way medicine recognizes ADHD changed over time?" line (same `.chart-scene__ask` pattern as the microscope).
+
+## Bubbles in the fall and the coda
+- New art: `assets-source/bubbles-a.png`, `bubbles-b.png` (unmodified). `scripts/bubbles.py` crops them to `public/illustrations/bubble-{a,b}.webp` (white, for the water) and `bubble-{a,b}-ink.webp` (slate-tinted, same alpha, because white vanishes on the cream coda).
+- `#fall`: seven bubbles rise past the girl at different speeds, sizes, rotations and mirroring (`.fall__bubble`, driven by `--p`).
+- `#coda`: six tinted bubbles drift up out of the crab/shell opening once the shell has opened, fading in then out (`.coda__bubble`). `scroll.js` excludes them from the frame sequence. Hidden under reduced motion.

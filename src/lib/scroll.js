@@ -25,7 +25,7 @@ export function initScroll() {
     section: el.closest('[data-beats]'),
     start: parseFloat(el.dataset.sequence.split(' ')[0]),
     end: parseFloat(el.dataset.sequence.split(' ')[1] ?? el.dataset.sequence),
-    frames: [...el.children],
+    frames: [...el.children].filter((c) => !c.classList.contains('coda__bubble')),
   }));
   let ticking = false;
 
