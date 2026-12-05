@@ -266,6 +266,8 @@
   .chart-scene__scope { position: static; translate: none; display: block; width: 130px; margin: -1.5rem auto 2rem; }
 }
 
-.fall__bubble { position: absolute; left: var(--x); top: 0; width: auto; height: var(--w); max-width: none; translate: -50% 0; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)) scaleX(var(--f)); opacity: 0.75; z-index: 1; pointer-events: none; will-change: transform; }
 .coda__frames img.coda__bubble { inset: auto; left: calc(52% + var(--dx)); top: 46%; width: var(--w); height: auto; mix-blend-mode: normal; pointer-events: none; --t: clamp(0, calc((var(--p, 0) - 0.6 - var(--d) * 0.1) / 0.3), 1); opacity: calc(sin(var(--t) * 3.14159) * 0.9); transform: translate(-50%, calc(var(--t) * var(--rise) * 4.6)) rotate(calc(var(--r) + var(--t) * 25deg)) scaleX(var(--f)); }
 @media (prefers-reduced-motion: reduce) { .coda__frames img.coda__bubble { opacity: 0; } }
+.recognition__bubble-rise { position: absolute; left: calc(39% + var(--dx)); top: 62%; width: calc(var(--w) * 1.5); height: auto; translate: -50% -50%; rotate: var(--r); opacity: 0; pointer-events: none; z-index: 2; animation: shell-bubble 7s ease-out var(--delay) infinite; }
+@keyframes shell-bubble { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 15% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-32vh) scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .recognition__bubble-rise { display: none; } }
