@@ -276,3 +276,5 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Re-placed the research drawings (per Hannah)
 - Removed the microscope from the rates section. It now sits to the right of the Québec study intro ("Researchers in Québec asked teachers…"), stacking above the heading below 1100px.
 - The magnifier is now a small floated inset at the start of the state-map inference paragraph (`.chart-scene__flow`), so the text wraps around it instead of it hanging below the column.
+
+- Moved the magnifier from the map paragraph to the right of the "How has the way medicine recognizes ADHD changed over time?" line (same `.chart-scene__ask` pattern as the microscope).
