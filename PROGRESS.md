@@ -286,4 +286,4 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## Two-pose fall
 - New art `assets-source/transition-to-falling.png` and `falling-into-shell.png` (unmodified), converted to `falling-transition.webp` / `falling-down.webp`, then body-filled with `scripts/body-fill.py` (same recipe as the old falling figure) to `*-filled.webp`.
-- `#fall` figure now starts on the phone-in-hand pose and crossfades to the tumbling pose between p≈0.30–0.42 (`.fall__pose--start` / `--down`). The old `falling-phone-filled.webp` is no longer used.
+- `#fall` figure now starts on the phone-in-hand pose and crossfades to the tumbling pose between p≈0.28–0.40 (`.fall__pose--start` / `--down`). The old `falling-phone-filled.webp` is no longer used.
