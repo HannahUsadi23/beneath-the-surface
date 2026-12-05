@@ -272,3 +272,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Microscope and magnifier drawings
 - Sources copied unmodified to `assets-source/`; `scripts/research-art.py` removes the tick and its dashed trail, turns the magnifier's white paper transparent, crops, and writes `public/illustrations/microscope.webp` and `magnifier.webp`.
 - Microscope sits small to the right of the rates text (`.chart-scene__aside`); magnifier sits under the map text (`.chart-scene__magnifier`). Both stack below the text on mobile.
+
+## Re-placed the research drawings (per Hannah)
+- Removed the microscope from the rates section. It now sits to the right of the Québec study intro ("Researchers in Québec asked teachers…"), stacking above the heading below 1100px.
+- The magnifier is now a small floated inset at the start of the state-map inference paragraph (`.chart-scene__flow`), so the text wraps around it instead of it hanging below the column.
