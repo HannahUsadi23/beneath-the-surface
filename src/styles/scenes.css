@@ -65,7 +65,7 @@
 .fall { position: relative; height: 340vh; }
 .fall__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .fall__art { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); }
-.fall__water { position: absolute; left: 50%; top: 0; height: 210svh; aspect-ratio: 600 / 1815; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh)); opacity: 0.9; }
+.fall__water { position: absolute; left: 50%; top: 0; height: 210svh; aspect-ratio: 600 / 1815; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh + 130svh * clamp(0, 1 - (var(--p, 0) - 0.2) / 0.3, 1))); opacity: 0.9; }
 .fall__water-base { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 .fall__water-live { position: absolute; left: 0; top: 0; width: 100%; height: 30%; max-width: none; pointer-events: none; opacity: 0; transition: opacity 0.6s ease;
   /* only the surface (top ~26% of the painting) ripples; it fades out smoothly below so there is no visible band edge */
@@ -272,5 +272,5 @@
 @keyframes shell-bubble { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 15% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-32vh) scale(1.1); } }
 @media (prefers-reduced-motion: reduce) { .recognition__bubble-rise { display: none; } }
 .fall__figure > img.fall__pose { position: absolute; left: 50%; top: 50%; height: auto; translate: -50% -50%; max-width: none; }
-.fall__pose--start { width: 100%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.28) / 0.12), 1); }
-.fall__pose--down { width: 140%; opacity: clamp(0, calc((var(--p, 0) - 0.28) / 0.12), 1); }
+.fall__pose--start { width: 100%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.14) / 0.12), 1); }
+.fall__pose--down { width: 140%; opacity: clamp(0, calc((var(--p, 0) - 0.14) / 0.12), 1); }

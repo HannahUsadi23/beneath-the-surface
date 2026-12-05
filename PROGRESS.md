@@ -287,3 +287,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Two-pose fall
 - New art `assets-source/transition-to-falling.png` and `falling-into-shell.png` (unmodified), converted to `falling-transition.webp` / `falling-down.webp`, then body-filled with `scripts/body-fill.py` (same recipe as the old falling figure) to `*-filled.webp`.
 - `#fall` figure now starts on the phone-in-hand pose and crossfades to the tumbling pose between p≈0.28–0.40 (`.fall__pose--start` / `--down`). The old `falling-phone-filled.webp` is no longer used.
+
+## Fall timing revision
+- First pose replaced with `Untitled_Artwork 159` (`assets-source/transition-to-falling-2.png`), body-filled the same way.
+- The water column/ripple now rises into view late (hidden until p≈0.27; `.fall__water` transform adds a 130svh offset that eases to 0 by p=0.5, so its end position and the light-shaft layout are unchanged). The phone pose has the dark water to itself first; it crossfades to the tumbling pose over p≈0.14–0.26, so only the tumbling pose is on screen once the ripple appears.
