@@ -298,3 +298,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## First falling pose swapped again
 - `Untitled_Artwork 160` (`assets-source/transition-to-falling-3.png`) replaces the phone pose. It has no blue wash, so `scripts/transition-clean.py` is now just a WebP conversion; `body-fill.py` fills it as before. Size and timing unchanged.
+
+## Cards clear of text; tumbling pose without blue wash
+- Five falling cards that sat at x 58–82% moved left (52–64%) so they no longer run into the right-hand text.
+- `scripts/transition-clean.py` now also fades the blue watercolour wash out of the tumbling pose (source untouched) before `body-fill.py`.
