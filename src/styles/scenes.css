@@ -192,7 +192,7 @@
 .coda__frames { position: absolute; left: 50%; top: 42%; width: min(92vw, 1080px, 112svh); aspect-ratio: 1100 / 471; translate: -50% -50%; }
 .coda__frames img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; mix-blend-mode: multiply; }
 .coda__frames img.is-on { opacity: 1; }
-.coda__text { position: absolute; left: 50%; bottom: 15svh; translate: -50% 0; width: min(46rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; text-wrap: balance; }
+.coda__text { position: absolute; left: 50%; top: calc(42% + min(92vw, 1080px, 112svh) * 0.2141 + 2.75rem); translate: -50% 0; width: min(46rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; text-wrap: balance; }
 .coda__line { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.7rem); line-height: 1.15; }
 .coda__line { grid-area: 1 / 1; }
 .coda__line, .coda__link { opacity: 0; transform: translateY(12px); transition: opacity 0.8s ease, transform 0.8s ease; margin-top: 0; }

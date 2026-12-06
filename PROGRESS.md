@@ -305,3 +305,7 @@ Divvy project: separate repo/folder; this project shares no files with it.
 
 ## First pose matched to the second
 - `transition-clean.py` now pulls the first pose's warm browns toward the dark maroon of the tumbling pose (pencil, hair, phone); source untouched. Pose width 135% → 105%.
+
+## Phone keeps its glow; coda text spacing
+- `transition-clean.py` leaves the phone area at its original gold (screen light); everything else stays maroon-matched.
+- `.coda__text` is now positioned from the bottom of the hand drawing (frame centre + half its height + 2.75rem) instead of a fixed distance from the viewport bottom, so the gap holds at any window size.
