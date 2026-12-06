@@ -23,7 +23,7 @@ import { drawCutoff } from './charts/cutoff.js';
 const get = (path) => path.split('.').reduce((o, k) => o?.[k], story);
 
 document.querySelectorAll('[data-t]').forEach((el) => {
-  el.textContent = get(el.dataset.t) ?? '';
+  el.innerHTML = get(el.dataset.t) ?? '';
 });
 document.querySelectorAll('[data-href]').forEach((el) => {
   el.setAttribute('href', get(el.dataset.href));
@@ -32,7 +32,7 @@ document.querySelectorAll('[data-href]').forEach((el) => {
 const sources = document.getElementById('source-list');
 story.sources.items.forEach((text) => {
   const li = document.createElement('li');
-  li.textContent = text;
+  li.innerHTML = text;
   sources.append(li);
 });
 

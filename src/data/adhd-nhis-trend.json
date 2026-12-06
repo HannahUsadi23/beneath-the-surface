@@ -1,0 +1,43 @@
+{
+  "_readme": "Single source of truth for the national ADHD trend chart. Read by the website (src/charts/rates.js, content/story.js) and by the WSJ portfolio PDF (internships/WSJ/wsj-portfolio/src/charts/make_rates.py). Edit values and wording here only. In text fields, {v:YEAR} is replaced with that year's value, e.g. 5.5%.",
+  "source": {
+    "name": "CDC, “Trends in ADHD Among U.S. Children”",
+    "url": "cdc.gov/adhd/data/trends-in-adhd-US-children.html",
+    "survey": "National Health Interview Survey (NHIS)",
+    "measure": "Percent of children ages 3–17 with a parent-reported “ever” ADHD diagnosis",
+    "retrieved": "2026-12-06",
+    "latestYear": 2024
+  },
+  "redesignYear": 2019,
+  "series": [
+    {
+      "id": "pre",
+      "label": "NHIS 1997–2018",
+      "data": [[1997, 5.5], [1998, 5.9], [1999, 5.6], [2000, 6.6], [2001, 6.3], [2002, 7.2], [2003, 6.3], [2004, 7.4], [2005, 6.6], [2006, 7.4], [2007, 7.2], [2008, 8.0], [2009, 8.6], [2010, 8.4], [2011, 8.4], [2012, 9.5], [2013, 8.8], [2014, 8.9], [2015, 9.8], [2016, 9.4], [2017, 9.4], [2018, 9.8]]
+    },
+    {
+      "id": "post",
+      "label": "NHIS 2019–2024",
+      "data": [[2019, 8.8], [2020, 10.3], [2021, 9.6], [2022, 10.2], [2023, 12.0], [2024, 12.0]]
+    }
+  ],
+  "text": {
+    "subtitle": "Percent of children ages 3–17 with a parent-reported “ever” ADHD diagnosis, National Health Interview Survey, 1997–2024",
+    "axis": "Share of children ever diagnosed (%)",
+    "annotation": ["2019: NHIS survey redesign", "Series break"],
+    "about": "Source: CDC, “Trends in ADHD Among U.S. Children,” which reports annual National Health Interview Survey (NHIS) estimates for 1997–2024: the percent of children ages 3–17 whose parents report that a health professional ever diagnosed them with ADHD. The CDC advises that data from different versions of a survey should not be directly compared, so 1997–2018 and 2019–2024 are plotted as separate series with a break between them. The CDC trends page ends at 2024; a 2025 estimate published elsewhere covers ages 5–17, a different age group, so it is not comparable and the chart stops at 2024. The CDC’s National Survey of Children’s Health (NSCH) estimates are not shown here; NSCH is used only for the state maps.",
+    "caption": "NHIS: National Health Interview Survey. Parent-reported “ever” diagnoses, children ages 3–17. The chart ends in 2024, the most recent year available for this age group and measure.",
+    "redesignNote": "In 2019, NHIS changed how households were surveyed and how responses were statistically weighted. It is unclear how much of the apparent decline reflects these changes rather than a change in reported ADHD prevalence.",
+    "sourceLine": "CDC, “Trends in ADHD Among U.S. Children” (cdc.gov/adhd/data/trends-in-adhd-US-children.html). Parent-reported “ever” diagnosis, ages 3–17; national trend from the NHIS. State maps use the NSCH.",
+    "narrativeA": "In the National Health Interview Survey, the share of children with a parent-reported ADHD diagnosis rose from {v:1997} in 1997 to {v:2018} in 2018. Since the survey’s 2019 redesign, the estimate has risen from {v:2019} in 2019 to {v:2024} in 2024.",
+    "narrativeB": "Better recognition and wider access to care likely explain part of that. So may changes to the definition itself, like the DSM-5’s in 2013. A rising rate on its own doesn’t show that any of it is overdiagnosis.",
+    "tooltipSub": "Children ever diagnosed with ADHD (NHIS, ages 3–17)",
+    "tooltipRedesign": "Redesigned survey; not directly comparable with 1997–2018",
+    "tableCaption": "Percent of children ages 3–17 ever diagnosed with ADHD by year, National Health Interview Survey",
+    "ariaLabel": "Line chart of the share of U.S. children ages 3–17 ever diagnosed with ADHD in the National Health Interview Survey. It rises from {v:1997} in 1997 to {v:2018} in 2018, breaks at the 2019 survey redesign, then rises from {v:2019} in 2019 to {v:2024} in 2024, with notes on how the diagnostic criteria changed in 1994 (DSM-IV) and 2013 (DSM-5). A data table follows."
+  },
+  "dsm": [
+    { "year": 1994, "name": "DSM-IV · 1994", "lines": ["Symptoms before age 7", "Six or more symptoms", "Impairment in 2+ settings"] },
+    { "year": 2013, "name": "DSM-5 · 2013", "lines": ["Symptoms before age 12", "Six symptoms; five at 17+", "Symptoms in 2+ settings"] }
+  ]
+}

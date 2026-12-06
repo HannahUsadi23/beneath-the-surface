@@ -2,6 +2,12 @@
 // Status of every line is tracked in NARRATIVE.md §6. Items marked VERIFY are numbers or claims
 // that have not yet been checked against their sources (see SOURCES.md).
 
+import nhis from '../src/data/adhd-nhis-trend.json';
+
+// Fills {v:YEAR} tokens with that year's NHIS value
+const values = Object.fromEntries(nhis.series.flatMap((s) => s.data));
+export const fill = (str) => str.replace(/\{v:(\d{4})\}/g, (_, y) => `${values[y].toFixed(1)}%`);
+
 export const story = {
   hero: {
     title: 'Beneath the surface',
@@ -37,21 +43,16 @@ export const story = {
   rates: {
     lead: 'How has the way medicine recognizes ADHD changed over time?',
     title: 'ADHD diagnoses among U.S. children have become more common',
-    subtitle: 'Share of children whose parents say a health care provider has ever diagnosed them with ADHD',
-    legendNHIS: 'National Health Interview Survey (NHIS)',
-    legendNSCH: 'National Survey of Children’s Health (NSCH)',
-    axis: 'Share of children ever diagnosed (%)',
-    note: 'NHIS and NSCH are different surveys, so the two lines shouldn’t be read as one continuous series. Points shown are reference values from the CDC series, pending verification.',
-    a: 'Since 1997, the share of U.S. children with an ADHD diagnosis has roughly doubled, from about 5.5% to 11.4% in 2022, according to parents surveyed by the CDC.', // VERIFY
-    b: 'Better recognition and wider access to care likely explain part of that. So may changes to the definition itself, like the DSM-5’s in 2013. A rising rate on its own doesn’t show that any of it is overdiagnosis.',
-    dsm: [
-      { year: 1994, name: 'DSM-IV · 1994', lines: ['Symptoms before age 7', 'Six or more symptoms', 'Impairment in 2+ settings'] },
-      { year: 2013, name: 'DSM-5 · 2013', lines: ['Symptoms before age 12', 'Six symptoms; five at 17+', 'Symptoms in 2+ settings'] }, // VERIFY against NBK519704
-    ],
+    subtitle: nhis.text.subtitle,
+    axis: nhis.text.axis,
+    note: nhis.text.about,
+    a: fill(nhis.text.narrativeA),
+    b: nhis.text.narrativeB,
+    dsm: nhis.dsm, // verified against NCBI Bookshelf NBK519712, Table 7
   },
 
   map: {
-    lead: 'The criteria for diagnosing ADHD are the same across the United States. If they were applied the same way everywhere, we might expect similar rates from state to state. They aren’t.',
+    lead: 'Although the diagnostic criteria for ADHD are the same across the United States, reported diagnosis rates vary considerably from state to state.',
     title: 'The same criteria, very different diagnosis rates',
     subtitle: 'Percent of children ages 3–17 whose parents report an ADHD diagnosis, by state',
     play: 'Play',
@@ -96,12 +97,13 @@ export const story = {
   patterns: {
     a: 'When I think back to those nights spent scrolling through my phone, I remember how much I wanted there to be an answer.',
     b: 'Having a name for something can bring enormous relief. A diagnosis can help us understand ourselves and give us access to treatment and support that we might have needed for years.',
-    c: 'But an explanation can also change the way we interpret everything that comes after it. We may begin to see things in ourselves that we wouldn’t have noticed before, or overlook other explanations for what we’re experiencing.',
+    c: 'But an explanation can also change the way we interpret everything that comes after it. In <a href="https://www.penguinrandomhouse.com/books/767687/the-age-of-diagnosis-by-dr-suzanne-osullivan/" target="_blank" rel="noopener noreferrer"><em>The Age of Diagnosis</em></a>, neurologist Suzanne O’Sullivan explores how receiving a diagnostic label can alter the way we understand ourselves and our health. We may begin to notice things we wouldn’t have before, or overlook other explanations for what we’re experiencing.',
+    d: 'What interested me about the research on childhood ADHD was how much context seems to matter in the recognition of symptoms. Where a child lives, when they were born and who they are compared with may all play a role in how their behavior is interpreted.',
   },
 
   conclusion: {
-    wonder: 'I wonder what I would have noticed about myself during those months if I hadn’t been so preoccupied with finding out what was wrong with me.',
-    last: 'I was looking for an explanation. I hadn’t considered what else might come with it.',
+    first: 'A diagnosis of ADHD can shape how a child understands themselves for years. Yet even something as ordinary as their birth month can influence whether their behavior is perceived as symptomatic.',
+    last: 'In searching for a label to better understand myself, I hadn’t considered how much context might be missing from the explanation it offered.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',
   },
@@ -109,10 +111,11 @@ export const story = {
   sources: {
     title: 'Sources and notes',
     items: [
-      'CDC, “Trends in ADHD diagnosis among U.S. children” (cdc.gov/adhd/data/trends-in-adhd-US-children.html). Parent-reported “ever diagnosed”; NHIS and NSCH series.',
+      nhis.text.sourceLine,
       'CDC, “ADHD data and resources for states” (cdc.gov/adhd/data/state-territory-data.html); HRSA National Survey of Children’s Health.',
-      'DSM-IV and DSM-5 comparison: NCBI Bookshelf NBK519704, table 3.21.',
+      'DSM-IV and DSM-5 comparison: NCBI Bookshelf, DSM-5 Changes, Table 7 (NBK519712).',
       'Relative age study (Québec, 2022): PMC9221667, PMID 35740826.',
+      'Suzanne O’Sullivan, <a href="https://www.penguinrandomhouse.com/books/767687/the-age-of-diagnosis-by-dr-suzanne-osullivan/" target="_blank" rel="noopener noreferrer"><em>The Age of Diagnosis</em></a> (Penguin Random House). Cited as a paraphrase of the author’s argument, not a direct quotation.',
     ],
   },
 };

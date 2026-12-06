@@ -18,7 +18,7 @@ I wrote the story, drew all illustrations and selected the research and data. Th
 
 ## Data and methodology
 
-- **Diagnosis rates:** parent-reported "ever diagnosed" estimates from the CDC's [NHIS and NSCH series](https://www.cdc.gov/adhd/data/trends-in-adhd-US-children.html), shown as separate surveys.
+- **Diagnosis rates:** annual parent-reported "ever diagnosed" estimates (ages 3–17, 1997–2024) from the CDC's [NHIS series](https://www.cdc.gov/adhd/data/trends-in-adhd-US-children.html), plotted as two series with a break at the 2019 survey redesign. The data and all chart wording live in `src/data/adhd-nhis-trend.json`, which the WSJ portfolio PDF also reads (`internships/WSJ/wsj-portfolio/src/charts/make_rates.py`); edit it there only.
 - **State variation:** [CDC state data](https://www.cdc.gov/adhd/data/state-territory-data.html) from the National Survey of Children's Health, 2016–2019 and 2020–2023.
 - **Diagnostic criteria:** DSM-IV and DSM-5 comparison from [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK519704/table/ch3.t21).
 - **Relative age:** teacher reports by birth month from a [2022 Québec study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221667/) of 1,294 children. I corrected a transcription error in my original September values against the paper.

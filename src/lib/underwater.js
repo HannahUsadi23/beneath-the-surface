@@ -33,10 +33,10 @@ const NIGHT = [
   ['#fall', 0.9, 1],
   ['.recognition', 0.5, 0],
 ];
-// The dark room turns from ink-navy into deep water blue as she falls, rather than lightening first.
+// The room stays ink-dark while she falls through air, then turns deep water blue as she hits the rippling surface.
 const DUSK = [
-  ['#phone', 0.8, 0],
-  ['#fall', 0.2, 1],
+  ['#fall', 0.4, 0],
+  ['#fall', 0.62, 1],
 ];
 
 export function initUnderwater() {

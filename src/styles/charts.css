@@ -94,3 +94,6 @@
 .cut-bracket { fill: none; stroke: var(--ink); stroke-width: 1.4; }
 .cut-apart { font: italic 400 18px var(--font-serif); fill: var(--ink); }
 .note--measured { border-left: 2px solid var(--rust); padding-left: 0.9rem; }
+.chart .hit { cursor: default; outline: none; }
+.chart .hit:focus-visible { stroke: var(--ink); stroke-width: 1.5; }
+.map-tip--trend { width: max-content; max-width: min(16rem, calc(100vw - 3rem)); min-width: 0; }

@@ -62,16 +62,19 @@
 .phone__line.is-on { opacity: 1; transform: none; }
 
 /* 2b. Fall: the water column drifts up and cards rise past the figure */
-.fall { position: relative; height: 340vh; }
+.fall { position: relative; height: 480vh; }
 .fall__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .fall__art { position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 9svh, #000 calc(100% - 22svh), transparent 100%); }
-.fall__water { position: absolute; left: 50%; top: 0; height: 210svh; aspect-ratio: 600 / 1815; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh + 130svh * clamp(0, 1 - (var(--p, 0) - 0.2) / 0.3, 1))); opacity: 0.9; }
+.fall__water { position: absolute; left: 50%; top: 0; height: 210svh; aspect-ratio: 600 / 1815; translate: -50% 0; transform: translateY(calc(var(--p, 0) * -85svh + 130svh * clamp(0, 1 - (var(--p, 0) - 0.3) / 0.5, 1))); opacity: 0.9; }
 .fall__water-base { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 .fall__water-live { position: absolute; left: 0; top: 0; width: 100%; height: 30%; max-width: none; pointer-events: none; opacity: 0; transition: opacity 0.6s ease;
   /* only the surface (top ~26% of the painting) ripples; it fades out smoothly below so there is no visible band edge */
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 50%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 50%, transparent 100%); }
 .fall.is-live .fall__water-live { opacity: 1; }
-.fall__card { position: absolute; left: var(--x); translate: -50% 0; top: 0; height: calc(var(--h, 36) * 1svh * 1.12); width: auto; max-width: none; transform: translateY(calc(var(--start) - var(--p, 0) * var(--s) * 260svh)) rotate(var(--r)); z-index: 1; will-change: transform; filter: sepia(0.35) saturate(1.25) brightness(1.04) drop-shadow(0 0 26px rgba(255, 205, 70, 0.45)); }
+.fall__card { position: absolute; left: var(--x); translate: -50% 0; top: 0; height: calc(var(--h, 36) * 1svh * 1.12); width: auto; max-width: none; transform: translateY(calc(var(--start) - (var(--p, 0) - 0.28) * var(--s) * 361svh)) rotate(var(--r)); z-index: 1; will-change: transform; filter: sepia(0.35) saturate(1.25) brightness(1.04) drop-shadow(0 0 26px rgba(255, 205, 70, 0.45)); }
+.fall__bubble { position: absolute; left: var(--x); top: 0; width: calc(var(--w) * 1svh); height: auto; translate: -50% 0; max-width: none; pointer-events: none; z-index: 1; opacity: clamp(0, calc((var(--p, 0) - 0.44) / 0.08), 0.8); transform: translateY(calc(var(--start) - (var(--p, 0) - 0.44) * var(--s) * 300svh)) rotate(var(--r)); animation: fall-bubble-sway 5s ease-in-out var(--d) infinite alternate; will-change: transform; }
+@keyframes fall-bubble-sway { from { margin-left: -0.6svh; } to { margin-left: 0.6svh; } }
+@media (prefers-reduced-motion: reduce) { .fall__bubble { animation: none; } }
 .fall__lines { position: absolute; right: var(--gutter); top: 34svh; z-index: 3; width: min(17rem, 20vw); display: grid; }
 .fall__line { grid-area: 1 / 1; font-size: clamp(1.05rem, 0.98rem + 0.25vw, 1.2rem); line-height: 1.45; color: var(--night-text); opacity: 0; transform: translateY(12px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .fall__line.is-on { opacity: 1; transform: none; }
@@ -126,7 +129,10 @@
 /* Conclusion: text left, whole queue illustration right (stacked on small screens) */
 .conclusion { position: relative; padding: 8vh 4vw 2vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); gap: 2rem; align-items: center; }
 .conclusion__text { position: relative; z-index: 2; display: grid; gap: 2rem; justify-items: start; max-width: 34rem; }
-.conclusion__text .prose:last-child { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.45rem, 1.2rem + 0.9vw, 2rem); line-height: 1.2; }
+.conclusion__text { gap: 1.6rem; }
+.conclusion__text a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.conclusion__text a:hover, .conclusion__text a:focus-visible { text-decoration-thickness: 2px; }
+.sources a { color: inherit; text-underline-offset: 0.18em; }
 .conclusion__queue { width: 100%; margin: 0; }
 
 .sources { max-width: 46rem; margin: 0 auto; padding: 4vh var(--gutter) 10vh; font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-soft); line-height: 1.5; }
@@ -159,7 +165,7 @@
   .phone__cards { height: 40svh; }
   .phone__lines { flex: 0 0 auto; margin: 0; }
   .phone__line { font-size: 1.3rem; }
-  .fall { height: 300vh; }
+  .fall { height: 420vh; }
   .fall__card { height: calc(var(--h, 36) * 0.5svh); }
   .fall__lines { right: auto; left: var(--gutter); top: 3svh; bottom: auto; width: calc(100% - 2 * var(--gutter)); }
   .meaning { grid-template-columns: 1fr; }
@@ -189,17 +195,17 @@
 /* Coda: your hand-and-shell animation, scrubbed by scroll; the crab appears, then the closing line */
 .coda { position: relative; height: 520vh; margin-top: -14vh; }
 .coda__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
-.coda__frames { position: absolute; left: 50%; top: 42%; width: min(78vw, 900px, 94svh); aspect-ratio: 1100 / 471; translate: -50% -50%; }
+.coda__frames { position: absolute; left: 50%; top: 36%; width: min(78vw, 900px, 94svh); aspect-ratio: 1100 / 471; translate: -50% -50%; }
 .coda__frames img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; mix-blend-mode: multiply; }
 .coda__frames img.is-on { opacity: 1; }
-.coda__text { position: absolute; left: 50%; top: calc(42% + min(78vw, 900px, 94svh) * 0.2141 + 2.75rem); translate: -50% 0; width: min(46rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.4rem; justify-items: center; text-align: center; text-wrap: balance; }
-.coda__line { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.7rem); line-height: 1.15; }
-.coda__line { grid-area: 1 / 1; }
+.coda__text { position: absolute; left: 50%; top: calc(36% + min(78vw, 900px, 94svh) * 0.2141 + 2.75rem); translate: -50% 0; width: min(54rem, calc(100vw - 2 * var(--gutter))); display: grid; gap: 1.5rem; justify-items: center; text-align: center; text-wrap: balance; }
+.coda__line { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.45rem, 1.15rem + 1vw, 2.1rem); line-height: 1.2; }
 .coda__line, .coda__link { opacity: 0; transform: translateY(12px); transition: opacity 0.8s ease, transform 0.8s ease; margin-top: 0; }
 .coda__line.is-on, .coda__link.is-on { opacity: 1; transform: none; }
 @media (max-width: 820px) {
   .coda { height: 440vh; }
   .coda__frames { width: 96vw; top: 42%; }
+  .coda__text { top: calc(42% + 96vw * 0.2141 + 2.75rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .coda { height: auto; margin-top: 0; }
@@ -272,5 +278,5 @@
 @keyframes shell-bubble { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 15% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-32vh) scale(1.1); } }
 @media (prefers-reduced-motion: reduce) { .recognition__bubble-rise { display: none; } }
 .fall__figure > img.fall__pose { position: absolute; left: 50%; top: 50%; height: auto; translate: -50% -50%; max-width: none; }
-.fall__figure > img.fall__pose--start { width: 105%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.32) / 0.12), 1); }
-.fall__figure > img.fall__pose--down { width: 100%; opacity: clamp(0, calc((var(--p, 0) - 0.32) / 0.12), 1); }
+.fall__figure > img.fall__pose--start { width: 105%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.45) / 0.12), 1); }
+.fall__figure > img.fall__pose--down { width: 100%; opacity: clamp(0, calc((var(--p, 0) - 0.45) / 0.12), 1); }
