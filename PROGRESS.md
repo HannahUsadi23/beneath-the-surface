@@ -295,3 +295,6 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Fall refinements
 - `scripts/transition-clean.py` fades the pale-blue wash out of the phone pose (alpha by blueness, source untouched); `body-fill.py` now keeps that pose's fill within reach of drawn pixels, which removed boxy halo patches between the limbs. Run order: transition-clean.py, then body-fill.py.
 - Phone pose is larger (135% of the figure box). The crossfade to the tumbling pose now runs after the ripple has arrived (p≈0.32–0.44). Widths previously never applied because `.fall__figure > img` out-specified them; fixed.
+
+## First falling pose swapped again
+- `Untitled_Artwork 160` (`assets-source/transition-to-falling-3.png`) replaces the phone pose. It has no blue wash, so `scripts/transition-clean.py` is now just a WebP conversion; `body-fill.py` fills it as before. Size and timing unchanged.
