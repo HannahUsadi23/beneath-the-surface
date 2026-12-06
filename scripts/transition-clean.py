@@ -8,9 +8,8 @@ lum = f[..., :3].mean(axis=2)
 warm = np.clip((f[..., 0] - f[..., 2]) / 40, 0, 1)[..., None]
 maroon = np.stack([lum * 0.75 + 8, lum * 0.2 + 2, lum * 0.24 + 4], -1)
 f[..., :3] = np.clip(f[..., :3] * (1 - 0.8 * warm) + maroon * 0.8 * warm, 0, 255)
-# The phone and its glow are light from the screen, so that area keeps its original colour.
-orig = np.array(Image.open('assets-source/transition-to-falling-3.png').convert('RGBA')).astype(float)
-f[110:195, 378:438] = orig[110:195, 378:438]
+# The phone is screen light, so it stays maroon-matched but at reduced opacity.
+f[110:195, 378:438, 3] *= 0.55
 Image.fromarray(f.astype(np.uint8)).save('public/illustrations/falling-transition.webp', quality=92, method=6)
 
 # The tumbling pose sits on a blue watercolour wash; fade it out (alpha by blueness) so only pencil lines remain, then body-fill.py fills the figure.
