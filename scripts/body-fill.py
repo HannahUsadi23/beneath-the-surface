@@ -10,7 +10,7 @@ JOBS = {
     # name: (outline alpha threshold, closing passes, base colour, fill opacity, how much of the drawing's own colour to blend in)
     'falling-phone': (60, 16, (64, 108, 134), 0.80, 0.25),
     'light-figure': (120, 12, (40, 62, 92), 0.78, 0.40),
-    'falling-transition': (60, 16, (64, 108, 134), 0.80, 0.25),
+    'falling-transition': (60, 7, (64, 108, 134), 0.80, 0.25),
     'falling-down': (60, 14, (64, 108, 134), 0.80, 0.25),
 }
 rng = np.random.default_rng(3)
@@ -32,7 +32,7 @@ for name, (th, it, base, op, own) in JOBS.items():
     sil = ndi.binary_erosion(sil, np.ones((3, 3)), iterations=3)
     if name == 'falling-transition':
         # heavy closing bridges gaps between limbs into boxy patches; keep the fill within reach of drawn pixels only
-        sil &= ndi.binary_dilation(arr[..., 3] > 60, np.ones((3, 3)), iterations=4)
+        sil &= ndi.binary_dilation(arr[..., 3] > 60, np.ones((3, 3)), iterations=2)
     edge = ndi.gaussian_filter(sil.astype(float), 6)
     alpha = np.clip((edge - 0.35) * 2.2, 0, 1) * op
     # the drawing's own colours (face light, skin) blurred wide, so the fill agrees with what is painted nearby

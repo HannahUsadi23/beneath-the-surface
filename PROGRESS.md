@@ -313,3 +313,6 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Phone opacity; smaller hand
 - Phone is maroon-matched like the rest but at 55% opacity (replaces the gold-restore).
 - Coda hand frame is smaller: `min(78vw, 900px, 94svh)` (was 1080px/92vw/112svh); the text offset uses the same size.
+
+## First pose: crook patches removed
+- `body-fill.py` for `falling-transition`: closing 16→7 and fill limited to 2px around drawn pixels, so the light-blue fill no longer bridges the concave corners between limbs and torso.
