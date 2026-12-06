@@ -302,3 +302,6 @@ Divvy project: separate repo/folder; this project shares no files with it.
 ## Cards clear of text; tumbling pose without blue wash
 - Five falling cards that sat at x 58–82% moved left (52–64%) so they no longer run into the right-hand text.
 - `scripts/transition-clean.py` now also fades the blue watercolour wash out of the tumbling pose (source untouched) before `body-fill.py`.
+
+## First pose matched to the second
+- `transition-clean.py` now pulls the first pose's warm browns toward the dark maroon of the tumbling pose (pencil, hair, phone); source untouched. Pose width 135% → 105%.
