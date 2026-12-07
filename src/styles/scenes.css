@@ -278,5 +278,5 @@
 @keyframes shell-bubble { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 15% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-32vh) scale(1.1); } }
 @media (prefers-reduced-motion: reduce) { .recognition__bubble-rise { display: none; } }
 .fall__figure > img.fall__pose { position: absolute; left: 50%; top: 50%; height: auto; translate: -50% -50%; max-width: none; }
-.fall__figure > img.fall__pose--start { width: 105%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.45) / 0.12), 1); }
+.fall__figure > img.fall__pose--start { width: 138%; opacity: clamp(0, calc(1 - (var(--p, 0) - 0.45) / 0.12), 1); }
 .fall__figure > img.fall__pose--down { width: 100%; opacity: clamp(0, calc((var(--p, 0) - 0.45) / 0.12), 1); }
