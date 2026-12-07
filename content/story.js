@@ -66,7 +66,7 @@ export const story = {
   },
 
   age: {
-    transition: 'But the context in which a child’s behavior is interpreted can be much more immediate than the state they live in. Even their age relative to the other children in their classroom seems to matter.',
+    transition: 'A child’s surroundings can matter on a much smaller scale, too: their classroom. Even their age relative to their classmates seems to matter.',
     s1: 'Imagine two children sitting next to each other in a classroom. One has just turned six. The other is nearly seven.',
     s2: 'Schools set a cutoff date for starting. In Québec, where the study I found took place, it falls on October 1: children born in October are the oldest in their class, and children born in September the youngest, nearly a year apart.',
     s3: 'At that age, a year can make a considerable difference in how children behave.',
@@ -102,7 +102,7 @@ export const story = {
   },
 
   conclusion: {
-    first: 'A diagnosis of ADHD can shape how a child understands themselves for years. Yet even something as ordinary as their birth month can influence whether their behavior is perceived as symptomatic.',
+    first: 'A diagnosis of ADHD can shape how a child understands themselves for years. Yet even something as ordinary as their birth month can influence whether their behavior is seen as a symptom of ADHD.',
     last: 'In searching for a label to better understand myself, I hadn’t considered how much context might be missing from the explanation it offered.',
     button: 'Check Out More Work by Hannah Usadi',
     buttonHref: 'https://hannahusadi.com',

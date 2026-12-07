@@ -264,7 +264,7 @@
 .chart-scene__consult img { display: block; width: 100%; height: auto; }
 
 /* After the ending animation: quiet paper before the portfolio link */
-.outro { display: grid; place-items: center; padding: 8vh var(--gutter) 4vh; margin-top: -16vh; }
+.outro { display: grid; place-items: center; padding: 8vh var(--gutter) 4vh; margin-top: -16vh; position: relative; z-index: 1; }
 
 .chart-scene__ask { position: relative; max-width: 34rem; margin: 0 auto; }
 .chart-scene__scope { position: absolute; left: calc(100% + 2.5rem); top: 50%; translate: 0 -50%; width: clamp(130px, 12vw, 165px); height: auto; }

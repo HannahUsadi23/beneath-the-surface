@@ -33,7 +33,9 @@ export function drawRates(el, t) {
   svg.append('text').attr('class', 'series-label').attr('fill', palette.rust).attr('x', x(2004.5)).attr('y', y(3)).attr('text-anchor', 'middle').text(nhis.series[0].label);
   svg.append('text').attr('class', 'series-label').attr('fill', palette.rust).attr('x', x(2021.8)).attr('y', y(5.2)).attr('text-anchor', 'middle').text(nhis.series[1].label);
   const xr = x(early[early.length - 1].year + 0.5);
-  svg.append('line').attr('class', 'marker').attr('x1', xr).attr('x2', xr).attr('y1', y(12.6)).attr('y2', H - m.b);
+  const cardBottom = m.t - 8 + 20 + 17 * 4 - 4;
+  // Starts below the DSM cards so it does not appear to belong to the 2013 card
+  svg.append('line').attr('class', 'marker').attr('x1', xr).attr('x2', xr).attr('y1', cardBottom + 8).attr('y2', H - m.b);
   const ann = svg.append('text').attr('class', 'dsm-card__line').attr('x', xr + 6).attr('y', y(2.1));
   nhis.text.annotation.forEach((l, i) => ann.append('tspan').attr('x', xr + 6).attr('dy', i ? 16 : 0).attr('font-weight', i ? 400 : 600).text(l));
 
@@ -41,7 +43,7 @@ export function drawRates(el, t) {
   const cardW = 188, lineH = 17, pad = 10, cardH = pad * 2 + lineH * 4 - 4;
   t.dsm.forEach(({ year, name, lines }) => {
     const cx = x(year), top = m.t - 8;
-    svg.append('line').attr('class', 'marker').attr('x1', cx).attr('x2', cx).attr('y1', top).attr('y2', H - m.b);
+    svg.append('line').attr('class', 'marker').attr('x1', cx).attr('x2', cx).attr('y1', top + 13).attr('y2', H - m.b);
     const g = svg.append('g').attr('class', 'dsm-card').attr('transform', `translate(${cx + 8},${top})`);
     g.append('rect').attr('width', cardW).attr('height', cardH).attr('rx', 5);
     g.append('rect').attr('class', 'dsm-card__head').attr('width', cardW).attr('height', lineH + pad).attr('rx', 5);
@@ -51,7 +53,7 @@ export function drawRates(el, t) {
 
   const labelled = { [first]: [0, -14, 'middle'], 2018: [-8, -14, 'end'], 2019: [-2, 24, 'start'], [last]: [10, 5, 'start'] };
   svg.append('g').selectAll('g').data(points).join('g').attr('transform', (d) => `translate(${x(d.year)},${y(d.value)})`)
-    .call((g) => g.append('circle').attr('r', (d) => (d.year in labelled ? 6 : 4.2)).attr('fill', (d) => (d.post ? palette.wash[0] : palette.ochre)).attr('stroke', (d) => (d.post ? palette.ochre : palette.wash[0])).attr('stroke-width', 2))
+    .call((g) => g.append('circle').attr('r', 5).attr('fill', (d) => (d.post ? palette.wash[0] : palette.ochre)).attr('stroke', (d) => (d.post ? palette.ochre : palette.wash[0])).attr('stroke-width', 2))
     .call((g) => g.filter((d) => d.year in labelled).append('text').attr('class', 'value-label value-label--major')
       .attr('x', (d) => labelled[d.year][0]).attr('y', (d) => labelled[d.year][1]).attr('text-anchor', (d) => labelled[d.year][2]).text((d) => `${d.value.toFixed(1)}%`));
 
