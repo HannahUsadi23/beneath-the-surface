@@ -1,5 +1,14 @@
 # PROGRESS.md
 
+## Ripple edge blending (2026-12-13)
+- Added a soft horizontal alpha fade to the animated surface canvas, blending displaced edges back into the unchanged painting so the wave no longer ends in abrupt vertical cutoffs.
+- **Check:** production build and live chart/scene preview.
+
+## Rates chart series-break marker (2026-12-13)
+- Shortened the 2019 dotted marker so it begins well below the DSM-5 criteria card; matched its rust accent to the nearby “2019 NHIS redesign / Series break” note instead of explaining the line in extra text.
+- Kept the label offset and smaller point markers from the preceding chart pass.
+- **Check:** `npm run build`.
+
 ## Fall cards: vertical stagger (2026-11-28, third round)
 The six ADHD cards' resting positions were solved with a small optimizer (rotated bounding boxes) instead of placed by eye. At the end of the scene they now sit at six different heights in a loose zigzag (top 0 to ~60% of the screen), with sizes growing in arrival order (22 to 48% of screen height) and tilts from -31 to +36 degrees. Measured in the browser at the final scroll position: overlap between ADHD cards is 0% at 1440 and 1280 wide (it was visibly overlapping before) and none touches the paragraph; at 390 wide the cards are smaller (0.56x) and overlap is 6% of the screen. Trade-off: the last card is smaller than in the previous round (48 vs 66% of screen height) so the six can sit apart. Arrival order and timing are unchanged.
 

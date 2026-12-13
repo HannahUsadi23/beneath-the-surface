@@ -11,6 +11,7 @@ const BAND = 0.3; // fraction of the painting height that can ripple (matches th
 const SLICE = 2; // source rows per slice
 const AMP_MOVING = 8; // sideways shift in source pixels while scrolling
 const AMP_PAUSED = 40; // ...and when the reader has paused
+const EDGE_FADE = 0.18;
 const SETTLE_MS = 180;
 
 export function initRipple() {
@@ -65,6 +66,15 @@ export function initRipple() {
         (Math.sin(y * 0.045 + t * 1.5) + 0.6 * Math.sin(y * 0.11 - t * 2.1) + 0.35 * Math.sin(y * 0.021 + t * 0.7));
       ctx.drawImage(img, 0, y, w, SLICE, dx, y, w, SLICE);
     }
+    ctx.globalCompositeOperation = 'destination-in';
+    const edgeMask = ctx.createLinearGradient(0, 0, w, 0);
+    edgeMask.addColorStop(0, 'rgba(0, 0, 0, 0)');
+    edgeMask.addColorStop(EDGE_FADE, 'rgba(0, 0, 0, 1)');
+    edgeMask.addColorStop(1 - EDGE_FADE, 'rgba(0, 0, 0, 1)');
+    edgeMask.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    ctx.fillStyle = edgeMask;
+    ctx.fillRect(0, 0, w, h);
+    ctx.globalCompositeOperation = 'source-over';
   };
 
   new IntersectionObserver(

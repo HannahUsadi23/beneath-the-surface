@@ -24,7 +24,7 @@
   "text": {
     "subtitle": "Percent of children ages 3–17 with a parent-reported “ever” ADHD diagnosis, National Health Interview Survey, 1997–2024",
     "axis": "Share of children ever diagnosed (%)",
-    "annotation": ["2019: NHIS survey redesign", "Series break"],
+    "annotation": ["2019 NHIS redesign", "Series break"],
     "about": "Source: CDC, “Trends in ADHD Among U.S. Children,” which reports annual National Health Interview Survey (NHIS) estimates for 1997–2024: the percent of children ages 3–17 whose parents report that a health professional ever diagnosed them with ADHD. The CDC advises that data from different versions of a survey should not be directly compared, so 1997–2018 and 2019–2024 are plotted as separate series with a break between them. The CDC trends page ends at 2024; a 2025 estimate published elsewhere covers ages 5–17, a different age group, so it is not comparable and the chart stops at 2024. The CDC’s National Survey of Children’s Health (NSCH) estimates are not shown here; NSCH is used only for the state maps.",
     "caption": "NHIS: National Health Interview Survey. Parent-reported “ever” diagnoses, children ages 3–17. The chart ends in 2024, the most recent year available for this age group and measure.",
     "redesignNote": "In 2019, NHIS changed how households were surveyed and how responses were statistically weighted. It is unclear how much of the apparent decline reflects these changes rather than a change in reported ADHD prevalence.",
