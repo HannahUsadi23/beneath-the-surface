@@ -61,8 +61,10 @@ export const story = {
     p1: '2016–2019',
     p2: '2020–2023',
     source: 'Source: CDC / HRSA National Survey of Children’s Health, parent report. Boundaries: U.S. Census Bureau (2021).',
-    a: 'In 2020–2023, parents in Mississippi, Louisiana, Alabama and South Carolina reported ADHD diagnoses at more than twice the rate of parents in California.', // VERIFY against CDC tables
-    b: 'Access to care and demographics may explain part of that gap, and the CDC notes that not every difference between states is statistically significant. But a gap this wide is also what we would expect if the same written criteria are being interpreted differently from place to place: who notices a child’s behavior, whether a family can get an evaluation, and how a clinician weighs what they see. If so, the diagnosis may depend partly on where a child happens to live, and may not be as consistent or as accurate as the label makes it sound.', // VERIFY: author's inference, not a CDC finding
+    a: 'In 2020–2023, the percentage of children who had ever received an ADHD diagnosis was more than twice as high in Mississippi, Louisiana, Alabama and South Carolina as in California, according to parent reports.', // verified against the CDC state table, 2026-12-23
+    b: 'Access to care and differences in population demographics may explain some of this gap, and not all differences between states are statistically significant. But do places with higher diagnosis rates also have higher levels of ADHD symptoms?',
+    c: 'In Norway, where children have access to universal health care and national diagnostic guidelines are in place, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10460326/" target="_blank" rel="noopener noreferrer">researchers compared parent-reported ADHD symptoms</a> among nearly 40,000 eight-year-olds with regional rates of new diagnoses among children and adolescents. They found that differences in reported symptoms explained only a small portion of the geographic variation in diagnoses.', // PMC10460326
+    d: 'While the study cannot explain the differences we see in the United States, it raises questions about how much a child’s likelihood of receiving a diagnosis depends on where they live. Whether these differences reflect overdiagnosis, missed diagnoses, or a combination of factors remains unclear.',
   },
 
   age: {
@@ -113,6 +115,7 @@ export const story = {
     items: [
       nhis.text.sourceLine,
       'CDC, “ADHD data and resources for states” (cdc.gov/adhd/data/state-territory-data.html); HRSA National Survey of Children’s Health.',
+      'Widding-Havneraas et al. (2023). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10460326/" target="_blank" rel="noopener noreferrer"><em>Geographical variation in ADHD: do diagnoses reflect symptom levels?</em></a> European Child &amp; Adolescent Psychiatry.',
       'DSM-IV and DSM-5 comparison: NCBI Bookshelf, DSM-5 Changes, Table 7 (NBK519712).',
       'Relative age study (Québec, 2022): PMC9221667, PMID 35740826.',
       'Suzanne O’Sullivan, <a href="https://www.penguinrandomhouse.com/books/767687/the-age-of-diagnosis-by-dr-suzanne-osullivan/" target="_blank" rel="noopener noreferrer"><em>The Age of Diagnosis</em></a> (Penguin Random House). Cited as a paraphrase of the author’s argument, not a direct quotation.',
