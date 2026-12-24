@@ -227,7 +227,9 @@
 .chart-scene__kicker--voice { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.7rem, 1.35rem + 1vw, 2.25rem); line-height: 1.2; }
 .chart-scene__after--left { text-align: left; justify-items: start; max-width: 40rem; margin-top: 2rem; }
 .chart-scene__grid--map { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
-.chart-scene--compact .chart-scene__text .prose { font-size: clamp(1.05rem, 1rem + 0.2vw, 1.2rem); }
+.chart-scene--compact .chart-scene__text .prose, #map .chart-scene__after .prose { font-size: clamp(1.05rem, 1rem + 0.2vw, 1.2rem); line-height: 1.5; }
+#map .chart-scene__after { max-width: 37rem; margin-top: 1.5rem; }
+@media (min-width: 821px) { #map .chart-scene__after { margin-top: 3.5rem; } }
 
 /* Centerpiece: the classroom sequence */
 .classroom-lead { max-width: 38rem; margin: 6vh auto 0; padding: 0 var(--gutter); text-align: center; }

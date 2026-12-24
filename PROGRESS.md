@@ -7,6 +7,7 @@
 ## State map narrative: Norwegian study (2026-12-23)
 - Replaced the map text with Hannah's new wording, linking Widding-Havneraas et al. (2023), and added the study to the source list. The CDC significance note is in the map's source line.
 - Moved the lowest-state (California) label below the state so it no longer runs off the left edge on narrow screens.
+- The first two paragraphs sit beside the map; the Norwegian study runs below in the same centered column used under the rates chart, so the text no longer outruns the map.
 - **Verified:** 2020-2023 "ever diagnosed" on the CDC state page: MS 16.8, LA 16.4, AL 15.1, SC 15.1, CA 6.1 (2.5 to 2.8 times California). Norwegian study: n = 39,850, symptoms reported by mothers at age 8, diagnoses ages 0-18, 2011-2016.
 
 ## Ripple edge blending (2026-12-13)
