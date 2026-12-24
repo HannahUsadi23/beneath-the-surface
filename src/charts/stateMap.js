@@ -69,9 +69,10 @@ export function drawMap(el, t) {
       const [cx, cy] = path.centroid(byId[id]);
       const g = callouts.append('g').attr('transform', `translate(${cx},${cy})`);
       g.append('circle').attr('r', 3.5).attr('fill', palette.ink);
-      const dx = k === 'hi' ? 14 : -34;
-      g.append('line').attr('x1', 0).attr('y1', 0).attr('x2', dx).attr('y2', k === 'hi' ? 74 : -30).attr('stroke', palette.ink).attr('stroke-width', 1);
-      g.append('text').attr('class', 'callout').attr('x', dx + (k === 'hi' ? 0 : -6)).attr('y', k === 'hi' ? 88 : -36).attr('text-anchor', k === 'hi' ? 'middle' : 'end').text(`${byId[id].properties.name} ${v}%`);
+      const dx = k === 'hi' ? 14 : -46;
+      const dy = k === 'hi' ? 74 : 92;
+      g.append('line').attr('x1', 0).attr('y1', 0).attr('x2', dx).attr('y2', dy).attr('stroke', palette.ink).attr('stroke-width', 1);
+      g.append('text').attr('class', 'callout').attr('x', dx).attr('y', dy + 14).attr('text-anchor', 'middle').text(`${byId[id].properties.name} ${v}%`);
     });
   };
 

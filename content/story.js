@@ -60,11 +60,12 @@ export const story = {
     slider: 'See change over time',
     p1: '2016–2019',
     p2: '2020–2023',
-    source: 'Source: CDC / HRSA National Survey of Children’s Health, parent report. Boundaries: U.S. Census Bureau (2021).',
-    a: 'In 2020–2023, the percentage of children who had ever received an ADHD diagnosis was more than twice as high in Mississippi, Louisiana, Alabama and South Carolina as in California, according to parent reports.', // verified against the CDC state table, 2026-12-23
-    b: 'Access to care and differences in population demographics may explain some of this gap, and not all differences between states are statistically significant. But do places with higher diagnosis rates also have higher levels of ADHD symptoms?',
-    c: 'In Norway, where children have access to universal health care and national diagnostic guidelines are in place, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10460326/" target="_blank" rel="noopener noreferrer">researchers compared parent-reported ADHD symptoms</a> among nearly 40,000 eight-year-olds with regional rates of new diagnoses among children and adolescents. They found that differences in reported symptoms explained only a small portion of the geographic variation in diagnoses.', // PMC10460326
-    d: 'While the study cannot explain the differences we see in the United States, it raises questions about how much a child’s likelihood of receiving a diagnosis depends on where they live. Whether these differences reflect overdiagnosis, missed diagnoses, or a combination of factors remains unclear.',
+    source: 'Source: CDC / HRSA National Survey of Children’s Health, parent report. The CDC notes that not every difference between states is statistically significant. Boundaries: U.S. Census Bureau (2021).',
+    a: 'In 2020–2023, children in Mississippi, Louisiana, Alabama and South Carolina were more than twice as likely as children in California to have received an ADHD diagnosis, according to parent reports.', // verified against the CDC state table, 2026-12-23
+    b: 'Access to care and population demographics may explain some of this gap. But do places with higher diagnosis rates also have higher levels of ADHD symptoms?',
+    c: 'In Norway, where universal health care and national diagnostic guidelines are in place, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10460326/" target="_blank" rel="noopener noreferrer">researchers compared</a> ADHD-related behaviors reported by mothers of nearly 40,000 eight-year-olds with regional rates of new diagnoses recorded in the national patient registry.', // PMC10460326
+    d: 'Regions with higher diagnosis rates did not necessarily have higher levels of reported symptoms. Roughly half of the geographic variation in diagnoses was associated with differences between clinics, suggesting that local referral and diagnostic practices may play a role.', // ICC 50.2% (95% CI 39 to 61)
+    e: 'While the study cannot explain the geographic differences we see in the United States, it raises a question: would children exhibiting similar symptoms be equally likely to receive an ADHD diagnosis in different parts of the country?',
   },
 
   age: {
