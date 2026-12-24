@@ -120,7 +120,6 @@
 .chart-scene__before { margin: 2rem auto 2.4rem; }
 .chart-scene__after { margin-top: 4rem; }
 .chart-scene__before .prose, .chart-scene__after .prose { max-width: none; }
-.chart-scene__lead { font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.7rem, 1.35rem + 1vw, 2.25rem); line-height: 1.2; }
 
 /* 7. Patterns */
 
@@ -258,7 +257,7 @@
 }
 
 /* Classroom reflection: the personal turn after the findings and caveats */
-.chart-scene__reflection { max-width: 34rem; margin: 5rem auto 0; text-align: center; }
+.chart-scene__reflection { display: grid; gap: 1.1rem; max-width: 34rem; margin: clamp(4.5rem, 11vh, 7rem) auto 0; text-align: center; }
 .chart-scene__reflection .prose { max-width: none; font-family: var(--font-hand); font-weight: 500; font-size: clamp(1.7rem, 1.35rem + 1vw, 2.25rem); line-height: 1.2; }
 .chart-scene__consult { width: min(620px, 86%); margin: 3.5rem auto 0; }
 .chart-scene__consult img { display: block; width: 100%; height: auto; }

@@ -1,5 +1,9 @@
 # PROGRESS.md
 
+## Québec chart to reflection transition (2026-12-23)
+- New callout wording from Hannah; it absorbs the separate "can't say whether any child was correctly or incorrectly diagnosed" line, which is removed.
+- The two handwritten paragraphs have new wording and sit in one block with a small gap, below a larger space after the chart. Chart and data unchanged.
+
 ## State map narrative: Norwegian study (2026-12-23)
 - Replaced the map text with Hannah's new wording, linking Widding-Havneraas et al. (2023), and added the study to the source list. The CDC significance note is in the map's source line.
 - Moved the lowest-state (California) label below the state so it no longer runs off the left edge on narrow screens.

@@ -91,10 +91,9 @@ export const story = {
     youngest: 'Youngest in class →',
     source: 'Source: “Relative Age Effect in Attention Deficit/Hyperactivity Disorder at Various Stages of the Medicalization Process” (2022), 1,294 children in 17 Québec elementary schools. Each month includes roughly 80–130 children.',
     legend: 'Each figure is about 3 percentage points.',
-    measured: 'These are teachers’ impressions, not diagnoses. A teacher suspecting ADHD is not a clinical diagnosis, and a teacher saying a child would benefit from medication is an opinion, not evidence of how well treatment works.',
-    wonder: 'It made me wonder how much our expectations of children are shaped by the people we compare them with.',
-    caveat: 'The study can’t say whether any child was correctly or incorrectly diagnosed.',
-    reflection: 'I found myself thinking about what it would mean to be one of those children. How might being told there was something wrong with the way I behaved have changed the way I understood myself?',
+    measured: 'These findings reflect teachers’ impressions, not clinical diagnoses. The study cannot determine whether individual children were correctly diagnosed or whether medication would benefit them.',
+    wonder: 'It made me wonder how much our expectations of children are shaped by the children we compare them with.',
+    reflection: 'I began to imagine myself as one of the youngest children in that classroom. If the adults around me had interpreted my behavior differently, how might that have changed the way I understood myself?',
   },
 
   patterns: {
