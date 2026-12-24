@@ -126,7 +126,7 @@
 
 /* 9. Conclusion */
 /* Conclusion: text left, whole queue illustration right (stacked on small screens) */
-.conclusion { position: relative; padding: 8vh 4vw 2vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); gap: 2rem; align-items: center; }
+.conclusion { position: relative; padding: 8vh clamp(var(--gutter), 8vw, 7rem) 2vh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; max-width: 1360px; margin: 0 auto; }
 .conclusion__text { position: relative; z-index: 2; display: grid; gap: 2rem; justify-items: start; max-width: 34rem; }
 .conclusion__text { gap: 1.6rem; }
 .conclusion__text a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
@@ -146,7 +146,7 @@
   .fall__lines { display: none; }
   .fall__pin { display: grid; grid-area: 1 / 1; align-self: start; position: sticky; top: 3svh; z-index: 3; margin: 0 var(--gutter); height: fit-content; }
   .fall__art { -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 14svh, #000 30svh, #000 calc(100% - 22svh), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, transparent 14svh, #000 30svh, #000 calc(100% - 22svh), transparent 100%); }
-  .conclusion { grid-template-columns: 1fr; }
+  .conclusion { grid-template-columns: 1fr; padding-inline: var(--gutter); }
   .hero__diver { left: 4vw; width: 92vw; height: auto; top: 16svh; }
   .phone__row { top: 37svh; bottom: 1svh; flex-direction: column; justify-content: space-between; align-items: stretch; }
   .phone__lines { flex: 0 0 auto; margin-top: 0; }

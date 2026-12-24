@@ -1,5 +1,8 @@
 # PROGRESS.md
 
+## Conclusion layout (2026-12-23)
+- The closing text and queue drawing now sit in a centered block with wider side margins and a wider text column, instead of running from the left edge. Text and art unchanged.
+
 ## Québec chart to reflection transition (2026-12-23)
 - New callout wording from Hannah; it absorbs the separate "can't say whether any child was correctly or incorrectly diagnosed" line, which is removed.
 - The two handwritten paragraphs have new wording and sit in one block with a small gap, below a larger space after the chart. Chart and data unchanged.
